@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Snap sheet">
+<title>Snap sheet</title>
+<style>
+  html, body { margin: 0; background: #f4f2ec; font: 16px/1.35 -apple-system, system-ui; color: #151a19; }
+  #log { position: absolute; top: 70px; left: 12px; right: 12px; font: 11px/1.3 ui-monospace, monospace; white-space: pre-wrap; }
+  #open { position: absolute; left: 20px; right: 20px; top: 380px; padding: 16px; border: 0; border-radius: 14px; background: #151a19; color: #fff; font: inherit; font-weight: 600; }
+  /* The sheet: a full-screen dialog whose own box is a scroll-snap track (the technique of pure-web-bottom-sheet / scrollsheet). */
+  dialog { margin: 0; padding: 0; border: 0; width: 100%; max-width: none; height: 100%; max-height: none; background: transparent; overflow-y: auto; scroll-snap-type: y mandatory; overscroll-behavior: contain; }
+  dialog::backdrop { background: #00000055; }
+  .gap { height: 100vh; scroll-snap-align: start; }
+  .sheet { min-height: 640px; background: #f4f2ec; border-radius: 26px 26px 0 0; padding: 20px; scroll-snap-align: end; box-sizing: border-box; }
+  .sheet input { width: 100%; box-sizing: border-box; font: inherit; padding: 12px; border: 0; border-radius: 12px; background: #e8e5dd; }
+  .row { padding: 14px 0; border-bottom: 1px solid #0001; }
+  #close { float: right; border: 0; background: #e8e5dd; border-radius: 99px; width: 44px; height: 44px; font: inherit; }
+</style></head>
+<body>
+<pre id="log">Snap sheet test. Tap Open.</pre>
+<button id="open" aria-label="Open sheet">Open sheet</button>
+<dialog id="d"><div class="gap"></div><div class="sheet"><button id="close" aria-label="Close sheet">✕</button><h2 style="margin:6px 0 16px">Snack</h2>
+<input id="q" aria-label="Search food" placeholder="Search"><div id="rows"></div></div></dialog>
+<script>
+const d = document.getElementById("d"), log = document.getElementById("log"), q = document.getElementById("q");
+document.getElementById("rows").innerHTML = Array.from({length: 30}, (_, i) => `<div class="row">Food ${i + 1}</div>`).join("");
+const lines = []; const say = (s) => { lines.push(s); log.textContent = lines.slice(-14).join("\n"); };
+const sheetTop = () => Math.round(d.querySelector(".sheet").getBoundingClientRect().top);
+function watch(tag, ms) { const t0 = performance.now(), out = []; const f = () => { out.push(`${Math.round(performance.now() - t0)}:${sheetTop()}`); if (performance.now() - t0 < ms) requestAnimationFrame(f); else say(`${tag} ${out.filter((_, i) => i % 3 === 0).join(" ")}`); }; requestAnimationFrame(f); }
+document.getElementById("open").onclick = () => {
+  d.showModal(); d.scrollTop = 0;
+  requestAnimationFrame(() => { d.scrollTo({ top: d.scrollHeight, behavior: "smooth" }); watch("open", 900);
+    setTimeout(() => say(`after open: scrollTop ${Math.round(d.scrollTop)} of ${d.scrollHeight - d.clientHeight}, sheet top ${sheetTop()}`), 1200); });
+};
+document.getElementById("close").onclick = () => { d.scrollTo({ top: 0, behavior: "smooth" }); watch("close", 700); setTimeout(() => { d.close(); say(`closed`); }, 750); };
+q.addEventListener("focus", () => { const vv = visualViewport; watch("focus", 1200); setTimeout(() => say(`typing: vv ${Math.round(vv.height)}@${Math.round(vv.offsetTop)} inner ${innerHeight} scrollTop ${Math.round(d.scrollTop)} sheet top ${sheetTop()}`), 1300); });
+q.addEventListener("blur", () => { watch("blur", 900); setTimeout(() => say(`after blur: scrollTop ${Math.round(d.scrollTop)} sheet top ${sheetTop()}`), 1000); });
+d.addEventListener("scroll", () => { if (d.scrollTop < 5 && d.open && !d.dataset.closing) say(`scrolled to closed (${Math.round(d.scrollTop)})`); }, { passive: true });
+</script></body></html>
