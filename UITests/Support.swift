@@ -117,8 +117,12 @@ class SimTestCase: XCTestCase {
         // The share sheet can open collapsed; expand it first.
         if let more = element("View More", in: safari, timeout: 2) { log("expand share sheet"); more.tap(); sleep(1) }
         if !tap("Add to Home Screen", in: safari, timeout: 3) {
-            safari.swipeUp(); sleep(1)
-            tap("Add to Home Screen", in: safari, timeout: 3)
+            // Since Dec 2026 the share sheet opens half height and its "View More" isn't in Safari's tree: tap it by position.
+            tapPoint(332, 787, "View More (position)"); sleep(2)
+            if !tap("Add to Home Screen", in: safari, timeout: 3) {
+                let board = XCUIApplication(bundleIdentifier: "com.apple.springboard")
+                if !tap("Add to Home Screen", in: board, timeout: 2) { safari.swipeUp(); sleep(1); tap("Add to Home Screen", in: safari, timeout: 3) }
+            }
         }
         let addButton = safari.navigationBars.buttons["Add"].exists ? safari.navigationBars.buttons["Add"] : safari.buttons["Add"]
         let ready = Date().addingTimeInterval(40)
