@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Sheet test">
+<title>Sheet test</title>
+<!--
+  RITMO sheets decision (DECISION_SHEETS_2026-12-01.md), test before building option A.
+  A throwaway page on its own address: it never touches RITMO's diary.
+  (a) today's sheet motion, (b) option A, (c) a scroll-snap sheet (option B's technique, for the keyboard).
+  Every open does the same fake work as the app: 80 ms while the sheet is built, 50 ms on the first frame,
+  and 80 ms while it is moving. The page writes its own measurements on screen.
+-->
+<style>
+  :root { --bg: #f4f2ec; --card: #fff; --text: #151a19; --muted: #6b706e; --ease-out: cubic-bezier(.22,1,.36,1); }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.35 -apple-system, system-ui, sans-serif; }
+  main { padding: 16px 16px 40px; }
+  h1 { font-size: 28px; margin: 8px 0 4px; }
+  #info { color: var(--muted); font-size: 13px; margin-bottom: 14px; }
+  .row { display: flex; gap: 8px; margin-bottom: 8px; }
+  .row button { flex: 1; padding: 14px 6px; border: 0; border-radius: 14px; background: var(--text); color: #fff; font: inherit; font-weight: 600; font-size: 15px; }
+  .row button.alt { background: #e3e0d8; color: var(--text); font-weight: 500; }
+  #log { font: 11px/1.35 ui-monospace, Menlo, monospace; white-space: pre-wrap; background: var(--card); border-radius: 14px; padding: 10px; min-height: 120px; margin: 6px 0 14px; }
+  .card { background: var(--card); border-radius: 18px; padding: 16px; margin-bottom: 10px; }
+  .card b { display: block; font-size: 22px; }
+
+  /* (a) and (b): the app's sheet, a modal dialog at the bottom. */
+  dialog.sheet { margin: auto 0 0; padding: 0; border: 0; width: 100%; max-width: 100%; height: 720px; max-height: calc(100dvh - 20px);
+    border-radius: 26px 26px 0 0; background: var(--bg); color: var(--text); overflow: hidden; display: none; flex-direction: column; }
+  dialog.sheet[open] { display: flex; }
+  dialog.sheet::backdrop { background: #00000055; }
+  .head { display: flex; align-items: center; justify-content: space-between; padding: 22px 20px 10px; }
+  .head h2 { margin: 0; font-size: 22px; }
+  .x { width: 44px; height: 44px; border: 0; border-radius: 99px; background: #e3e0d8; font: 18px/1 inherit; color: var(--text); }
+  .search { margin: 4px 20px 10px; padding: 12px 14px; border: 0; border-radius: 12px; background: #e8e5dd; font: inherit; font-size: 17px; width: calc(100% - 40px); }
+  .list { flex: 1; overflow-y: auto; padding: 0 20px 30px; overscroll-behavior: contain; }
+  .item { padding: 14px 0; border-bottom: 1px solid #0000000f; }
+
+  /* (a) today's motion, copied from RITMO 1.49.3 (styles.css: sheet-in / sheet-out, dim by filter). */
+  @keyframes a-in { from { transform: translateY(100%); } }
+  @keyframes a-out { to { transform: translateY(110%); opacity: .5; } }
+  @keyframes dim-in { from { filter: opacity(0); } }
+  @keyframes dim-out { to { filter: opacity(0); } }
+  dialog.sheet.a-in { animation: a-in 300ms var(--ease-out); }
+  dialog.sheet.a-in::backdrop { animation: dim-in 220ms ease-out; }
+  dialog.sheet.a-out { animation: a-out 180ms ease-in forwards; }
+  dialog.sheet.a-out::backdrop { animation: dim-out 180ms ease-in forwards; }
+  /* (b) the dim on the sheet's own clock when the browser can't animate ::backdrop from script. */
+  dialog.sheet.b-dim::backdrop { transition: filter var(--b-dur) var(--b-ease); }
+  dialog.sheet.b-hide::backdrop { filter: opacity(0); }
+
+  /* (c) a scroll-snap sheet: the dialog is a scroll track; the sheet is the last snap point. */
+  dialog.snap { margin: 0; padding: 0; border: 0; width: 100%; max-width: 100%; height: 100dvh; max-height: 100dvh; background: transparent;
+    overflow-y: auto; scroll-snap-type: y mandatory; overscroll-behavior: contain; }
+  dialog.snap::backdrop { background: transparent; }
+  dialog.snap .dim { position: fixed; inset: 0; background: #00000055; opacity: 0; pointer-events: none; }
+  dialog.snap .gap { height: 100dvh; scroll-snap-align: start; }
+  dialog.snap .panel { position: relative; height: 720px; max-height: calc(100dvh - 20px); scroll-snap-align: end; display: flex; flex-direction: column;
+    border-radius: 26px 26px 0 0; background: var(--bg); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Sheet test</h1>
+  <div id="info"></div>
+  <div class="row"><button id="ba">a · today</button><button id="bb">b · option A</button><button id="bc">c · scroll</button></div>
+  <div class="row"><button class="alt" id="curve"></button><button class="alt" id="bi">b + ✕ mid-way</button><button class="alt" id="clear">Clear</button></div>
+  <div id="log"></div>
+  <div class="card">Calories<b>1,240 / 2,850</b></div>
+  <div class="card">Protein<b>96 g</b></div>
+  <div class="card">Breakfast · Lunch · Dinner · Snack<b>4 entries</b></div>
+  <div class="card">Water<b>1.5 L</b></div>
+</main>
+
+<dialog class="sheet" id="sh"><div class="head"><h2>Snack</h2><button class="x" aria-label="Close">✕</button></div>
+  <input class="search" aria-label="Search food" placeholder="Search"><div class="list"></div></dialog>
+<dialog class="snap" id="sn"><div class="dim"></div><div class="gap"></div><div class="panel"><div class="head"><h2>Snack</h2><button class="x" aria-label="Close">✕</button></div>
+  <input class="search" aria-label="Search food" placeholder="Search"><div class="list"></div></div></dialog>
+
+<script>
+const $ = (s, r = document) => r.querySelector(s);
+const sh = $("#sh"), sn = $("#sn"), logEl = $("#log");
+for (const l of document.querySelectorAll(".list")) l.innerHTML = Array.from({ length: 30 }, (_, i) => `<div class="item">Food ${i + 1}</div>`).join("");
+const lines = [];
+const say = (s) => { lines.push(s); logEl.textContent = lines.slice(-24).join("\n"); };
+$("#clear").onclick = () => { lines.length = 0; logEl.textContent = ""; };
+const os = (navigator.userAgent.match(/OS (\d+)_(\d+)(?:_(\d+))?/) || []).slice(1).filter(Boolean).join(".") || "?";
+const standalone = navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
+const linearOk = CSS.supports("transition-timing-function", "linear(0, 1)");
+$("#info").textContent = `iOS ${os} · ${standalone ? "Home Screen app" : "in Safari: add to Home Screen first"} · linear() ${linearOk ? "yes" : "no"}`;
+
+// The app's spring (src/spring.ts, tapSpring: response 0.3, damping 1, starting speed 6/s) as linear(),
+// and the curve fitted to it (within 0.6%) for iOS versions that run linear() on the main thread.
+function springLinear() {
+  const w0 = 2 * Math.PI / 0.3, v0 = 6, at = (t) => 1 + (-1 + (v0 - w0) * t) * Math.exp(-w0 * t);
+  let end = 0.05; for (let t = 1 / 120; t < 1; t += 1 / 120) { end = t; if (Math.abs(1 - at(t)) < 0.004) break; }
+  const v = []; for (let i = 0; i <= 40; i++) v.push((i === 40 ? 1 : at(end * i / 40)).toFixed(4));
+  return { easing: `linear(${v.join(",")})`, duration: Math.round(end * 1000) };
+}
+const SPRING = springLinear(), FITTED = { easing: "cubic-bezier(0.256, 0.653, 0.239, 1)", duration: 358 };
+let useLinear = false;
+const curve = () => (useLinear && linearOk ? SPRING : FITTED);
+const showCurve = () => { $("#curve").textContent = useLinear ? `curve: linear() ${SPRING.duration} ms` : "curve: fitted 358 ms"; };
+$("#curve").onclick = () => { useLinear = !useLinear; showCurve(); say(`curve → ${useLinear ? "linear()" : "fitted"}`); }; showCurve();
+
+// The same fake work as RITMO for every open.
+const busy = (ms) => { const t = performance.now(); while (performance.now() - t < ms) {} };
+const frame = () => new Promise((r) => requestAnimationFrame(() => r()));
+
+// Where the sheet is on every frame (share of the way up), for the first 600 ms.
+function watch(tag, el, height, t0, dlg = el.closest("dialog") || el) {
+  const out = [];
+  const f = () => {
+    const t = performance.now() - t0;
+    if (!dlg.open) { say(`${tag} ${out.filter((_, i) => i < 8 || i % 4 === 0).slice(0, 16).join(" ")} · closed`); return; }
+    const up = Math.max(0, Math.min(1, (innerHeight - el.getBoundingClientRect().top) / height));
+    out.push(`${Math.round(t)}:${Math.round(up * 100)}`);
+    if (t < 600) requestAnimationFrame(f); else say(`${tag} ${out.filter((_, i) => i < 8 || i % 4 === 0).slice(0, 16).join(" ")}`);
+  };
+  requestAnimationFrame(f);
+}
+let kind = "", anim = null, dimAnim = null, closing = false;
+
+// (a) today's motion.
+async function openA() {
+  kind = "a"; closing = false; const t0 = performance.now();
+  sh.className = "sheet a-in"; sh.showModal(); busy(80);
+  watch("a open", sh, sh.offsetHeight, t0);
+  await frame(); busy(50); setTimeout(() => busy(80), 40);
+  sh.addEventListener("animationend", () => sh.classList.remove("a-in"), { once: true });
+}
+function closeA() {
+  const t0 = performance.now(); sh.className = "sheet a-out";
+  watch("a close", sh, sh.offsetHeight, t0);
+  sh.addEventListener("animationend", () => { sh.close(); sh.className = "sheet"; }, { once: true });
+}
+
+// (b) option A: held at the bottom, started on the first drawn frame, dim on the same clock, no fade, reversible.
+function dimTo(show, c) {
+  try {
+    dimAnim?.cancel();
+    dimAnim = sh.animate([{ filter: `opacity(${show ? 0 : 1})` }, { filter: `opacity(${show ? 1 : 0})` }],
+      { duration: c.duration, easing: c.easing, fill: "forwards", pseudoElement: "::backdrop" });
+    return "dim: ::backdrop animated";
+  } catch {
+    sh.style.setProperty("--b-dur", c.duration + "ms"); sh.style.setProperty("--b-ease", c.easing);
+    sh.classList.add("b-dim"); sh.classList.toggle("b-hide", !show);
+    return "dim: ::backdrop transition";
+  }
+}
+async function openB() {
+  kind = "b"; closing = false; const t0 = performance.now();
+  sh.className = "sheet b-hide"; sh.style.transform = "translateY(100%)"; sh.showModal(); busy(80);
+  await frame(); busy(50);          // the first drawn frame shows the sheet at the bottom
+  await frame();                     // start on the next one
+  const c = curve(), start = performance.now();
+  watch(`b open (${c === SPRING ? "linear" : "fitted"}, start +${Math.round(start - t0)})`, sh, sh.offsetHeight, start);
+  anim = sh.animate([{ transform: "translateY(100%)" }, { transform: "translateY(0)" }], { duration: c.duration, easing: c.easing, fill: "both" });
+  const how = dimTo(true, c);
+  setTimeout(() => busy(80), 40);   // main thread busy while it moves: a compositor animation keeps going
+  anim.finished.then(() => { if (closing) return; sh.style.transform = ""; anim.cancel(); anim = null; say(`b settled · ${how}`); }).catch(() => {});
+}
+function closeB() {
+  closing = true; const c = curve(), t0 = performance.now();
+  const m = new DOMMatrix(getComputedStyle(sh).transform), from = m.m42, h = sh.offsetHeight; // where it is now (mid-opening too)
+  anim?.cancel(); sh.style.transform = `translateY(${from}px)`;
+  const left = Math.max(0.15, 1 - from / h);   // a shorter way down takes a little less time
+  watch(`b close from ${Math.round((1 - from / h) * 100)}%`, sh, h, t0);
+  anim = sh.animate([{ transform: `translateY(${from}px)` }, { transform: "translateY(100%)" }],
+    { duration: Math.round(c.duration * (0.6 + 0.4 * left)), easing: c.easing, fill: "forwards" });
+  dimTo(false, c);
+  anim.finished.then(() => { sh.close(); anim.cancel(); dimAnim?.cancel(); sh.style.transform = ""; sh.className = "sheet"; }).catch(() => {});
+}
+
+// (c) scroll-snap sheet: opened and closed by scrolling the dialog; the dim follows the scroll.
+const panel = $(".panel", sn), dimEl = $(".dim", sn);
+const snapMax = () => sn.scrollHeight - sn.clientHeight;
+sn.addEventListener("scroll", () => {
+  const p = snapMax() > 0 ? sn.scrollTop / snapMax() : 0;
+  dimEl.style.opacity = p.toFixed(3);
+  if (sn.open && !closing && kind === "c" && sn.dataset.ready && sn.scrollTop < 4) { closing = true; sn.close(); say("c closed by pulling down"); }
+}, { passive: true });
+async function openC() {
+  kind = "c"; closing = false; delete sn.dataset.ready; const t0 = performance.now();
+  sn.showModal(); sn.scrollTop = 0; busy(80);
+  await frame(); busy(50);
+  watch("c open", panel, panel.offsetHeight, performance.now());
+  sn.scrollTo({ top: snapMax(), behavior: "smooth" }); setTimeout(() => busy(80), 40);
+  setTimeout(() => { sn.dataset.ready = "1"; say(`c after 1 s: ${Math.round(sn.scrollTop)} of ${snapMax()} (${sn.scrollTop >= snapMax() - 2 ? "open" : "NOT fully open"})`); }, 1000);
+}
+function closeC() { closing = true; const t0 = performance.now(); watch("c close", panel, panel.offsetHeight, t0); sn.scrollTo({ top: 0, behavior: "smooth" }); setTimeout(() => sn.close(), 700); }
+
+// Typing in (b) and (c): where the sheet is with the keyboard up and after it goes.
+for (const d of [sh, sn]) {
+  const field = $(".search", d), box = d === sh ? sh : panel;
+  const top = () => Math.round(box.getBoundingClientRect().top);
+  field.addEventListener("focus", () => { const before = top(); setTimeout(() => { const vv = visualViewport;
+    say(`${kind} typing: top ${before}→${top()} · visible ${Math.round(vv.height)} @${Math.round(vv.offsetTop)}${d === sn ? ` · scroll ${Math.round(sn.scrollTop)}/${snapMax()}` : ""}`); }, 900); });
+  field.addEventListener("blur", () => setTimeout(() => say(`${kind} keyboard gone: top ${top()}${d === sn ? ` · scroll ${Math.round(sn.scrollTop)}/${snapMax()}` : ""}`), 900));
+}
+
+$("#ba").onclick = openA; $("#bb").onclick = openB;
+$("#bi").onclick = async () => { const go = openB(); await go; setTimeout(() => { say("✕ pressed while opening"); closeB(); }, 100); }; $("#bc").onclick = openC;
+$(".x", sh).onclick = () => (kind === "a" ? closeA() : closeB());
+$(".x", sn).onclick = closeC;
+sh.addEventListener("cancel", (e) => { e.preventDefault(); kind === "a" ? closeA() : closeB(); });
+say(`ready · fitted 358 ms · spring linear() ${SPRING.duration} ms`);
+</script>
+</body>
+</html>
