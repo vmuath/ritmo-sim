@@ -1,0 +1,51 @@
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Probe.xcodeproj -scheme Probe -destination id=BC6A77F4-74A4-4A2E-849A-B657AE507C67 -derivedDataPath dd -resultBundlePath out/probe.xcresult "-only-testing:ProbeUITests/SnapSheetTests" "TEST_RUNNER_PROBE_URL=http://localhost:8000/"
+    TEST_RUNNER_PROBE_URL = http://localhost:8000/
+2026-12-01 18:38:33.154 xcodebuild[5254:21564] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+Test Case '-[ProbeUITests.SnapSheetTests testSnapSheet]' started.
+PROBE 1796150373.495 screen (402.0, 874.0)
+PROBE 1796150401.668 load attempt 1: true
+PROBE 1796150404.796 kept 01-snap-safari
+PROBE 1796150412.827 NOT FOUND 'Share'
+PROBE 1796150413.739 tap 'Page Menu' at (90.0, 792.0, 48.0, 48.0)
+PROBE 1796150418.274 tap 'Share' at (90.0, 393.0, 250.0, 42.0)
+PROBE 1796150428.375 NOT FOUND 'Add to Home Screen'
+PROBE 1796150428.376 tap point (332.0,787.0) View More (position)
+PROBE 1796150436.204 tap 'Add to Home Screen' at (16.0, 612.0, 370.0, 50.33333333333337)
+PROBE 1796150451.412 kept 02-snap-add-screen
+PROBE 1796150452.651 tapped Add (snap)
+PROBE 1796150463.241 icon Snap sheet exists true hittable true
+PROBE 1796150490.705 Snap sheet first paint true after 25.9s
+PROBE 1796150492.972 kept 03-snap-open
+PROBE 1796150495.985 SEG open 1
+PROBE 1796150495.985 tap point (201.0,468.0) Open sheet
+PROBE 1796150499.880 kept 04-open-1
+PROBE 1796150499.880 SEG focus 1
+PROBE 1796150499.880 tap point (201.0,366.0) search field
+PROBE 1796150502.672 kept 05-typing-1
+PROBE 1796150511.644 icon Snap sheet exists true hittable true
+PROBE 1796150934.557 Snap sheet first paint false after 421.3s
+PROBE 1796150936.764 kept 06-back-1-open
+PROBE 1796150939.085 kept 07-after-blur-1
+PROBE 1796150939.085 SEG close 1
+PROBE 1796150939.085 tap point (358.0,276.0) close
+PROBE 1796150944.899 kept 08-closed-1
+PROBE 1796150944.899 SEG open 2
+PROBE 1796150944.900 tap point (201.0,468.0) Open sheet
+PROBE 1796150947.963 kept 09-open-2
+PROBE 1796150947.963 SEG focus 2
+PROBE 1796150947.963 tap point (201.0,366.0) search field
+PROBE 1796150950.954 kept 10-typing-2
+PROBE 1796150962.943 icon Snap sheet exists true hittable true
+PROBE 1796151386.197 Snap sheet first paint false after 421.2s
+PROBE 1796151388.475 kept 11-back-2-open
+PROBE 1796151390.687 kept 12-after-blur-2
+PROBE 1796151390.688 SEG close 2
+PROBE 1796151390.688 tap point (358.0,276.0) close
+PROBE 1796151394.329 kept 13-closed-2
+Test Case '-[ProbeUITests.SnapSheetTests testSnapSheet]' passed (1042.563 seconds).
+Test Suite 'SnapSheetTests' passed at 2026-12-01 18:56:55.140.
+Test Suite 'ProbeUITests.xctest' passed at 2026-12-01 18:56:55.141.
+Test Suite 'Selected tests' passed at 2026-12-01 18:56:55.141.
+2026-12-01 18:56:56.139 xcodebuild[5254:21564] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-01 18:56:56.228 xcodebuild[5254:21564] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-01 18:56:56.278 xcodebuild[5254:21564] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).

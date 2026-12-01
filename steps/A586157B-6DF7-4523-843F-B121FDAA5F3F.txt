@@ -1,0 +1,40 @@
+1796150373.495 screen (402.0, 874.0)
+1796150401.668 load attempt 1: true
+1796150404.796 kept 01-snap-safari
+1796150412.827 NOT FOUND 'Share'
+1796150413.739 tap 'Page Menu' at (90.0, 792.0, 48.0, 48.0)
+1796150418.274 tap 'Share' at (90.0, 393.0, 250.0, 42.0)
+1796150428.375 NOT FOUND 'Add to Home Screen'
+1796150428.376 tap point (332.0,787.0) View More (position)
+1796150436.204 tap 'Add to Home Screen' at (16.0, 612.0, 370.0, 50.33333333333337)
+1796150451.412 kept 02-snap-add-screen
+1796150452.651 tapped Add (snap)
+1796150463.241 icon Snap sheet exists true hittable true
+1796150490.705 Snap sheet first paint true after 25.9s
+1796150492.972 kept 03-snap-open
+1796150495.985 SEG open 1
+1796150495.985 tap point (201.0,468.0) Open sheet
+1796150499.880 kept 04-open-1
+1796150499.880 SEG focus 1
+1796150499.880 tap point (201.0,366.0) search field
+1796150502.672 kept 05-typing-1
+1796150511.644 icon Snap sheet exists true hittable true
+1796150934.557 Snap sheet first paint false after 421.3s
+1796150936.764 kept 06-back-1-open
+1796150939.085 kept 07-after-blur-1
+1796150939.085 SEG close 1
+1796150939.085 tap point (358.0,276.0) close
+1796150944.899 kept 08-closed-1
+1796150944.899 SEG open 2
+1796150944.900 tap point (201.0,468.0) Open sheet
+1796150947.963 kept 09-open-2
+1796150947.963 SEG focus 2
+1796150947.963 tap point (201.0,366.0) search field
+1796150950.954 kept 10-typing-2
+1796150962.943 icon Snap sheet exists true hittable true
+1796151386.197 Snap sheet first paint false after 421.2s
+1796151388.475 kept 11-back-2-open
+1796151390.687 kept 12-after-blur-2
+1796151390.688 SEG close 2
+1796151390.688 tap point (358.0,276.0) close
+1796151394.329 kept 13-closed-2
