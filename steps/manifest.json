@@ -1,0 +1,71 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "EC835211-70BF-4C19-A627-8AF39B0A5F64",
+        "deviceName" : "probe",
+        "exportedFileName" : "A095C0F4-D686-47A2-BD38-15318756512B.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "zz-log_0_39FBBC44-2E0D-4ED2-AF35-DC034DC78555.txt",
+        "timestamp" : 1796149443.098
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "EC835211-70BF-4C19-A627-8AF39B0A5F64",
+        "deviceName" : "probe",
+        "exportedFileName" : "3F5BBB1F-FBEE-4481-92E4-FF91C3A92334.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "03-snap-no-icon_0_8F281481-C674-443E-B40F-A7E455989359.txt",
+        "timestamp" : 1796149443.095
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "EC835211-70BF-4C19-A627-8AF39B0A5F64",
+        "deviceName" : "probe",
+        "exportedFileName" : "A0A21E49-9A97-4939-9B8B-13C9520B3A97.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "03-snap-no-icon_0_C8036DD7-851E-4B1A-9A94-1459105F959C.png",
+        "timestamp" : 1796149441.404
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "EC835211-70BF-4C19-A627-8AF39B0A5F64",
+        "deviceName" : "probe",
+        "exportedFileName" : "798FC32D-28C7-49BF-BFC9-0CE865BEDE64.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "02-snap-add-screen_0_E39D8BAB-F609-495F-A1FA-C5E5500FC3A7.txt",
+        "timestamp" : 1796149430.308
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "EC835211-70BF-4C19-A627-8AF39B0A5F64",
+        "deviceName" : "probe",
+        "exportedFileName" : "C4A4DE58-467D-4015-8312-DACEF3E23F57.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "02-snap-add-screen_0_3BB1542A-0429-4A19-9046-50E735062915.png",
+        "timestamp" : 1796149429.327
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "EC835211-70BF-4C19-A627-8AF39B0A5F64",
+        "deviceName" : "probe",
+        "exportedFileName" : "56E5DB33-97AD-4A4D-B087-9E95B751BD87.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "01-snap-safari_0_A27B1EDA-63C5-42A9-9AD9-2C4B88436124.txt",
+        "timestamp" : 1796149352.528
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "EC835211-70BF-4C19-A627-8AF39B0A5F64",
+        "deviceName" : "probe",
+        "exportedFileName" : "75D5F949-E789-4051-8D2B-E83360A596D9.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "01-snap-safari_0_F269B71E-D355-4BAF-B5BF-163F1FE5FA35.png",
+        "timestamp" : 1796149351.317
+      }
+    ],
+    "testIdentifier" : "SnapSheetTests/testSnapSheet()",
+    "testIdentifierURL" : "test://com.apple.xcode/Probe/ProbeUITests/SnapSheetTests/testSnapSheet"
+  }
+]

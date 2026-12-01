@@ -1,0 +1,12 @@
+1796149309.259 screen (402.0, 874.0)
+1796149348.742 load attempt 1: true
+1796149352.528 kept 01-snap-safari
+1796149361.594 NOT FOUND 'Share'
+1796149363.762 tap 'Page Menu' at (90.0, 792.0, 48.0, 48.0)
+1796149370.599 tap 'Share' at (90.0, 393.0, 250.0, 42.0)
+1796149382.851 NOT FOUND 'Add to Home Screen'
+1796149388.216 NOT FOUND 'Add to Home Screen'
+1796149430.309 kept 02-snap-add-screen
+1796149430.384 Add never enabled (snap)
+1796149441.076 icon Snap sheet exists false hittable false
+1796149443.096 kept 03-snap-no-icon

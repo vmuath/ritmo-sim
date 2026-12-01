@@ -1,0 +1,23 @@
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Probe.xcodeproj -scheme Probe -destination id=EC835211-70BF-4C19-A627-8AF39B0A5F64 -derivedDataPath dd -resultBundlePath out/probe.xcresult "-only-testing:ProbeUITests/SnapSheetTests" "TEST_RUNNER_PROBE_URL=http://localhost:8000/"
+    TEST_RUNNER_PROBE_URL = http://localhost:8000/
+2026-12-01 18:20:06.209 xcodebuild[4643:18789] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+Test Case '-[ProbeUITests.SnapSheetTests testSnapSheet]' started.
+PROBE 1796149309.259 screen (402.0, 874.0)
+PROBE 1796149348.742 load attempt 1: true
+PROBE 1796149352.528 kept 01-snap-safari
+PROBE 1796149361.594 NOT FOUND 'Share'
+PROBE 1796149363.762 tap 'Page Menu' at (90.0, 792.0, 48.0, 48.0)
+PROBE 1796149370.599 tap 'Share' at (90.0, 393.0, 250.0, 42.0)
+PROBE 1796149382.851 NOT FOUND 'Add to Home Screen'
+PROBE 1796149388.216 NOT FOUND 'Add to Home Screen'
+PROBE 1796149430.309 kept 02-snap-add-screen
+PROBE 1796149430.384 Add never enabled (snap)
+PROBE 1796149441.076 icon Snap sheet exists false hittable false
+PROBE 1796149443.096 kept 03-snap-no-icon
+Test Case '-[ProbeUITests.SnapSheetTests testSnapSheet]' passed (137.151 seconds).
+Test Suite 'SnapSheetTests' passed at 2026-12-01 18:24:05.565.
+Test Suite 'ProbeUITests.xctest' passed at 2026-12-01 18:24:05.569.
+Test Suite 'Selected tests' passed at 2026-12-01 18:24:05.570.
+2026-12-01 18:24:06.248 xcodebuild[4643:18789] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-01 18:24:06.257 xcodebuild[4643:18789] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-01 18:24:06.270 xcodebuild[4643:18789] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
