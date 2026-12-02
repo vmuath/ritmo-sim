@@ -1,0 +1,59 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "FF35F666-BFF8-4E1D-9F99-C3C17EC4EAD3",
+        "deviceName" : "probe",
+        "exportedFileName" : "62AD41DC-96B5-46DB-BE52-5D4CA6098A72.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "zz-log_0_56D6DF78-7E70-4448-A6D8-EE50D1E380E5.txt",
+        "timestamp" : 1796232160.93
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "FF35F666-BFF8-4E1D-9F99-C3C17EC4EAD3",
+        "deviceName" : "probe",
+        "exportedFileName" : "3C31999A-1BE7-45E4-B310-C7D5810D1713.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "01-ritmo-no-me_0_EC499135-D980-4534-A3EA-C2C417413613.txt",
+        "timestamp" : 1796232160.928
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "FF35F666-BFF8-4E1D-9F99-C3C17EC4EAD3",
+        "deviceName" : "probe",
+        "exportedFileName" : "65FECE4F-5C03-4389-B8F9-126F04E90CED.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "01-ritmo-no-me_0_17878F45-BF00-44C3-A955-BD81F020CE48.png",
+        "timestamp" : 1796232159.888
+      }
+    ],
+    "testIdentifier" : "FlickTests/testRitmo()",
+    "testIdentifierURL" : "test://com.apple.xcode/Probe/ProbeUITests/FlickTests/testRitmo"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "FF35F666-BFF8-4E1D-9F99-C3C17EC4EAD3",
+        "deviceName" : "probe",
+        "exportedFileName" : "A21FEBCE-865A-4C82-A3B2-B65C56387911.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "zz-log_0_614DBD20-525F-4AAE-A25C-7CE008F214CD.txt",
+        "timestamp" : 1796232210.328
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "FF35F666-BFF8-4E1D-9F99-C3C17EC4EAD3",
+        "deviceName" : "probe",
+        "exportedFileName" : "B0D99A41-BAC5-4BA0-90AD-50201B31BA0F.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "01-settings-end_0_63E66D62-9392-492E-B62E-03470BA139E9.png",
+        "timestamp" : 1796232210.327
+      }
+    ],
+    "testIdentifier" : "FlickTests/testSettings()",
+    "testIdentifierURL" : "test://com.apple.xcode/Probe/ProbeUITests/FlickTests/testSettings"
+  }
+]
