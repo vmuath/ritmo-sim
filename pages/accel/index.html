@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Accel test</title>
+<style>
+  body { margin: 0; font: 15px -apple-system, system-ui; background: #fff; }
+  .row { position: relative; height: 110px; border-bottom: 1px solid #ddd; }
+  .row span { position: absolute; left: 8px; top: 6px; font-size: 13px; color: #444; }
+  .box { position: absolute; left: 10px; top: 34px; width: 60px; height: 60px; border-radius: 12px; }
+  #a { background: #e53935; } #b { background: #1e88e5; } #c { background: #43a047; } #d { background: #222; }
+  #state { padding: 10px; font-size: 22px; font-weight: 700; }
+</style></head>
+<body>
+<div id="state">Accel test</div>
+<div class="row"><span>A · linear() spring</span><div class="box" id="a"></div></div>
+<div class="row"><span>B · 30 keyframes, linear between</span><div class="box" id="b"></div></div>
+<div class="row"><span>C · cubic-bezier</span><div class="box" id="c"></div></div>
+<div class="row"><span>D · JavaScript per frame (main thread)</span><div class="box" id="d"></div></div>
+<script>
+// Which animation keeps moving while the page's main thread is blocked? (iOS 27.2: WebKit 312407, linear() not accelerated.)
+const w0 = 2 * Math.PI / 0.3, at = (t) => 1 + (-1 + (6 - w0) * t) * Math.exp(-w0 * t);
+const DUR = 1000, DIST = 290, N = 30;
+const lin = `linear(${Array.from({ length: 41 }, (_, i) => at(0.6 * i / 40).toFixed(4)).join(",")})`;
+const frames = Array.from({ length: N + 1 }, (_, i) => ({ transform: `translateX(${(at(0.6 * i / N) * DIST).toFixed(2)}px)` }));
+const x = (v) => `translateX(${v}px)`, $ = (id) => document.getElementById(id), st = $("state");
+function run(n) {
+  for (const id of "abcd") { $(id).getAnimations().forEach((a) => a.cancel()); $(id).style.transform = ""; }
+  st.textContent = `Run ${n}: moving`;
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    $("a").animate([{ transform: x(0) }, { transform: x(DIST) }], { duration: DUR, easing: lin, fill: "forwards" });
+    $("b").animate(frames, { duration: DUR, easing: "linear", fill: "forwards" });
+    $("c").animate([{ transform: x(0) }, { transform: x(DIST) }], { duration: DUR, easing: "cubic-bezier(0.256, 0.653, 0.239, 1)", fill: "forwards" });
+    const t0 = performance.now(); const f = (now) => { const p = Math.min(1, (now - t0) / DUR); $("d").style.transform = x(at(0.6 * p) * DIST); if (p < 1) requestAnimationFrame(f); }; requestAnimationFrame(f);
+    setTimeout(() => { st.textContent = `Run ${n}: BLOCKED`; requestAnimationFrame(() => setTimeout(() => { const t = performance.now(); while (performance.now() - t < 700) {} st.textContent = `Run ${n}: free`; }, 0)); }, 60);
+  }));
+}
+let n = 0; setTimeout(function loop() { run(++n); if (n < 6) setTimeout(loop, 3000); }, 2500);
+</script></body></html>
