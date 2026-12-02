@@ -1,0 +1,16 @@
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Probe.xcodeproj -scheme Probe -destination id=209FA235-446A-4F3F-A1E1-330C33ED08D9 -derivedDataPath dd -resultBundlePath out/probe.xcresult "-only-testing:ProbeUITests/FlickTests/testRitmo" "TEST_RUNNER_PROBE_URL=https://preview.ritmoapp.pages.dev/"
+    TEST_RUNNER_PROBE_URL = https://preview.ritmoapp.pages.dev/
+2026-12-02 17:48:29.636 xcodebuild[5147:21634] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+Test Case '-[ProbeUITests.FlickTests testRitmo]' started.
+PROBE 1796233794.358 load attempt 1: true
+PROBE 1796233808.979 FLICK 900 from 120
+PROBE 1796233817.771 FLICK 1800 from 120
+PROBE 1796233826.195 FLICK 3200 from 120
+PROBE 1796233834.690 kept 01-ritmo-end
+Test Case '-[ProbeUITests.FlickTests testRitmo]' passed (111.328 seconds).
+Test Suite 'FlickTests' passed at 2026-12-02 17:51:08.567.
+Test Suite 'ProbeUITests.xctest' passed at 2026-12-02 17:51:08.578.
+Test Suite 'Selected tests' passed at 2026-12-02 17:51:08.579.
+2026-12-02 17:51:09.857 xcodebuild[5147:21634] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-02 17:51:09.875 xcodebuild[5147:21634] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-02 17:51:09.974 xcodebuild[5147:21634] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).

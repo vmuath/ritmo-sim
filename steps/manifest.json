@@ -1,0 +1,26 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "209FA235-446A-4F3F-A1E1-330C33ED08D9",
+        "deviceName" : "probe",
+        "exportedFileName" : "0DDB65A6-E26F-4077-A218-5B8D164FA13A.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "zz-log_0_6C689569-2A41-4BBA-9A5A-02A4EA73EA02.txt",
+        "timestamp" : 1796233834.69
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "209FA235-446A-4F3F-A1E1-330C33ED08D9",
+        "deviceName" : "probe",
+        "exportedFileName" : "1832E69B-016B-434C-AB0E-AC446B21015B.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "01-ritmo-end_0_50287903-F7FE-41C7-AD92-BF4B188FA342.png",
+        "timestamp" : 1796233834.68
+      }
+    ],
+    "testIdentifier" : "FlickTests/testRitmo()",
+    "testIdentifierURL" : "test://com.apple.xcode/Probe/ProbeUITests/FlickTests/testRitmo"
+  }
+]
