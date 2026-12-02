@@ -1,0 +1,13 @@
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Probe.xcodeproj -scheme Probe -destination id=9E4CAC95-C15A-4F10-828D-E05817EAD02E -derivedDataPath dd -resultBundlePath out/probe.xcresult "-only-testing:ProbeUITests/AccelTests" "TEST_RUNNER_PROBE_URL=http://localhost:8000/"
+    TEST_RUNNER_PROBE_URL = http://localhost:8000/
+2026-12-02 15:28:33.980 xcodebuild[3935:18397] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+Test Case '-[ProbeUITests.AccelTests testAccel]' started.
+PROBE 1796225363.661 kept 01-accel-loaded
+PROBE 1796225383.866 kept 02-accel-end
+Test Case '-[ProbeUITests.AccelTests testAccel]' passed (47.873 seconds).
+Test Suite 'AccelTests' passed at 2026-12-02 15:29:47.618.
+Test Suite 'ProbeUITests.xctest' passed at 2026-12-02 15:29:47.618.
+Test Suite 'Selected tests' passed at 2026-12-02 15:29:47.619.
+2026-12-02 15:29:51.556 xcodebuild[3935:18397] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-02 15:29:51.635 xcodebuild[3935:18397] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-02 15:29:51.719 xcodebuild[3935:18397] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).

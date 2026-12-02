@@ -1,0 +1,44 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9E4CAC95-C15A-4F10-828D-E05817EAD02E",
+        "deviceName" : "probe",
+        "exportedFileName" : "F7D20EBC-6729-491D-9E8B-035EC76D50D1.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "zz-log_0_C08CF233-0808-436C-B7E1-BB8EC7DC9189.txt",
+        "timestamp" : 1796225383.871
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9E4CAC95-C15A-4F10-828D-E05817EAD02E",
+        "deviceName" : "probe",
+        "exportedFileName" : "E72E744F-90B6-4243-B928-9B1488FC0E80.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "02-accel-end_0_AC956D5E-4951-45DA-823B-B0BCD7098AC8.png",
+        "timestamp" : 1796225383.865
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9E4CAC95-C15A-4F10-828D-E05817EAD02E",
+        "deviceName" : "probe",
+        "exportedFileName" : "B17600C7-81EC-47D3-967B-07A68B263668.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "01-accel-loaded_0_8C9250C1-9BDC-4D55-AA28-7E4839ECA3A6.txt",
+        "timestamp" : 1796225363.66
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9E4CAC95-C15A-4F10-828D-E05817EAD02E",
+        "deviceName" : "probe",
+        "exportedFileName" : "1E09D2B4-72A2-4BC0-8AAA-7FDD3FB3D574.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "01-accel-loaded_0_C7A758E5-BACF-4317-960E-9A8B4DBC3531.png",
+        "timestamp" : 1796225356.787
+      }
+    ],
+    "testIdentifier" : "AccelTests/testAccel()",
+    "testIdentifierURL" : "test://com.apple.xcode/Probe/ProbeUITests/AccelTests/testAccel"
+  }
+]
