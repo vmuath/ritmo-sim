@@ -1,7 +1,7 @@
 import XCTest
 
 /// Same force, same result? (Page motion, 2 Dec.) One scripted flick at fixed speeds, first in iOS Settings
-/// (General → back), then in RITMO Dev (Me → Goals → back) in Safari. The screen recording is measured afterwards.
+/// (General → back), then in RITMO Dev (Me → Habits → back) in Safari. The screen recording is measured afterwards.
 final class FlickTests: SimTestCase {
     let speeds: [CGFloat] = [900, 1800, 3200]
 
@@ -39,12 +39,12 @@ final class FlickTests: SimTestCase {
         for t in ["Continue", "Not Now", "Close"] { if let e = element(t, in: safari, timeout: 1) { e.tap() } }
         me.tap(); sleep(2)
         for v in speeds {
-            let goals = safari.webViews.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Goals'")).firstMatch
-            guard goals.waitForExistence(timeout: 8) else { log("no Goals row"); keep("ritmo-no-goals", tree: safari); break }
+            let goals = safari.webViews.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Habits'")).firstMatch
+            guard goals.waitForExistence(timeout: 8) else { log("no Habits row"); keep("ritmo-no-habits", tree: safari); break }
             goals.tap(); sleep(2)
-            flick(safari, v, from: 120); sleep(2)
+            flick(safari, v, from: 120); sleep(3)
         }
-        keep("ritmo-end")
+        sleep(4); keep("ritmo-end")
         saveLog()
     }
 }
