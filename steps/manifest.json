@@ -1,0 +1,44 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4C7F6DC1-7419-47A1-B3ED-A06850300438",
+        "deviceName" : "probe",
+        "exportedFileName" : "09A2E4A3-13FA-4517-B3DD-F09024DF78F7.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "zz-log_0_0D9D73E7-0C77-4365-8CF4-103ECC7941A3.txt",
+        "timestamp" : 1796233025.652
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4C7F6DC1-7419-47A1-B3ED-A06850300438",
+        "deviceName" : "probe",
+        "exportedFileName" : "796EBA0E-3529-4C48-A7B5-07F33BCF822A.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "02-ritmo-end_0_0F32F08C-E28B-4347-B218-9D71572CF330.png",
+        "timestamp" : 1796233025.651
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4C7F6DC1-7419-47A1-B3ED-A06850300438",
+        "deviceName" : "probe",
+        "exportedFileName" : "9B1E474A-BEEF-4CC5-BD41-3582A773A5D7.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "01-ritmo-no-goals_0_EB8538A3-E482-4D0F-8957-08330018C817.txt",
+        "timestamp" : 1796233025.42
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "4C7F6DC1-7419-47A1-B3ED-A06850300438",
+        "deviceName" : "probe",
+        "exportedFileName" : "33F65A76-69C4-4675-A290-CD6B617061DE.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "01-ritmo-no-goals_0_FAF14057-4D05-4F11-B282-7ED945615167.png",
+        "timestamp" : 1796233023.934
+      }
+    ],
+    "testIdentifier" : "FlickTests/testRitmo()",
+    "testIdentifierURL" : "test://com.apple.xcode/Probe/ProbeUITests/FlickTests/testRitmo"
+  }
+]

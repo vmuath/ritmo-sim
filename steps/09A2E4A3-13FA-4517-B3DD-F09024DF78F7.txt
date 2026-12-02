@@ -1,0 +1,6 @@
+1796232990.777 load attempt 1: false
+1796232998.501 load attempt 2: true
+1796233012.214 FLICK 900 from 120
+1796233023.683 no Goals row
+1796233025.421 kept 01-ritmo-no-goals
+1796233025.651 kept 02-ritmo-end

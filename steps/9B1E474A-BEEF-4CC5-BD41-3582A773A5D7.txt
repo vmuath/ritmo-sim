@@ -1,0 +1,95 @@
+Attributes: Application, 0x111882bc0, pid: 7101, label: 'Safari'
+Element subtree:
+ →Application, 0x111882bc0, pid: 7101, label: 'Safari'
+    Window (Main), 0x111882d00, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x111882e40, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x111882f80, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x1118830c0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SafariWindow?View=Narrow&BarsKeptMinimized=false&UUID=ACCD0A29-5702-4D9C-8C1A-70B910983FAB&UsingLoweredBar=true&IsSecure=true&IsTabBarAvailable=false'
+            Other, 0x111883200, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x111883340, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x111883480, {{0.0, 0.0}, {402.0, 49.0}}
+                  Other, 0x1118835c0, {{0.0, 0.0}, {402.0, 49.0}}
+                  Other, 0x111883700, {{0.0, 0.0}, {402.0, 49.0}}
+                Other, 0x111883840, {{0.0, 0.0}, {402.0, 62.0}}
+                ScrollView, 0x111883980, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x111883ac0, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x111883c00, {{0.0, 0.0}, {402.0, 102.0}}
+                  Other, 0x111883d40, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x111883e80, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'TabDocument?IsLoadedUsingDesktopUserAgent=false&InReaderMode=false&UUID=BE826EEA-16FB-4791-B902-35E1F5A66DBB&IsPrivate=false&IsPageLoaded=true&WebViewProcessID=7196'
+                    WebView, 0x10526f0c0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'WebView'
+                      WebView, 0x10526f480, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x108091f40, {{0.0, 0.0}, {402.0, 62.0}}
+                        Other, 0x109330500, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x109330640, {{0.0, 736.0}, {402.0, 138.0}}
+                        Other, 0x109330780, {{0.0, 0.0}, {402.0, 874.0}}
+                        WebView, 0x1093308c0, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x109330a00, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x109330b40, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x109330c80, {{0.0, 62.0}, {402.0, 874.0}}
+                                Other, 0x109330dc0, {{0.0, 62.0}, {402.0, 714.0}}, label: 'RITMO Dev'
+                                  Other, 0x109330f00, {{0.0, 0.0}, {0.0, 0.0}}, Disabled
+                                  Other, 0x109331180, {{0.0, 285.0}, {402.0, 491.0}}, label: 'Daily nutrition goals, web dialog'
+                                    Button, 0x1093312c0, {{0.0, 285.0}, {402.0, 29.0}}, label: 'Dismiss sheet', Focused
+                                    Other, 0x109331540, {{0.0, 313.0}, {402.0, 57.0}}, label: 'banner'
+                                      Other, 0x109331680, {{20.0, 320.0}, {303.0, 31.0}}, label: 'Daily nutrition goals', value: 2
+                                        StaticText, 0x109331900, {{20.0, 322.0}, {190.0, 28.0}}, label: 'Daily nutrition goals', value: Daily nutrition go...
+                                      Button, 0x109333340, {{338.0, 313.0}, {44.0, 45.0}}, label: 'Close'
+                                    Other, 0x109332080, {{20.0, 377.0}, {362.0, 375.0}}, label: 'form'
+                                      Other, 0x1093321c0, {{20.0, 377.0}, {362.0, 69.0}}
+                                        StaticText, 0x109331f40, {{36.0, 401.0}, {59.0, 21.0}}, label: 'Calories', value: Calories
+                                        TextField, 0x109332800, {{244.0, 389.0}, {90.0, 45.0}}, label: 'Daily calories goal', value: 2200
+                                        StaticText, 0x109331e00, {{341.0, 403.0}, {25.0, 18.0}}, label: 'kcal', value: kcal
+                                      Other, 0x109332580, {{20.0, 445.0}, {362.0, 69.0}}
+                                        StaticText, 0x1093326c0, {{36.0, 469.0}, {52.0, 21.0}}, label: 'Protein', value: Protein
+                                        TextField, 0x109332d00, {{244.0, 457.0}, {90.0, 45.0}}, label: 'Daily protein goal', value: 140
+                                        StaticText, 0x109332440, {{358.0, 471.0}, {8.0, 18.0}}, label: 'g', value: g
+                                      Other, 0x109332a80, {{20.0, 513.0}, {362.0, 70.0}}
+                                        StaticText, 0x109332bc0, {{36.0, 538.0}, {44.0, 21.0}}, label: 'Carbs', value: Carbs
+                                        TextField, 0x109333200, {{244.0, 526.0}, {90.0, 45.0}}, label: 'Daily carbs goal', value: 250
+                                        StaticText, 0x109332940, {{358.0, 539.0}, {8.0, 18.0}}, label: 'g', value: g
+                                      Other, 0x109332f80, {{20.0, 582.0}, {362.0, 69.0}}
+                                        StaticText, 0x1093330c0, {{36.0, 606.0}, {23.0, 21.0}}, label: 'Fat', value: Fat
+                                        TextField, 0x109333700, {{244.0, 594.0}, {90.0, 45.0}}, label: 'Daily fat goal', value: 70
+                                        StaticText, 0x109332e40, {{358.0, 608.0}, {8.0, 17.0}}, label: 'g', value: g
+                                      Other, 0x109333480, {{24.0, 660.0}, {354.0, 21.0}}
+                                        StaticText, 0x1093335c0, {{24.0, 661.0}, {345.0, 18.0}}, label: 'Changes apply from today. Earlier dates keep their goals.', value: Changes apply from...
+                                      Button, 0x109332300, {{20.0, 704.0}, {362.0, 48.0}}, label: 'Save goals'
+                        Other, 0x109333980, {{0.0, 776.0}, {402.0, 98.0}}
+                  Other, 0x109333ac0, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                    Other, 0x109333840, {{334.3, 868.0}, {7.0, 3.0}}
+                  Other, 0x109331b80, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                    Other, 0x1093317c0, {{334.3, 868.0}, {7.0, 3.0}}
+            Other, 0x1093d4000, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'CapsuleViewController'
+              Other, 0x1093d4140, {{0.0, 776.0}, {402.0, 98.0}}
+                Other, 0x1093d4280, {{0.0, 776.0}, {402.0, 98.0}}
+                  Other, 0x1093d43c0, {{0.0, 776.0}, {402.0, 98.0}}
+                    Other, 0x1093d4500, {{0.0, 776.0}, {402.0, 98.0}}
+                      Other, 0x1093d4640, {{0.0, 776.0}, {402.0, 98.0}}
+                        Other, 0x1093d4780, {{0.0, 776.0}, {402.0, 98.0}}
+                          Other, 0x1093d48c0, {{0.0, 776.0}, {402.0, 98.0}}
+                      Other, 0x1093d4a00, {{0.0, 776.0}, {402.0, 98.0}}
+                        Other, 0x1093d4b40, {{0.0, 776.0}, {402.0, 98.0}}
+                Other, 0x1093d4c80, {{34.0, 792.0}, {48.0, 48.0}}
+                  Other, 0x1093d4dc0, {{34.0, 792.0}, {48.0, 48.0}}
+                    Button, 0x1093d4f00, {{34.0, 792.0}, {48.0, 48.0}}, identifier: 'BackButton', label: 'Back'
+                Other, 0x1093d5040, {{90.0, 792.0}, {222.0, 48.0}}
+                  Other, 0x1093d5180, {{90.0, 792.0}, {222.0, 48.0}}
+                    Other, 0x1093d52c0, {{90.0, 792.0}, {222.0, 48.0}}
+                      Other, 0x1093d5400, {{90.0, 792.0}, {222.0, 48.0}}, identifier: 'CapsuleNavigationBar?isSelected=true&isDistractionControlOverlayUp=false', Selected
+                        Button, 0x1093d5540, {{90.0, 792.0}, {48.0, 48.0}}, identifier: 'MoreMenuButton', label: 'Page Menu'
+                          StaticText, 0x1093d5680, {{90.0, 792.0}, {0.0, 0.0}}
+                        TextField, 0x1093d57c0, {{140.0, 806.0}, {128.3, 20.3}}, identifier: 'TabBarItemTitle', label: 'Address', value: ‎preview.ritmoapp....
+                        Button, 0x1093d5900, {{281.3, 805.3}, {17.7, 21.7}}, identifier: 'ReloadButton', label: 'refresh'
+                Other, 0x1093d5a40, {{320.0, 792.0}, {48.0, 48.0}}
+                  Other, 0x1093d5b80, {{320.0, 792.0}, {48.0, 48.0}}
+                    Button, 0x1093d5cc0, {{320.0, 792.0}, {48.0, 48.0}}, identifier: 'TabOverviewButton', label: 'Tabs'
+    Window, 0x1093d5e00, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x1093d5f40, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x1093d6080, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x111882bc0, pid: 7101, label: 'Safari'
+Query chain:
+ →Find: Application 'com.apple.mobilesafari'
+  Output: {
+    Application, 0x1093d61c0, pid: 7101, label: 'Safari'
+  }
