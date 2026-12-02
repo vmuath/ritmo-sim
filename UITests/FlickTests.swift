@@ -28,9 +28,13 @@ final class FlickTests: SimTestCase {
 
     func testRitmo() throws {
         safari.launch()
-        XCUIDevice.shared.system.open(URL(string: "https://preview.ritmoapp.pages.dev/")!)
         let me = safari.webViews.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Me'")).firstMatch
-        guard me.waitForExistence(timeout: 60) else { log("no Me tab"); keep("ritmo-no-me", tree: safari); saveLog(); return }
+        for attempt in 1...4 where !me.exists {
+            XCUIDevice.shared.system.open(URL(string: "https://preview.ritmoapp.pages.dev/")!)
+            _ = me.waitForExistence(timeout: 40)
+            log("load attempt \(attempt): \(me.exists)")
+        }
+        guard me.exists else { log("no Me tab"); keep("ritmo-no-me", tree: safari); saveLog(); return }
         sleep(2)
         for t in ["Continue", "Not Now", "Close"] { if let e = element(t, in: safari, timeout: 1) { e.tap() } }
         me.tap(); sleep(2)
