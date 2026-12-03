@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Strip test">
+<title>Strip test</title>
+<!--
+  RITMO clock strip (DECISION_CLOCK_STRIP_2026-12-03, option A), 3 Dec 2026.
+  A throwaway page on its own address: it never touches RITMO's diary.
+  The status-bar style is written in the HTML as "default", like RITMO, so this page sits below the clock as RITMO does.
+  Two dims on the same sheet motion as RITMO 1.52.0 (cubic-bezier(0.256,0.653,0.239,1), 358 ms; the dim on ::backdrop
+  faded by filter: opacity()):
+    A  RITMO's dim as it is: #00000055, backdrop-filter none.
+    B  the same dim with backdrop-filter: blur(0px), which reports say iOS can't sample (vue-final-modal PR 537).
+  Watch the strip behind the clock: does it step at once on opening and stay dark after closing (A), or not (B)?
+-->
+<style>
+  :root { --bg: #f4f2ec; --text: #151a19; --muted: #6b706e; }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.35 -apple-system, system-ui, sans-serif; }
+  main { padding: 16px 16px 40px; }
+  h1 { font-size: 28px; margin: 8px 0 4px; }
+  p { color: var(--muted); font-size: 14px; margin: 0 0 16px; }
+  .row { display: flex; gap: 8px; }
+  .row button { flex: 1; padding: 16px 6px; border: 0; border-radius: 14px; background: var(--text); color: #fff; font: inherit; font-weight: 600; }
+  #which { margin-top: 14px; font-weight: 600; }
+  .filler { height: 900px; background: repeating-linear-gradient(#fff 0 56px, var(--bg) 56px 64px); border-radius: 22px; margin-top: 16px; }
+  dialog.sheet { position: fixed; inset: auto 0 0; margin: 0 auto; width: 100%; max-width: 560px; height: 82vh; max-height: none;
+    border: 0; border-radius: 26px 26px 0 0; background: var(--bg); padding: 20px; color: var(--text); }
+  dialog.sheet::backdrop { background: #00000055; backdrop-filter: none; -webkit-backdrop-filter: none; }
+  dialog.sheet.b::backdrop { backdrop-filter: blur(0px); -webkit-backdrop-filter: blur(0px); }
+  dialog.sheet h2 { margin: 0 0 12px; font-size: 22px; }
+  dialog.sheet button { padding: 14px 20px; border: 0; border-radius: 999px; background: var(--text); color: #fff; font: inherit; font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Strip test</h1>
+  <p>Start a screen recording. Tap A, close it, twice. Then B, twice. Watch the strip behind the clock.</p>
+  <div class="row">
+    <button id="openA">A · as RITMO</button>
+    <button id="openB">B · with blur(0)</button>
+  </div>
+  <div id="which">Last: none</div>
+  <div class="filler"></div>
+</main>
+<dialog class="sheet" id="sheet"><h2 id="title">Sheet</h2><button id="close">Close</button></dialog>
+<script>
+  const EASE = "cubic-bezier(0.256,0.653,0.239,1)", MS = 358;
+  const sheet = document.getElementById("sheet");
+  const which = document.getElementById("which");
+  let busy = false;
+  function open(kind) {
+    if (busy) return; busy = true;
+    sheet.classList.toggle("b", kind === "B");
+    document.getElementById("title").textContent = kind === "B" ? "B · dim with blur(0)" : "A · dim as RITMO";
+    which.textContent = "Last: " + (kind === "B" ? "B · with blur(0)" : "A · as RITMO");
+    sheet.showModal();
+    // Start on the first drawn frame, as RITMO 1.50.0 does.
+    sheet.style.transform = "translateY(100%)";
+    requestAnimationFrame(() => {
+      sheet.animate([{ transform: "translateY(100%)" }, { transform: "translateY(0)" }], { duration: MS, easing: EASE, fill: "forwards" });
+      sheet.animate([{ filter: "opacity(0)" }, { filter: "opacity(1)" }], { duration: MS, easing: EASE, fill: "forwards", pseudoElement: "::backdrop" });
+      setTimeout(() => { busy = false; }, MS);
+    });
+  }
+  function close() {
+    if (busy) return; busy = true;
+    const a = sheet.animate([{ transform: "translateY(0)" }, { transform: "translateY(100%)" }], { duration: MS, easing: EASE, fill: "forwards" });
+    sheet.animate([{ filter: "opacity(1)" }, { filter: "opacity(0)" }], { duration: MS, easing: EASE, fill: "forwards", pseudoElement: "::backdrop" });
+    a.finished.then(() => { sheet.getAnimations({ subtree: true }).forEach((x) => x.cancel()); sheet.close(); sheet.style.transform = ""; busy = false; });
+  }
+  document.getElementById("openA").onclick = () => open("A");
+  document.getElementById("openB").onclick = () => open("B");
+  document.getElementById("close").onclick = close;
+  sheet.addEventListener("cancel", (e) => { e.preventDefault(); close(); });
+</script>
+</body>
+</html>
