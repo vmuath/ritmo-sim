@@ -1,0 +1,55 @@
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Probe.xcodeproj -scheme Probe -destination id=D7A9D14D-82B1-41FC-8BCE-991D09C2CF99 -derivedDataPath dd -resultBundlePath out/probe.xcresult "-only-testing:ProbeUITests/StatusBarTests" "TEST_RUNNER_PROBE_URL=https://preview.ritmoapp.pages.dev/"
+    TEST_RUNNER_PROBE_URL = https://preview.ritmoapp.pages.dev/
+2026-12-03 13:20:00.775 xcodebuild[4399:19496] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+Test Case '-[ProbeUITests.StatusBarTests testStatusBar]' started.
+PROBE 1796304035.856 screen (402.0, 874.0)
+PROBE 1796304059.903 load attempt 1: true
+PROBE 1796304062.524 kept 01-def-safari
+PROBE 1796304070.318 NOT FOUND 'Share'
+PROBE 1796304070.746 tap 'Page Menu' at (90.0, 792.0, 48.0, 48.0)
+PROBE 1796304075.367 tap 'Share' at (90.0, 330.0, 250.0, 42.0)
+PROBE 1796304082.119 expand share sheet
+PROBE 1796304086.163 tap 'Add to Home Screen' at (16.0, 612.0, 370.0, 50.33333333333337)
+PROBE 1796304097.194 kept 02-def-add-screen
+PROBE 1796304098.669 tapped Add (def)
+PROBE 1796304109.614 icon SB default exists true hittable true
+PROBE 1796304161.443 SB default first paint true after 49.7s
+PROBE 1796304163.608 kept 03-def-open
+PROBE 1796304165.820 kept 04-def-readings
+PROBE 1796304167.108 tap 'Dim' at (20.0, 582.0, 362.0, 51.0)
+PROBE 1796304168.274 kept 05-def-dim-mid
+PROBE 1796304170.447 kept 06-def-dim-on
+PROBE 1796304170.842 tap 'Dim' at (20.0, 582.0, 362.0, 51.0)
+PROBE 1796304173.535 kept 07-def-dim-off
+PROBE 1796304173.944 tap 'Use translucent' at (20.0, 662.0, 175.0, 51.0)
+PROBE 1796304179.006 kept 08-def-switched-reload
+PROBE 1796304210.116 icon SB default exists true hittable true
+PROBE 1796304235.611 SB default first paint true after 18.0s
+PROBE 1796304237.864 kept 09-def-relaunch-open
+PROBE 1796304240.190 kept 10-def-switched-relaunch
+PROBE 1796304240.190 tap point (201.0,546.0) 'Dim' by position
+PROBE 1796304243.220 kept 11-def-switched-dim-mid
+PROBE 1796304245.404 kept 12-def-switched-dim-on
+PROBE 1796304245.404 tap point (201.0,546.0) 'Dim' by position
+PROBE 1796304249.388 kept 13-def-switched-dim-off
+PROBE 1796304249.388 tap point (201.0,706.0) 'Dark top' by position
+PROBE 1796304252.635 kept 14-def-switched-dark-top
+PROBE 1796304252.635 tap point (201.0,546.0) 'Dim' by position
+PROBE 1796304254.488 kept 15-def-switched-dark-dim-mid
+PROBE 1796304256.753 kept 16-def-switched-dark-dim-on
+PROBE 1796304256.753 tap point (201.0,546.0) 'Dim' by position
+PROBE 1796304261.462 kept 17-def-switched-dark-dim-off
+PROBE 1796304261.462 tap point (201.0,706.0) 'Dark top' by position
+PROBE 1796304266.643 kept 18-def-switched-light-again
+PROBE 1796304266.643 tap point (290.0,626.0) 'Use default' by position
+PROBE 1796304289.964 icon SB default exists true hittable true
+PROBE 1796304303.334 SB default first paint true after 5.4s
+PROBE 1796304305.898 kept 19-def-back-open
+PROBE 1796304308.110 kept 20-def-back-to-default
+Test Case '-[ProbeUITests.StatusBarTests testStatusBar]' passed (327.703 seconds).
+Test Suite 'StatusBarTests' passed at 2026-12-03 13:26:02.987.
+Test Suite 'ProbeUITests.xctest' passed at 2026-12-03 13:26:02.991.
+Test Suite 'Selected tests' passed at 2026-12-03 13:26:02.992.
+2026-12-03 13:26:04.681 xcodebuild[4399:19496] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-03 13:26:04.693 xcodebuild[4399:19496] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-03 13:26:05.024 xcodebuild[4399:19496] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).

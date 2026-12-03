@@ -1,0 +1,44 @@
+1796304035.856 screen (402.0, 874.0)
+1796304059.903 load attempt 1: true
+1796304062.524 kept 01-def-safari
+1796304070.318 NOT FOUND 'Share'
+1796304070.746 tap 'Page Menu' at (90.0, 792.0, 48.0, 48.0)
+1796304075.367 tap 'Share' at (90.0, 330.0, 250.0, 42.0)
+1796304082.119 expand share sheet
+1796304086.163 tap 'Add to Home Screen' at (16.0, 612.0, 370.0, 50.33333333333337)
+1796304097.194 kept 02-def-add-screen
+1796304098.669 tapped Add (def)
+1796304109.614 icon SB default exists true hittable true
+1796304161.443 SB default first paint true after 49.7s
+1796304163.608 kept 03-def-open
+1796304165.820 kept 04-def-readings
+1796304167.108 tap 'Dim' at (20.0, 582.0, 362.0, 51.0)
+1796304168.274 kept 05-def-dim-mid
+1796304170.447 kept 06-def-dim-on
+1796304170.842 tap 'Dim' at (20.0, 582.0, 362.0, 51.0)
+1796304173.535 kept 07-def-dim-off
+1796304173.944 tap 'Use translucent' at (20.0, 662.0, 175.0, 51.0)
+1796304179.006 kept 08-def-switched-reload
+1796304210.116 icon SB default exists true hittable true
+1796304235.611 SB default first paint true after 18.0s
+1796304237.864 kept 09-def-relaunch-open
+1796304240.190 kept 10-def-switched-relaunch
+1796304240.190 tap point (201.0,546.0) 'Dim' by position
+1796304243.220 kept 11-def-switched-dim-mid
+1796304245.404 kept 12-def-switched-dim-on
+1796304245.404 tap point (201.0,546.0) 'Dim' by position
+1796304249.388 kept 13-def-switched-dim-off
+1796304249.388 tap point (201.0,706.0) 'Dark top' by position
+1796304252.635 kept 14-def-switched-dark-top
+1796304252.635 tap point (201.0,546.0) 'Dim' by position
+1796304254.488 kept 15-def-switched-dark-dim-mid
+1796304256.753 kept 16-def-switched-dark-dim-on
+1796304256.753 tap point (201.0,546.0) 'Dim' by position
+1796304261.462 kept 17-def-switched-dark-dim-off
+1796304261.462 tap point (201.0,706.0) 'Dark top' by position
+1796304266.643 kept 18-def-switched-light-again
+1796304266.643 tap point (290.0,626.0) 'Use default' by position
+1796304289.964 icon SB default exists true hittable true
+1796304303.334 SB default first paint true after 5.4s
+1796304305.898 kept 19-def-back-open
+1796304308.110 kept 20-def-back-to-default
