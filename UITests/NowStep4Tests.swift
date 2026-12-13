@@ -56,8 +56,10 @@ final class NowStep4Tests: SimTestCase {
         let cta = button("label BEGINSWITH 'Add 3 foods'", timeout: 4)
         check("button counts the unknown apart", cta?.label.contains("+ 1 unknown") ?? false, cta?.label ?? "no 'Add 3 foods' button")
 
-        // 2. One tap logs the meal and closes the sheet.
-        cta?.tap(); sleep(3)
+        // 2. One tap logs the meal and closes the sheet. The keyboard covers the Add button (run 1, 13 Dec), so the tap
+        // is the keyboard's Return key ("done" once every line is ready).
+        keep("keyboard-before-return")
+        web.typeText("\n"); sleep(3)
         log("typed meal logged after \(String(format: "%.1f", Date().timeIntervalSince(t0))) s (script pace, includes typing)")
         keep("after-log", tree: web)
         check("sheet closed after one tap", !(web.searchFields.firstMatch.exists && web.searchFields.firstMatch.isHittable))
