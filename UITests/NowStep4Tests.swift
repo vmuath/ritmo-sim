@@ -77,10 +77,15 @@ final class NowStep4Tests: SimTestCase {
             let kcal = web.textFields.matching(NSPredicate(format: "label BEGINSWITH 'Calories'")).firstMatch
             if kcal.waitForExistence(timeout: 4) {
                 kcal.tap(); sleep(1); web.typeText("350"); sleep(1)
-                if let save = button("label == 'Save changes'", timeout: 3) { save.tap(); sleep(3) }
+                // The number pad has no Return and covers Save changes (run 2): put it away with the bar's ✓ first.
+                keep("fix-typed", tree: web)
+                if let ok = button("label == 'Done'", timeout: 2) { log("keyboard Done at \(ok.frame)"); ok.tap() } else { tapPoint(360, 537, "keyboard ✓ (position)") }
+                sleep(2)
+                if let save = button("label == 'Save changes'", timeout: 3) { save.tap(); sleep(3) } else { log("no Save changes") }
             } else { log("no Calories field") }
             keep("after-fix", tree: web)
-            check("filled in: the note goes away", text("no nutrition yet", timeout: 2) == nil)
+            let home = text("Today's food", timeout: 4) != nil
+            check("filled in: back on Home and the note goes away", home && text("no nutrition yet", timeout: 2) == nil, home ? "" : "still on Edit entry")
         } else { check("Fix button", false) }
 
         // 4. Breakfast again: Usual at breakfast first.
