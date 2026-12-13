@@ -1,0 +1,122 @@
+Attributes: Application, 0x1035efd40, pid: 6063, label: 'Safari'
+Element subtree:
+ →Application, 0x1035efd40, pid: 6063, label: 'Safari'
+    Window (Main), 0x1035ed2c0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x1035ed400, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x1035efac0, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x1035efc00, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SafariWindow?View=Narrow&BarsKeptMinimized=false&UUID=BD7C0D9E-A4B4-4DD1-8C11-D0D98433342F&UsingLoweredBar=true&IsSecure=false&IsTabBarAvailable=false'
+            Other, 0x1035ef980, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x1035ef840, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x1035ef700, {{0.0, 0.0}, {402.0, 49.0}}
+                  Other, 0x1035ef480, {{0.0, 0.0}, {402.0, 49.0}}
+                  Other, 0x1035ef0c0, {{0.0, 0.0}, {402.0, 49.0}}
+                Other, 0x1035ef340, {{0.0, 0.0}, {402.0, 62.0}}
+                ScrollView, 0x10641cc80, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x10641dcc0, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x10641cdc0, {{0.0, 0.0}, {402.0, 102.0}}
+                  Other, 0x10641d180, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x10641d540, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'TabDocument?IsLoadedUsingDesktopUserAgent=false&InReaderMode=false&UUID=EACB4A83-420E-4C5C-81C3-569FFB0D05A7&IsPrivate=false&IsPageLoaded=true&WebViewProcessID=6627'
+                    WebView, 0x10641d2c0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'WebView'
+                      WebView, 0x10641d400, {{0.0, 0.0}, {402.0, 874.0}}
+                        WebView, 0x10641d680, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x10641da40, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x10641db80, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x10641df40, {{0.0, 94.0}, {402.0, 874.0}}
+                                Other, 0x10641e080, {{0.0, 94.0}, {402.0, 1087.1}}, label: 'RITMO 5', Focused
+                                  Other, 0x10641e6c0, {{0.0, 94.0}, {402.0, 1087.1}}, label: 'main', Focused
+                                    Other, 0x10641e580, {{20.0, 116.0}, {364.0, 44.0}}, label: 'section header', Focused
+                                      Other, 0x10641e300, {{20.0, 118.0}, {89.0, 40.0}}, label: 'Today', value: 1, Focused
+                                        StaticText, 0x10641e940, {{20.0, 117.0}, {89.0, 42.0}}, label: 'Today', value: Today, Focused
+                                      Button, 0x10641de00, {{340.0, 116.0}, {44.0, 44.0}}, label: 'Calendar', Focused
+                                    Other, 0x10641fe80, {{20.0, 186.1}, {362.0, 124.1}}, label: 'Add RITMO to your Home Screen, region', Focused
+                                      StaticText, 0x10641c640, {{82.0, 201.1}, {183.0, 19.0}}, label: 'Add to your Home Screen', value: Add to your Home S..., Focused
+                                      Other, 0x10641cb40, {{82.0, 223.1}, {240.0, 73.1}}, Focused
+                                        StaticText, 0x10641fc00, {{82.0, 223.1}, {238.0, 73.1}}, label: 'RITMO then opens full screen and swipes like an app. Tap Share (under ⋯ on newer iPhones), then Add to Home Screen.', value: RITMO then opens f..., Focused
+                                      Button, 0x10641f480, {{334.0, 190.1}, {44.0, 44.0}}, label: 'Dismiss', Focused
+                                    Other, 0x10641fd40, {{20.0, 329.2}, {362.0, 70.1}}, label: 'This week', Focused
+                                      Switch, 0x10641fac0, {{20.0, 329.2}, {52.0, 70.1}}, label: 'Monday, December 7', value: 0, Focused
+                                      Switch, 0x10641f700, {{71.0, 329.2}, {53.0, 70.1}}, label: 'Tuesday, December 8', value: 0, Focused
+                                      Switch, 0x10641f980, {{123.0, 329.2}, {53.0, 70.1}}, label: 'Wednesday, December 9', value: 0, Focused
+                                      Switch, 0x10641f840, {{175.0, 329.2}, {52.0, 70.1}}, label: 'Thursday, December 10', value: 0, Focused
+                                      Switch, 0x10641f5c0, {{226.0, 329.2}, {53.0, 70.1}}, label: 'Friday, December 11', value: 0, Focused
+                                      Switch, 0x10641f200, {{278.0, 329.2}, {53.0, 70.1}}, label: 'Saturday, December 12', value: 0, Focused
+                                      Switch, 0x10641ee40, {{330.0, 329.2}, {52.0, 70.1}}, label: 'Sunday, December 13', value: 1, Focused
+                                    Other, 0x10641f340, {{20.0, 414.3}, {362.0, 323.3}}, label: 'Today's nutrition, region', Focused
+                                      StaticText, 0x10641ed00, {{38.0, 443.3}, {85.0, 20.0}}, label: 'Calories left', value: Calories left, Focused
+                                      StaticText, 0x10641f0c0, {{38.0, 465.4}, {117.0, 54.1}}, label: '2,200', value: 2,200, Focused
+                                      StaticText, 0x10641ef80, {{38.0, 520.4}, {154.0, 18.0}}, label: 'Nothing logged yet today', value: Nothing logged yet..., Focused
+                                      StaticText, 0x10641e1c0, {{63.0, 575.5}, {45.0, 18.0}}, label: 'Protein', value: Protein, Focused
+                                      StaticText, 0x10641ebc0, {{50.0, 598.5}, {76.0, 28.0}}, label: '140g left', value: 140g left, Focused
+                                      StaticText, 0x10641ea80, {{175.0, 575.5}, {37.0, 18.0}}, label: 'Carbs', value: Carbs, Focused
+                                      StaticText, 0x10641e800, {{162.0, 598.5}, {76.0, 28.0}}, label: '250g left', value: 250g left, Focused
+                                      StaticText, 0x10641e440, {{287.0, 575.5}, {20.0, 18.0}}, label: 'Fat', value: Fat, Focused
+                                      StaticText, 0x107690000, {{274.0, 598.5}, {62.0, 28.0}}, label: '70g left', value: 70g left, Focused
+                                      Button, 0x107690140, {{38.0, 670.6}, {326.0, 49.0}}, label: 'Log snack', Focused
+                                    Other, 0x107690280, {{20.0, 746.7}, {362.0, 80.1}}, label: 'Meals', Focused
+                                      Button, 0x1076903c0, {{20.0, 746.7}, {91.0, 80.1}}, label: 'Add to Breakfast', Focused
+                                      Button, 0x107690500, {{110.0, 746.7}, {92.0, 80.1}}, label: 'Add to Lunch', Focused
+                                      Button, 0x107690640, {{201.0, 746.7}, {91.0, 80.1}}, label: 'Add to Dinner', Focused
+                                      Button, 0x107690780, {{291.0, 746.7}, {92.0, 80.1}}, label: 'Add to Snack', Focused
+                                    StaticText, 0x1076908c0, {{24.0, 842.7}, {240.0, 18.0}}, label: 'Using 2,200 kcal until you set your goal', value: Using 2,200 kcal u..., Focused
+                                    Button, 0x107690a00, {{326.0, 829.7}, {53.0, 45.0}}, label: 'Set goal', Focused
+                                    Other, 0x107690b40, {{20.0, 887.8}, {362.0, 113.1}}, label: 'Habits, region', Focused
+                                      Other, 0x107690c80, {{22.0, 887.8}, {63.0, 31.0}}, label: 'Habits', value: 2, Focused
+                                        StaticText, 0x107690dc0, {{22.0, 889.8}, {63.0, 28.0}}, label: 'Habits', value: Habits, Focused
+                                      Button, 0x107690f00, {{20.0, 928.8}, {362.0, 73.1}}, label: 'Add a habit Tick it off, or count an amount', Focused
+                                    Button, 0x107691040, {{20.0, 1016.9}, {362.0, 53.1}}, label: 'Add a note for today', Focused
+                                  Other, 0x107691180, {{16.0, 698.6}, {370.0, 66.1}}, label: 'Main navigation, navigation', Focused
+                                    Button, 0x1076912c0, {{22.0, 704.6}, {120.0, 54.1}}, label: 'Home', Focused
+                                    Button, 0x107691400, {{141.0, 704.6}, {120.0, 54.1}}, label: 'Foods', Focused
+                                    Button, 0x107691540, {{260.0, 704.6}, {120.0, 54.1}}, label: 'Me', Focused
+                        Other, 0x107691680, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x1076917c0, {{0.0, 0.0}, {402.0, 89.0}}
+                          Other, 0x107691900, {{0.0, 736.0}, {402.0, 138.0}}
+                        Other, 0x107691a40, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x107691b80, {{0.0, 0.0}, {402.0, 89.0}}
+                          Other, 0x107691cc0, {{0.0, 736.0}, {402.0, 138.0}}
+                        Other, 0x107691e00, {{0.0, 62.0}, {402.0, 32.3}}
+                          Other, 0x107691f40, {{0.0, 62.0}, {402.0, 32.3}}
+                            Other, 0x107692080, {{0.0, 62.0}, {402.0, 32.3}}
+                            Other, 0x1076921c0, {{0.0, 62.0}, {402.0, 32.3}}
+                          Other, 0x107692300, {{0.0, 62.0}, {402.0, 32.3}}
+                            Button, 0x107692440, {{380.0, 67.0}, {14.0, 22.0}}, label: 'Dismiss alert'
+                            StaticText, 0x107692580, {{8.0, 71.0}, {369.7, 14.3}}, label: 'This webpage was reloaded because a problem occurred.'
+                          Other, 0x1076926c0, {{0.0, 94.0}, {402.0, 0.3}}
+                  Other, 0x107692800, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                    Other, 0x107692940, {{334.3, 868.0}, {7.0, 3.0}}
+                  Other, 0x107692a80, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                    Other, 0x107692bc0, {{334.3, 868.0}, {7.0, 3.0}}
+            Other, 0x107692d00, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'CapsuleViewController'
+              Other, 0x107692e40, {{0.0, 776.0}, {402.0, 98.0}}
+                Other, 0x107692f80, {{0.0, 776.0}, {402.0, 98.0}}
+                  Other, 0x1076930c0, {{0.0, 776.0}, {402.0, 98.0}}
+                    Other, 0x107693200, {{0.0, 776.0}, {402.0, 98.0}}
+                      Other, 0x107693340, {{0.0, 776.0}, {402.0, 98.0}}
+                        Other, 0x107693480, {{0.0, 776.0}, {402.0, 98.0}}
+                          Other, 0x1076935c0, {{0.0, 776.0}, {402.0, 98.0}}
+                      Other, 0x107693700, {{0.0, 776.0}, {402.0, 98.0}}
+                        Other, 0x107693840, {{0.0, 776.0}, {402.0, 98.0}}
+                Other, 0x107693980, {{34.0, 792.0}, {48.0, 48.0}}
+                  Other, 0x107693ac0, {{34.0, 792.0}, {48.0, 48.0}}
+                    Button, 0x107693c00, {{34.0, 792.0}, {48.0, 48.0}}, identifier: 'BackButton', label: 'Back', Disabled
+                Other, 0x107693d40, {{90.0, 792.0}, {222.0, 48.0}}
+                  Other, 0x107693e80, {{90.0, 792.0}, {222.0, 48.0}}
+                    Other, 0x1076ac000, {{90.0, 792.0}, {222.0, 48.0}}
+                      Other, 0x1076ac140, {{90.0, 792.0}, {222.0, 48.0}}, identifier: 'CapsuleNavigationBar?isSelected=true&isDistractionControlOverlayUp=false', Selected
+                        Button, 0x1076ac280, {{90.0, 792.0}, {48.0, 48.0}}, identifier: 'MoreMenuButton', label: 'Page Menu'
+                          StaticText, 0x1076ac3c0, {{90.0, 792.0}, {0.0, 0.0}}
+                        TextField, 0x1076ac500, {{165.7, 806.0}, {71.0, 20.3}}, identifier: 'TabBarItemTitle', label: 'Address', value: ‎localhost
+                        Button, 0x1076ac640, {{281.3, 805.3}, {17.7, 21.7}}, identifier: 'ReloadButton', label: 'refresh'
+                Other, 0x1076ac780, {{320.0, 792.0}, {48.0, 48.0}}
+                  Other, 0x1076ac8c0, {{320.0, 792.0}, {48.0, 48.0}}
+                    Button, 0x1076aca00, {{320.0, 792.0}, {48.0, 48.0}}, identifier: 'TabOverviewButton', label: 'Tabs'
+    Window, 0x1076acb40, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x1076acc80, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x1076acdc0, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x1035efd40, pid: 6063, label: 'Safari'
+Query chain:
+ →Find: Application 'com.apple.mobilesafari'
+  Output: {
+    Application, 0x1076acf00, pid: 6063, label: 'Safari'
+  }

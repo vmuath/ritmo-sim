@@ -1,0 +1,156 @@
+Attributes: Application, 0x112ab7d40, pid: 8187, label: 'Web'
+Element subtree:
+ →Application, 0x112ab7d40, pid: 8187, label: 'Web'
+    Window (Main), 0x112ab7c00, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x112ab7200, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x112ab70c0, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x112ab7840, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x112ab7980, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x112ab7700, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x112ab7ac0, {{0.0, 0.0}, {804.0, 1748.0}}
+                  Other, 0x112ab7e80, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x112ab66c0, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x112ab6a80, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x112ab6bc0, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x112ab6d00, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x112ab6e40, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x112ab6f80, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'BrowserView?IsPageLoaded=true&WebViewProcessID=8494'
+                                Other, 0x112ab75c0, {{0.0, 0.0}, {402.0, 20.0}}
+                                Other, 0x112ab7480, {{0.0, 0.0}, {402.0, 62.0}}
+                                Other, 0x112ab7340, {{0.0, 0.0}, {402.0, 874.0}}
+                                  Other, 0x112ab6800, {{0.0, 0.0}, {402.0, 874.0}}
+                                    WebView, 0x112ab6940, {{0.0, 0.0}, {402.0, 874.0}}
+                                      WebView, 0x112ac7e80, {{0.0, 0.0}, {402.0, 874.0}}
+                                        Other, 0x107692580, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x107690f00, {{0.0, 0.0}, {402.0, 102.0}}
+                                        WebView, 0x1076908c0, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x107690c80, {{0.0, 0.0}, {402.0, 874.0}}
+                                            Other, 0x107690b40, {{0.0, 0.0}, {402.0, 874.0}}
+                                              Other, 0x107690640, {{0.0, 62.0}, {402.0, 874.0}}
+                                                Other, 0x107690a00, {{0.0, 62.0}, {402.0, 1002.0}}, label: 'RITMO 5'
+                                                  Other, 0x1076926c0, {{0.0, 0.0}, {0.0, 0.0}}, Disabled
+                                                  Other, 0x1076921c0, {{0.0, 62.0}, {402.0, 1002.0}}, label: 'New dish, web dialog'
+                                                    Button, 0x107691040, {{14.0, 82.0}, {78.0, 44.0}}, label: 'Koshari'
+                                                    Other, 0x107692300, {{24.0, 126.0}, {354.0, 28.0}}, label: 'Add ingredient', value: 3
+                                                      StaticText, 0x107691e00, {{24.0, 126.0}, {145.0, 28.0}}, label: 'Add ingredient', value: Add ingredient
+                                                    SearchField, 0x107691f40, {{59.0, 165.0}, {323.0, 45.0}}, label: 'Search foods', placeholderValue: 'Search foods', value: rice, Keyboard Focused, Focused
+                                                      StaticText, 0x107690000, {{59.0, 177.0}, {27.0, 21.0}}, label: 'rice', value: rice, Focused
+                                                    Button, 0x107690140, {{20.0, 221.0}, {362.0, 61.0}}, label: 'New ingredient “rice”'
+                                                    Other, 0x107690280, {{20.0, 301.0}, {362.0, 45.0}}, label: 'section header'
+                                                      Other, 0x1076903c0, {{36.0, 312.0}, {116.0, 23.0}}, label: 'Common foods', value: 4
+                                                        StaticText, 0x107690500, {{36.0, 313.0}, {116.0, 21.0}}, label: 'Common foods', value: Common foods
+                                                    Button, 0x107691180, {{20.0, 345.0}, {362.0, 62.0}}, label: 'White rice, cooked USDA · 129 kcal per 100 g'
+                                                    Button, 0x107691400, {{20.0, 406.0}, {362.0, 61.0}}, label: 'Rice pudding (roz bel laban) USDA · 108 kcal per 100 g'
+                                                    Button, 0x1076912c0, {{20.0, 466.0}, {362.0, 61.0}}, label: 'Fried rice USDA · 174 kcal per 100 g'
+                                                    Button, 0x107690dc0, {{20.0, 526.0}, {362.0, 62.0}}, label: 'Brown rice, cooked USDA · 123 kcal per 100 g'
+                                                    Button, 0x107691a40, {{20.0, 587.0}, {362.0, 61.0}}, label: 'Basmati rice, cooked USDA · 130 kcal per 100 g'
+                                                    Button, 0x107691900, {{20.0, 647.0}, {362.0, 61.0}}, label: 'Stuffed pepper, rice USDA · 166 kcal per 100 g'
+                                                    Button, 0x1076917c0, {{20.0, 707.0}, {362.0, 62.0}}, label: 'Stuffed grape leaves, rice USDA · 168 kcal per 100 g'
+                                                    Button, 0x107691540, {{20.0, 768.0}, {362.0, 61.0}}, label: 'White rice, cooked with oil USDA · 151 kcal per 100 g'
+                                                    Button, 0x107690780, {{20.0, 828.0}, {362.0, 61.0}}, label: 'Stuffed pepper, rice and meat USDA · 178 kcal per 100 g'
+                                                    Button, 0x107691cc0, {{20.0, 888.0}, {362.0, 82.0}}, label: 'Stuffed grape leaves, beef and rice USDA · 228 kcal per 100 g'
+                                        Other, 0x107691b80, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x107691680, {{0.0, 0.0}, {402.0, 102.0}}
+                  Other, 0x107692080, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x107692440, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x11135b0c0, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x11135b200, {{0.0, 478.0}, {402.0, 396.0}}
+                        Other, 0x11133a940, {{0.0, 478.0}, {402.0, 68.0}}
+                          Other, 0x11130ca00, {{0.0, 478.0}, {402.0, 68.0}}
+                            Toolbar, 0x112e2d2c0, {{0.0, 488.0}, {402.0, 48.0}}, identifier: 'Toolbar', label: 'Toolbar'
+                              Other, 0x112e2d400, {{0.0, 488.0}, {402.0, 48.0}}
+                                Other, 0x112e2d540, {{16.0, 488.0}, {370.0, 48.0}}
+                                  Other, 0x112e2d680, {{16.0, 488.0}, {370.0, 48.0}}
+                                    Other, 0x112e2d7c0, {{16.0, 488.0}, {0.0, 0.0}}
+                                      Other, 0x112e2d900, {{16.0, 488.0}, {370.0, 48.0}}
+                                        Other, 0x112e2da40, {{16.0, 488.0}, {50.0, 48.0}}
+                                          Other, 0x112e2db80, {{21.0, 493.0}, {40.0, 38.0}}
+                                            Other, 0x112e2df40, {{21.0, 493.0}, {40.0, 38.0}}
+                                              Button, 0x112e2e080, {{21.0, 493.0}, {40.0, 38.0}}, label: 'Previous', Disabled
+                                        Other, 0x112e2e1c0, {{70.0, 488.0}, {50.0, 48.0}}
+                                          Other, 0x112e2e300, {{75.0, 493.0}, {40.0, 38.0}}
+                                            Other, 0x112e2e440, {{75.0, 493.0}, {40.0, 38.0}}
+                                              Button, 0x112e2e580, {{75.0, 493.0}, {40.0, 38.0}}, label: 'Next', Disabled
+                                        Other, 0x112e2e6c0, {{336.0, 488.0}, {50.0, 48.0}}
+                                          Other, 0x112e2ea80, {{341.0, 493.0}, {40.0, 38.0}}
+                                            Other, 0x112e2ebc0, {{341.0, 493.0}, {40.0, 38.0}}
+                                              Button, 0x112e2ed00, {{341.0, 493.0}, {40.0, 38.0}}, label: 'Done'
+                        Other, 0x112e2ee40, {{0.0, 546.0}, {402.0, 328.0}}, identifier: 'inputView'
+                    Window, 0x112e2f200, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x112e2f340, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x112e2f480, {{0.0, 478.0}, {402.0, 396.0}}
+                          Other, 0x112e2f5c0, {{0.0, 478.0}, {402.0, 68.0}}
+                          Other, 0x112e2f700, {{0.0, 546.0}, {402.0, 44.0}}, identifier: 'SystemInputAssistantView'
+                            Other, 0x112e2f980, {{0.0, 546.0}, {402.0, 44.0}}
+                              Other, 0x112e2fe80, {{0.0, 546.0}, {402.0, 44.0}}, identifier: 'CenterPageView'
+                                Other, 0x112e2fc00, {{0.0, -54.0}, {402.0, 1244.0}}
+                                  ScrollView, 0x112e2fd40, {{0.0, 546.0}, {402.0, 44.0}}
+                                Other, 0x112e2fac0, {{0.0, 546.0}, {402.0, 44.0}}
+                                  Other, 0x112e2f840, {{0.0, 546.0}, {402.0, 44.0}}
+                                    Other, 0x112e2ef80, {{0.0, 546.0}, {402.0, 44.0}}, label: 'Typing Predictions'
+                                      Other, 0x112e2f0c0, {{0.0, 546.0}, {402.0, 44.0}}
+                                        Other, 0x112e2e940, {{0.0, 546.0}, {402.0, 44.0}}
+                                          Button, 0x112e2e800, {{0.0, 546.0}, {134.0, 44.0}}, label: '“r”'
+                                          Button, 0x112e2de00, {{134.0, 546.0}, {134.0, 44.0}}, label: 'right'
+                                          Button, 0x112e2dcc0, {{268.0, 546.0}, {134.0, 44.0}}, label: 'really'
+                          Other, 0x112e30000, {{0.0, 546.0}, {402.0, 329.0}}
+                            Other, 0x112e30140, {{0.0, 546.0}, {402.0, 329.0}}
+                              Other, 0x112e30280, {{0.0, 546.0}, {402.0, 329.0}}
+                          Other, 0x112e303c0, {{0.0, 590.0}, {402.0, 226.0}}
+                            Keyboard, 0x112e30500, {{0.0, 590.0}, {402.0, 226.0}}
+                              Other, 0x112e30640, {{0.0, 590.0}, {402.0, 226.0}}
+                                Other, 0x112e30780, {{0.0, 590.0}, {402.0, 226.0}}, identifier: 'UIKeyboardLayoutStar Preview'
+                                  Key, 0x112e308c0, {{0.0, 590.0}, {0.0, 0.0}}, label: 'Padding-Left'
+                                  Key, 0x112e30a00, {{4.7, 597.0}, {39.3, 54.0}}, label: 'Q'
+                                  Key, 0x112e30b40, {{44.0, 597.0}, {39.7, 54.0}}, label: 'W'
+                                  Key, 0x112e30c80, {{83.7, 597.0}, {39.3, 54.0}}, label: 'E'
+                                  Key, 0x112e30dc0, {{123.0, 597.0}, {39.7, 54.0}}, label: 'R'
+                                  Key, 0x112e30f00, {{162.7, 597.0}, {39.3, 54.0}}, label: 'T'
+                                  Key, 0x112e31040, {{202.0, 597.0}, {39.7, 54.0}}, label: 'Y'
+                                  Key, 0x112e31180, {{241.7, 597.0}, {39.3, 54.0}}, label: 'U'
+                                  Key, 0x112e312c0, {{281.0, 597.0}, {39.7, 54.0}}, label: 'I'
+                                  Key, 0x112e31400, {{320.7, 597.0}, {39.3, 54.0}}, label: 'O'
+                                  Key, 0x112e31540, {{360.0, 597.0}, {39.7, 54.0}}, label: 'P'
+                                  Key, 0x112e31680, {{0.0, 590.0}, {0.0, 0.0}}, label: 'Padding-Right'
+                                  Key, 0x112e317c0, {{0.0, 590.0}, {0.0, 0.0}}, label: 'Padding-Left'
+                                  Key, 0x112e31900, {{24.3, 651.0}, {39.3, 54.0}}, label: 'A'
+                                  Key, 0x112e31a40, {{63.7, 651.0}, {39.7, 54.0}}, label: 'S'
+                                  Key, 0x112e31b80, {{103.3, 651.0}, {39.3, 54.0}}, label: 'D'
+                                  Key, 0x112e31cc0, {{142.7, 651.0}, {39.7, 54.0}}, label: 'F'
+                                  Key, 0x112e31e00, {{182.3, 651.0}, {39.3, 54.0}}, label: 'G'
+                                  Key, 0x112e31f40, {{221.7, 651.0}, {39.7, 54.0}}, label: 'H'
+                                  Key, 0x112e32080, {{261.3, 651.0}, {39.3, 54.0}}, label: 'J'
+                                  Key, 0x112e321c0, {{300.7, 651.0}, {39.7, 54.0}}, label: 'K'
+                                  Key, 0x112e32300, {{340.3, 651.0}, {39.3, 54.0}}, label: 'L'
+                                  Key, 0x112e32440, {{0.0, 590.0}, {0.0, 0.0}}, label: 'Padding-Right'
+                                  Button, 0x112e32580, {{4.7, 705.0}, {51.3, 54.0}}, identifier: 'shift', label: 'shift', Selected
+                                  Key, 0x112e326c0, {{0.0, 590.0}, {0.0, 0.0}}, label: 'Padding-Left'
+                                  Key, 0x112e32800, {{63.7, 705.0}, {39.7, 54.0}}, label: 'Z'
+                                  Key, 0x112e32940, {{103.3, 705.0}, {39.3, 54.0}}, label: 'X'
+                                  Key, 0x112e32a80, {{142.7, 705.0}, {39.7, 54.0}}, label: 'C'
+                                  Key, 0x112e32bc0, {{182.3, 705.0}, {39.3, 54.0}}, label: 'V'
+                                  Key, 0x112e32d00, {{221.7, 705.0}, {39.7, 54.0}}, label: 'B'
+                                  Key, 0x112e32e40, {{261.3, 705.0}, {39.3, 54.0}}, label: 'N'
+                                  Key, 0x112e32f80, {{300.7, 705.0}, {39.7, 54.0}}, label: 'M'
+                                  Key, 0x112e330c0, {{0.0, 590.0}, {0.0, 0.0}}, label: 'Padding-Right'
+                                  Key, 0x112e33200, {{348.0, 705.0}, {51.7, 54.0}}, identifier: 'delete', label: 'delete'
+                                  Key, 0x112e33340, {{4.7, 759.0}, {98.7, 54.0}}, identifier: 'more', label: 'numbers'
+                                  Key, 0x112e33480, {{103.3, 759.0}, {197.3, 54.0}}, identifier: 'space', label: 'space'
+                                  Button, 0x112e335c0, {{300.7, 759.0}, {99.0, 54.0}}, identifier: 'Return', label: 'return'
+                          Other, 0x112e33700, {{0.0, 590.0}, {402.0, 284.0}}
+                            Button, 0x112e33840, {{8.5, 805.7}, {68.1, 68.7}}, label: 'Emoji'
+                              StaticText, 0x112e33980, {{8.5, 805.7}, {0.0, 0.0}}
+                            Button, 0x112e33ac0, {{325.4, 805.4}, {68.1, 68.7}}, identifier: 'dictation', label: 'Dictate'
+                              StaticText, 0x112e33c00, {{325.4, 805.4}, {0.0, 0.0}}
+                            Button, 0x112e33d40, {{325.4, 805.4}, {68.1, 68.7}}, identifier: 'dictation', label: 'Dictate'
+                              StaticText, 0x112e33e80, {{325.4, 805.4}, {0.0, 0.0}}
+    Window, 0x112e44000, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x112e44140, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x112e44280, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x112ab7d40, pid: 8187, label: 'Web'
+Query chain:
+ →Find: Application 'com.apple.webapp'
+  Output: {
+    Application, 0x112e443c0, pid: 8187, label: 'Web'
+  }

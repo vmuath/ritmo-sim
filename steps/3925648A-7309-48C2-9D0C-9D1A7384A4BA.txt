@@ -1,0 +1,98 @@
+Attributes: Application, 0x701566f200, pid: 8187, label: 'Web'
+Element subtree:
+ →Application, 0x701566f200, pid: 8187, label: 'Web'
+    Window (Main), 0x701566f340, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x701566c000, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x701566e1c0, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x701566e300, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x701566e440, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x701566e580, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x701566e6c0, {{0.0, 0.0}, {804.0, 1748.0}}
+                  Other, 0x701566e800, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x701566f480, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x701566c140, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x701566f5c0, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x701566f980, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x701566f700, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x701566f840, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'BrowserView?IsPageLoaded=true&WebViewProcessID=8494'
+                                Other, 0x701566fd40, {{0.0, 0.0}, {402.0, 20.0}}
+                                Other, 0x701566fc00, {{0.0, 0.0}, {402.0, 62.0}}
+                                Other, 0x701566c500, {{0.0, 0.0}, {402.0, 874.0}}
+                                  Other, 0x701566c3c0, {{0.0, 0.0}, {402.0, 874.0}}
+                                    WebView, 0x701566fac0, {{0.0, 0.0}, {402.0, 874.0}}
+                                      WebView, 0x701566c640, {{0.0, 0.0}, {402.0, 874.0}}
+                                        Other, 0x701566c8c0, {{0.0, 0.0}, {402.0, 62.0}}
+                                        Other, 0x701566c780, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x701566ca00, {{0.0, 0.0}, {402.0, 102.0}}
+                                        Other, 0x701566dcc0, {{0.0, 0.0}, {402.0, 874.0}}
+                                        WebView, 0x701566cf00, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x701566d180, {{0.0, 0.0}, {402.0, 874.0}}
+                                            Other, 0x701566d040, {{0.0, 0.0}, {402.0, 874.0}}
+                                              Other, 0x701566de00, {{0.0, 62.0}, {402.0, 874.0}}
+                                                Other, 0x701566da40, {{0.0, 62.0}, {402.0, 812.0}}, label: 'RITMO 5'
+                                                  Other, 0x701566d900, {{0.0, 154.0}, {402.0, 720.0}}, label: 'Log food to Dinner Meal, web dialog', Focused
+                                                    Button, 0x701566d2c0, {{0.0, 154.0}, {402.0, 28.0}}, label: 'Dismiss sheet', Focused
+                                                    Other, 0x701566d7c0, {{0.0, 182.0}, {402.0, 62.0}}, label: 'banner', Focused
+                                                      Other, 0x701566db80, {{20.0, 182.0}, {303.0, 31.0}}, label: 'Log food to Dinner Meal', value: 2, Focused
+                                                        Other, 0x701566d680, {{20.0, 182.0}, {96.0, 31.0}}, value: 2, Focused
+                                                          StaticText, 0x701566e080, {{20.0, 198.0}, {109.0, 28.0}}, label: 'Log food to', value: Log food to, Focused
+                                                          StaticText, 0x701566fe80, {{20.0, 183.0}, {64.0, 28.0}}, label: 'Dinner', value: Dinner, Focused
+                                                          Other, 0x701566df40, {{12.0, 174.0}, {58.0, 47.0}}, label: 'Meal', value: 2, Focused
+                                                            Other, 0x701566ebc0, {{0.0, 0.0}, {0.0, 0.0}}, value: 2, Focused
+                                                      Other, 0x701566ef80, {{20.0, 214.0}, {303.0, 18.0}}, Focused
+                                                        StaticText, 0x701566f0c0, {{20.0, 214.0}, {37.0, 18.0}}, label: 'Today', value: Today, Focused
+                                                      Button, 0x701566ee40, {{338.0, 184.0}, {44.0, 45.0}}, label: 'Close', Focused
+                                                    Other, 0x701566ed00, {{20.0, 251.0}, {1.0, 2.0}}, label: 'application status', Focused
+                                                    Button, 0x701566c280, {{14.0, 243.0}, {77.0, 45.0}}, label: 'Results', Focused
+                                                    Button, 0x701566cc80, {{338.0, 243.0}, {44.0, 45.0}}, label: 'Edit', Focused
+                                                    Other, 0x701566cb40, {{20.0, 299.0}, {362.0, 73.0}}, label: 'banner', Focused
+                                                      Other, 0x701566cdc0, {{108.0, 312.0}, {274.0, 18.0}}, Focused
+                                                        StaticText, 0x701566d400, {{108.0, 312.0}, {31.0, 18.0}}, label: 'Plate', value: Plate, Focused
+                                                      Other, 0x701566d540, {{108.0, 331.0}, {274.0, 29.0}}, label: 'Koshari', value: 3, Focused
+                                                        StaticText, 0x7015682080, {{108.0, 331.0}, {74.0, 28.0}}, label: 'Koshari', value: Koshari, Focused
+                                                    Other, 0x7015681f40, {{20.0, 383.0}, {362.0, 135.0}}, label: 'application status', Focused
+                                                      Other, 0x701535fd40, {{36.0, 399.0}, {330.0, 36.0}}, label: '231 kilocalories', Focused
+                                                        StaticText, 0x701535d900, {{36.0, 395.0}, {97.0, 43.0}}, label: '231 kcal', value: 231 kcal, Focused
+                                                      Other, 0x7015387200, {{36.0, 445.0}, {330.0, 57.0}}, Focused
+                                                        Other, 0x7015387340, {{36.0, 458.0}, {110.0, 20.0}}, Focused
+                                                          StaticText, 0x7015387480, {{49.0, 459.0}, {44.0, 18.0}}, label: 'Protein', value: Protein, Focused
+                                                        Other, 0x70153875c0, {{36.0, 479.0}, {110.0, 23.0}}, Focused
+                                                          StaticText, 0x7015387700, {{36.0, 480.0}, {48.0, 21.0}}, label: '11.8 g', value: 11.8 g, Focused
+                                                        Other, 0x7015387ac0, {{159.0, 458.0}, {97.0, 20.0}}, Focused
+                                                          StaticText, 0x7015387c00, {{172.0, 459.0}, {36.0, 18.0}}, label: 'Carbs', value: Carbs, Focused
+                                                        Other, 0x7015387d40, {{159.0, 479.0}, {97.0, 23.0}}, Focused
+                                                          StaticText, 0x7015387980, {{159.0, 480.0}, {48.0, 21.0}}, label: '44.8 g', value: 44.8 g, Focused
+                                                        Other, 0x7015387840, {{269.0, 458.0}, {97.0, 20.0}}, Focused
+                                                          StaticText, 0x7015386e40, {{282.0, 459.0}, {19.0, 18.0}}, label: 'Fat', value: Fat, Focused
+                                                        Other, 0x7015386f80, {{269.0, 479.0}, {97.0, 23.0}}, Focused
+                                                          StaticText, 0x7015386940, {{269.0, 480.0}, {38.0, 21.0}}, label: '0.7 g', value: 0.7 g, Focused
+                                                    Other, 0x7015386800, {{24.0, 537.0}, {354.0, 19.0}}, label: 'Varies', value: 4, Focused
+                                                      StaticText, 0x70153866c0, {{24.0, 538.0}, {38.0, 18.0}}, label: 'Varies', value: Varies, Focused
+                                                    Other, 0x7015386440, {{20.0, 563.0}, {362.0, 129.0}}, label: 'Varies', Focused
+                                                      StaticText, 0x7015386300, {{36.0, 575.0}, {136.0, 21.0}}, label: 'White rice, cooked', value: White rice, cooked, Focused
+                                                      StaticText, 0x7015386580, {{36.0, 598.0}, {51.0, 18.0}}, label: '108 kcal', value: 108 kcal, Focused
+                                                      Other, 0x7015387e80, {{225.0, 571.0}, {150.0, 49.0}}, label: 'White rice, cooked: 84 g', Focused
+                                                        Button, 0x7015386d00, {{227.0, 573.0}, {45.0, 45.0}}, label: 'Less White rice, cooked', Focused
+                                                        Button, 0x701538c000, {{328.0, 573.0}, {44.0, 45.0}}, label: 'More White rice, cooked', Focused
+                                                      StaticText, 0x701538c140, {{36.0, 639.0}, {110.0, 21.0}}, label: 'Lentils, cooked', value: Lentils, cooked, Focused
+                                                      StaticText, 0x701538c280, {{36.0, 662.0}, {50.0, 18.0}}, label: '123 kcal', value: 123 kcal, Focused
+                                                      Other, 0x701538c3c0, {{225.0, 635.0}, {150.0, 49.0}}, label: 'Lentils, cooked: 106 g', Focused
+                                                        Button, 0x701538c500, {{227.0, 637.0}, {45.0, 45.0}}, label: 'Less Lentils, cooked', Focused
+                                                        Button, 0x701538c640, {{328.0, 637.0}, {44.0, 45.0}}, label: 'More Lentils, cooked', Focused
+                                                    Other, 0x701538c780, {{24.0, 699.0}, {354.0, 19.0}}, Focused
+                                                      StaticText, 0x701538c8c0, {{24.0, 699.0}, {110.0, 18.0}}, label: 'For this meal only.', value: For this meal only., Focused
+                                                    Other, 0x701538ca00, {{4.0, 767.0}, {394.0, 107.0}}, Focused
+                                                      Button, 0x701538cb40, {{20.0, 780.0}, {362.0, 48.0}}, label: 'Add to Dinner, 231 kcal', Focused
+                  Other, 0x701538cc80, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x701538cdc0, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x701538cf00, {{0.0, 0.0}, {402.0, 874.0}}
+    Window, 0x701538d040, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x701538d180, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x701538d2c0, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x701566f200, pid: 8187, label: 'Web'
+Query chain:
+ →Find: Application 'com.apple.webapp'
+  Output: {
+    Application, 0x701538d400, pid: 8187, label: 'Web'
+  }

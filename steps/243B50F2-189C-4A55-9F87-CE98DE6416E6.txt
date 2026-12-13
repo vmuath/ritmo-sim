@@ -1,0 +1,41 @@
+1797201251.605 screen (402.0, 874.0) url http://localhost:8000/now5/
+1797201303.728 load attempt 1: false
+1797201316.181 load attempt 2: true
+1797201322.180 kept 01-now5-safari
+1797201329.638 NOT FOUND 'Share'
+1797201330.277 tap 'Page Menu' at (90.0, 792.0, 48.0, 48.0)
+1797201336.277 tap 'Share' at (90.0, 330.0, 250.0, 42.0)
+1797201347.091 NOT FOUND 'Add to Home Screen'
+1797201347.092 tap point (332.0,787.0) View More (position)
+1797201355.711 tap 'Add to Home Screen' at (16.0, 612.0, 370.0, 50.33333333333337)
+1797201373.766 kept 02-now5-add-screen
+1797201375.147 tapped Add (now5)
+1797201385.833 icon RITMO 5 exists true hittable true
+1797201768.179 RITMO 5 first paint true after 380.6s
+1797201770.872 kept 03-now5-open
+1797201776.755 kept 04-home-empty
+1797201790.678 kept 05-search
+1797201791.195 CHECK PASS Not here? offers New dish — New dish “koshari” From its ingredients, sized on your plate
+1797201792.944 tap New dish at (20.0, 338.0, 362.0, 149.0)
+1797201798.245 kept 06-dish
+1797201799.424 CHECK PASS opens named Koshari — Koshari
+1797201800.425 tap Add ingredient at (20.0, 286.0, 362.0, 60.0)
+1797201809.824 kept 07-pick-rice
+1797201810.333 CHECK PASS typing “rice” finds White rice, cooked from USDA — White rice, cooked USDA · 129 kcal per 100 g
+1797201814.455 tap Add ingredient at (20.0, 537.0, 362.0, 61.0)
+1797201823.185 kept 08-pick-lentils
+1797201823.516 CHECK PASS typing “lentils” finds Lentils, cooked from USDA — Lentils, cooked USDA · 116 kcal per 100 g
+1797201827.359 kept 09-parts
+1797201827.743 CHECK PASS both parts are on the dish, marked USDA
+1797201830.624 tap ½ flat plate at (94.0, 540.0, 71.0, 45.0)
+1797201834.149 kept 10-plate
+1797201834.414 CHECK PASS ½ flat plate holds 190 g — 190 g on the plate. A full flat plate is about 380 g: an estimate, change any amount above.
+1797201834.708 CHECK PASS button shows the dish's kcal — Add to Lunch ·231 kcal
+1797201838.293 dish logged after 61.2 s (script pace)
+1797201839.627 kept 11-logged
+1797201839.903 CHECK PASS added to Lunch
+1797201845.441 kept 12-home
+1797201845.704 CHECK PASS Koshari is on Home
+1797201856.508 kept 13-dinner-search
+1797201863.897 kept 14-next-time
+1797201864.287 CHECK PASS next time: a plate with a stepper per part

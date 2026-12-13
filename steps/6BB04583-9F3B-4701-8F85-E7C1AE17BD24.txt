@@ -1,0 +1,10 @@
+PASS Not here? offers New dish — New dish “koshari” From its ingredients, sized on your plate
+PASS opens named Koshari — Koshari
+PASS typing “rice” finds White rice, cooked from USDA — White rice, cooked USDA · 129 kcal per 100 g
+PASS typing “lentils” finds Lentils, cooked from USDA — Lentils, cooked USDA · 116 kcal per 100 g
+PASS both parts are on the dish, marked USDA
+PASS ½ flat plate holds 190 g — 190 g on the plate. A full flat plate is about 380 g: an estimate, change any amount above.
+PASS button shows the dish's kcal — Add to Lunch ·231 kcal
+PASS added to Lunch
+PASS Koshari is on Home
+PASS next time: a plate with a stepper per part
