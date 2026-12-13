@@ -1,0 +1,73 @@
+Attributes: Application, 0x110bd0640, pid: 6319, label: 'Web'
+Element subtree:
+ →Application, 0x110bd0640, pid: 6319, label: 'Web'
+    Window (Main), 0x110bd1180, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x110bd1b80, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x110bd2580, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x110bd0a00, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x110bd2440, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x110bd2940, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x110bd35c0, {{0.0, 0.0}, {804.0, 1748.0}}
+                  Other, 0x110bd26c0, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x110bd1680, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x110bd12c0, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x110bd1900, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x110bd0f00, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x110bd1cc0, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x110bd1540, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'BrowserView?IsPageLoaded=true&WebViewProcessID=6429'
+                                Other, 0x110bd2800, {{0.0, 0.0}, {402.0, 20.0}}
+                                Other, 0x110bd3c00, {{0.0, 0.0}, {402.0, 62.0}}
+                                Other, 0x110bd0000, {{0.0, 0.0}, {402.0, 874.0}}
+                                  Other, 0x110bd2080, {{0.0, 0.0}, {402.0, 874.0}}
+                                    WebView, 0x110bd3200, {{0.0, 0.0}, {402.0, 874.0}}
+                                      WebView, 0x110bd0280, {{0.0, 0.0}, {402.0, 874.0}}
+                                        Other, 0x110bd3e80, {{0.0, 0.0}, {402.0, 62.0}}
+                                        Other, 0x110bd0b40, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x110bd1040, {{0.0, 0.0}, {402.0, 102.0}}
+                                        WebView, 0x110bd3ac0, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x110bd0140, {{0.0, 0.0}, {402.0, 874.0}}
+                                            Other, 0x110bd0500, {{0.0, 0.0}, {402.0, 874.0}}
+                                              Other, 0x110bf5540, {{0.0, 62.0}, {402.0, 874.0}}
+                                                Other, 0x110bf5680, {{0.0, 62.0}, {402.0, 812.0}}, label: 'RITMO 4'
+                                                  Other, 0x110bf57c0, {{0.0, -6.0}, {402.0, 800.0}}, label: 'Log food to Breakfast Meal, web dialog'
+                                                    Button, 0x110bf5900, {{0.0, -6.0}, {402.0, 108.0}}, label: 'Dismiss sheet'
+                                                    Other, 0x110bf5a40, {{0.0, 22.0}, {402.0, 142.0}}, label: 'banner'
+                                                      Other, 0x110bf5b80, {{20.0, 22.0}, {303.0, 111.0}}, label: 'Log food to Breakfast Meal', value: 2
+                                                        Other, 0x110bf5cc0, {{20.0, 102.0}, {125.0, 31.0}}, value: 2
+                                                          StaticText, 0x110bf5e00, {{20.0, 118.0}, {109.0, 28.0}}, label: 'Log food to', value: Log food to
+                                                          StaticText, 0x110bf61c0, {{20.0, 103.0}, {93.0, 28.0}}, label: 'Breakfast', value: Breakfast
+                                                          Other, 0x110bf6300, {{12.0, 94.0}, {75.0, 47.0}}, label: 'Meal', value: 2
+                                                            Other, 0x110bf6440, {{0.0, 0.0}, {0.0, 0.0}}, value: 2
+                                                      Other, 0x110bf6580, {{20.0, 134.0}, {303.0, 18.0}}
+                                                        StaticText, 0x110bf66c0, {{20.0, 134.0}, {37.0, 18.0}}, label: 'Today', value: Today
+                                                      Button, 0x110bf6800, {{338.0, 104.0}, {44.0, 45.0}}, label: 'Close'
+                                                    Other, 0x110bf6940, {{20.0, 171.0}, {1.0, 2.0}}, label: 'application status'
+                                                    SearchField, 0x110bf6d00, {{59.0, 171.0}, {249.0, 45.0}}, label: 'Search foods, or type what you ate', placeholderValue: 'Search or type what you ate', value: 2 eggs, 1 cup milk..., Keyboard Focused, Focused
+                                                      StaticText, 0x110bf6e40, {{52.0, 183.0}, {254.0, 21.0}}, label: '2 eggs, 1 cup milk, grandma's stew', value: 2 eggs, 1 cup milk..., Focused
+                                                    Button, 0x110bf6f80, {{316.0, 171.0}, {66.0, 45.0}}, label: 'Clear'
+                                                    Other, 0x110bf70c0, {{20.0, 219.0}, {362.0, 45.0}}, label: 'section header'
+                                                      Other, 0x110bf75c0, {{36.0, 230.0}, {57.0, 23.0}}, label: '3 foods', value: 4
+                                                        StaticText, 0x110bf7700, {{36.0, 231.0}, {58.0, 21.0}}, label: '3 foods', value: 3 foods
+                                                    Button, 0x110bf7840, {{20.0, 193.0}, {362.0, 132.0}}, label: 'Egg, boiled, USDA · 2 larges · 100 g · 155 kcal. Change'
+                                                    Button, 0x110bf7980, {{20.0, 254.0}, {362.0, 131.0}}, label: 'Whole milk, USDA · 1 cup · 244 g · 149 kcal. Change'
+                                                    Button, 0x110bf7ac0, {{20.0, 314.0}, {362.0, 149.0}}, label: 'Grandma's stew Nutrition unknown · tap to add it as a food'
+                                                    Other, 0x110bf7c00, {{20.0, 482.0}, {362.0, 45.0}}, label: 'section header'
+                                                      Other, 0x110bf7e80, {{36.0, 493.0}, {74.0, 23.0}}, label: 'Not here?', value: 4
+                                                        StaticText, 0x110bf7d40, {{36.0, 494.0}, {74.0, 21.0}}, label: 'Not here?', value: Not here?
+                                                    Button, 0x110bf7340, {{20.0, 456.0}, {362.0, 131.0}}, label: 'Search online Community data · check the label'
+                                                    Button, 0x110bf7480, {{20.0, 516.0}, {362.0, 131.0}}, label: 'New food Type it from the pack yourself'
+                                                    Other, 0x110bf7200, {{20.0, 674.0}, {362.0, 19.0}}
+                                                      StaticText, 0x110bf6bc0, {{64.0, 674.0}, {274.0, 18.0}}, label: 'Leaves 1,896 kcal · 119.8 g protein for today', value: Leaves 1,896 kcal ...
+                                                    Button, 0x110bf6a80, {{20.0, 632.0}, {362.0, 116.0}}, label: 'Add 3 foods to Breakfast, 304 kcal + 1 unknown'
+                                        Other, 0x110bf6080, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x110bf5f40, {{0.0, 0.0}, {0.0, 0.0}}
+    Window, 0x110b88000, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x110b8b840, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x110b8b340, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x110bd0640, pid: 6319, label: 'Web'
+Query chain:
+ →Find: Application 'com.apple.webapp'
+  Output: {
+    Application, 0x110b8a800, pid: 6319, label: 'Web'
+  }

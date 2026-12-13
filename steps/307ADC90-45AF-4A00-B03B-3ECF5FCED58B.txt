@@ -1,0 +1,39 @@
+1797198203.711 screen (402.0, 874.0) url http://localhost:8000/now4/
+1797198248.981 load attempt 1: false
+1797198254.772 load attempt 2: true
+1797198259.152 kept 01-now4-safari
+1797198267.178 NOT FOUND 'Share'
+1797198267.752 tap 'Page Menu' at (90.0, 792.0, 48.0, 48.0)
+1797198272.701 tap 'Share' at (90.0, 330.0, 250.0, 42.0)
+1797198282.697 NOT FOUND 'Add to Home Screen'
+1797198282.697 tap point (332.0,787.0) View More (position)
+1797198289.793 tap 'Add to Home Screen' at (16.0, 612.0, 370.0, 50.33333333333337)
+1797198304.381 kept 02-now4-add-screen
+1797198306.098 tapped Add (now4)
+1797198315.969 icon RITMO 4 exists true hittable true
+1797198345.308 RITMO 4 first paint true after 28.1s
+1797198347.498 kept 03-now4-open
+1797198352.496 kept 04-home-empty
+1797198361.838 kept 05-typed
+1797198361.916 CHECK PASS unknown dish shows Nutrition unknown
+1797198362.133 CHECK PASS button counts the unknown apart — Add 3 foods to Breakfast, 304 kcal + 1 unknown
+1797198362.307 kept 06-keyboard-before-return
+1797198365.773 typed meal logged after 13.2 s (script pace, includes typing)
+1797198366.506 kept 07-after-log
+1797198366.533 CHECK PASS sheet closed after one tap
+1797198366.604 CHECK PASS Home says what went in
+1797198371.802 CHECK PASS Home: no nutrition yet — Grandma's stew has no nutrition yet
+1797198372.533 kept 08-home-note
+1797198375.728 kept 09-fix
+1797198375.803 CHECK PASS Edit entry says Nutrition unknown
+1797198381.183 kept 10-fix-typed
+1797198383.301 tap point (360.0,537.0) keyboard ✓ (position)
+1797198390.929 kept 11-after-fix
+1797198393.250 CHECK PASS filled in: back on Home and the note goes away
+1797198397.969 kept 12-usual
+1797198398.029 CHECK PASS Saved starts with Usual at breakfast
+1797198404.337 kept 13-pigeon
+1797198407.743 kept 14-pigeon-added
+1797198407.835 CHECK PASS Log as typed adds it
+1797198412.130 kept 15-end
+1797198412.225 CHECK PASS Home: Pigeon has no nutrition yet

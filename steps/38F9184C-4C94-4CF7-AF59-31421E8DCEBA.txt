@@ -1,0 +1,10 @@
+PASS unknown dish shows Nutrition unknown
+PASS button counts the unknown apart — Add 3 foods to Breakfast, 304 kcal + 1 unknown
+PASS sheet closed after one tap
+PASS Home says what went in
+PASS Home: no nutrition yet — Grandma's stew has no nutrition yet
+PASS Edit entry says Nutrition unknown
+PASS filled in: back on Home and the note goes away
+PASS Saved starts with Usual at breakfast
+PASS Log as typed adds it
+PASS Home: Pigeon has no nutrition yet
