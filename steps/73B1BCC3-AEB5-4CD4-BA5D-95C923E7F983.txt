@@ -1,0 +1,7 @@
+PASS unknown dish shows Nutrition unknown
+PASS button counts the unknown apart — Add 3 foods to Breakfast, 304 kcal + 1 unknown
+FAIL sheet closed after one tap
+FAIL Home says what went in
+FAIL Home: no nutrition yet
+FAIL Fix button
+FAIL Breakfast tile (Add more)

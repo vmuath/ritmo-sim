@@ -1,0 +1,38 @@
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Probe.xcodeproj -scheme Probe -destination id=01520366-A79F-407C-B32E-103B45922534 -derivedDataPath dd -resultBundlePath out/probe.xcresult "-only-testing:ProbeUITests/NowStep4Tests" "TEST_RUNNER_PROBE_URL=https://preview.ritmoapp.pages.dev/"
+    TEST_RUNNER_PROBE_URL = https://preview.ritmoapp.pages.dev/
+2026-12-13 21:07:21.150 xcodebuild[5043:21310] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+Test Case '-[ProbeUITests.NowStep4Tests testNowStep4]' started.
+PROBE 1797196087.371 screen (402.0, 874.0) url http://localhost:8000/now4/
+PROBE 1797196122.411 load attempt 1: true
+PROBE 1797196126.709 kept 01-now4-safari
+PROBE 1797196134.411 NOT FOUND 'Share'
+PROBE 1797196135.266 tap 'Page Menu' at (90.0, 792.0, 48.0, 48.0)
+PROBE 1797196140.771 tap 'Share' at (90.0, 330.0, 250.0, 42.0)
+PROBE 1797196150.900 NOT FOUND 'Add to Home Screen'
+PROBE 1797196150.900 tap point (332.0,787.0) View More (position)
+PROBE 1797196160.099 tap 'Add to Home Screen' at (16.0, 612.0, 370.0, 50.33333333333337)
+PROBE 1797196178.566 kept 02-now4-add-screen
+PROBE 1797196180.032 tapped Add (now4)
+PROBE 1797196190.455 icon RITMO 4 exists true hittable true
+PROBE 1797196229.439 RITMO 4 first paint true after 37.5s
+PROBE 1797196231.643 kept 03-now4-open
+PROBE 1797196236.645 kept 04-home-empty
+PROBE 1797196248.240 kept 05-typed
+PROBE 1797196248.361 CHECK PASS unknown dish shows Nutrition unknown
+PROBE 1797196248.808 CHECK PASS button counts the unknown apart — Add 3 foods to Breakfast, 304 kcal + 1 unknown
+PROBE 1797196252.356 typed meal logged after 15.6 s (script pace, includes typing)
+PROBE 1797196253.507 kept 06-after-log
+PROBE 1797196253.641 CHECK FAIL sheet closed after one tap
+PROBE 1797196256.742 CHECK FAIL Home says what went in
+PROBE 1797196268.512 CHECK FAIL Home: no nutrition yet
+PROBE 1797196269.761 kept 07-home-note
+PROBE 1797196273.943 CHECK FAIL Fix button
+PROBE 1797196280.207 CHECK FAIL Breakfast tile (Add more)
+PROBE 1797196281.353 kept 08-no-tile
+Test Case '-[ProbeUITests.NowStep4Tests testNowStep4]' passed (195.811 seconds).
+Test Suite 'NowStep4Tests' passed at 2026-12-13 21:11:22.497.
+Test Suite 'ProbeUITests.xctest' passed at 2026-12-13 21:11:22.504.
+Test Suite 'Selected tests' passed at 2026-12-13 21:11:22.505.
+2026-12-13 21:11:24.424 xcodebuild[5043:21310] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-13 21:11:24.441 xcodebuild[5043:21310] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-13 21:11:24.647 xcodebuild[5043:21310] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).

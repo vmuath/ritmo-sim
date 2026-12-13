@@ -1,0 +1,27 @@
+1797196087.371 screen (402.0, 874.0) url http://localhost:8000/now4/
+1797196122.411 load attempt 1: true
+1797196126.709 kept 01-now4-safari
+1797196134.411 NOT FOUND 'Share'
+1797196135.266 tap 'Page Menu' at (90.0, 792.0, 48.0, 48.0)
+1797196140.771 tap 'Share' at (90.0, 330.0, 250.0, 42.0)
+1797196150.900 NOT FOUND 'Add to Home Screen'
+1797196150.900 tap point (332.0,787.0) View More (position)
+1797196160.099 tap 'Add to Home Screen' at (16.0, 612.0, 370.0, 50.33333333333337)
+1797196178.566 kept 02-now4-add-screen
+1797196180.032 tapped Add (now4)
+1797196190.455 icon RITMO 4 exists true hittable true
+1797196229.439 RITMO 4 first paint true after 37.5s
+1797196231.643 kept 03-now4-open
+1797196236.645 kept 04-home-empty
+1797196248.240 kept 05-typed
+1797196248.361 CHECK PASS unknown dish shows Nutrition unknown
+1797196248.808 CHECK PASS button counts the unknown apart — Add 3 foods to Breakfast, 304 kcal + 1 unknown
+1797196252.356 typed meal logged after 15.6 s (script pace, includes typing)
+1797196253.507 kept 06-after-log
+1797196253.641 CHECK FAIL sheet closed after one tap
+1797196256.742 CHECK FAIL Home says what went in
+1797196268.512 CHECK FAIL Home: no nutrition yet
+1797196269.761 kept 07-home-note
+1797196273.943 CHECK FAIL Fix button
+1797196280.207 CHECK FAIL Breakfast tile (Add more)
+1797196281.353 kept 08-no-tile
