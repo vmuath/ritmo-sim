@@ -1,0 +1,87 @@
+Attributes: Application, 0x1127e6080, pid: 9229, label: 'Web'
+Element subtree:
+ →Application, 0x1127e6080, pid: 9229, label: 'Web'
+    Window (Main), 0x1127e5f40, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x11128d040, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x1127e9680, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x1127e97c0, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x1127e9900, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x1127e9a40, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x1127e9b80, {{0.0, 0.0}, {804.0, 1748.0}}
+                  Other, 0x1127e9cc0, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x1127e9e00, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x1127e9f40, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x1127ea300, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x1127ea440, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x1127ea580, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x1127ea6c0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'BrowserView?IsPageLoaded=true&WebViewProcessID=9240'
+                                Other, 0x1127ea800, {{0.0, 0.0}, {402.0, 20.0}}
+                                Other, 0x1127ea940, {{0.0, 0.0}, {402.0, 62.0}}
+                                Other, 0x1127eaa80, {{0.0, 0.0}, {402.0, 874.0}}
+                                  Other, 0x1127eae40, {{0.0, 0.0}, {402.0, 874.0}}
+                                    WebView, 0x1127eaf80, {{0.0, 0.0}, {402.0, 874.0}}
+                                      WebView, 0x1127eb0c0, {{0.0, 0.0}, {402.0, 874.0}}
+                                        Other, 0x1127eb200, {{0.0, 0.0}, {402.0, 62.0}}
+                                        Other, 0x1127eb840, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x1127eb980, {{0.0, 0.0}, {402.0, 102.0}}
+                                        Other, 0x1127ebac0, {{0.0, 0.0}, {402.0, 874.0}}
+                                        WebView, 0x1127ebc00, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x1127ebd40, {{0.0, 0.0}, {402.0, 874.0}}
+                                            Other, 0x1127ebe80, {{0.0, 0.0}, {402.0, 874.0}}
+                                              Other, 0x1127eb5c0, {{0.0, 62.0}, {402.0, 874.0}}
+                                                Other, 0x1127eb700, {{0.0, 62.0}, {402.0, 812.0}}, label: 'RITMO 4'
+                                                  Other, 0x1127eb340, {{0.0, 154.0}, {402.0, 720.0}}, label: 'Edit entry, web dialog'
+                                                    Button, 0x1127eb480, {{0.0, 154.0}, {402.0, 28.0}}, label: 'Dismiss sheet', Focused
+                                                    Other, 0x1127ead00, {{0.0, 182.0}, {402.0, 62.0}}, label: 'banner'
+                                                      Other, 0x1127eabc0, {{20.0, 182.0}, {303.0, 31.0}}, label: 'Edit entry', value: 2
+                                                        StaticText, 0x1127ea1c0, {{20.0, 183.0}, {93.0, 28.0}}, label: 'Edit entry', value: Edit entry
+                                                      Other, 0x1127ea080, {{20.0, 214.0}, {303.0, 18.0}}
+                                                        StaticText, 0x1127ec000, {{20.0, 214.0}, {37.0, 18.0}}, label: 'Today', value: Today
+                                                      Button, 0x1127ec140, {{338.0, 184.0}, {44.0, 45.0}}, label: 'Close'
+                                                    Other, 0x1127ec280, {{20.0, 263.0}, {362.0, 73.0}}, label: 'banner'
+                                                      Other, 0x1127ec3c0, {{108.0, 276.0}, {274.0, 18.0}}
+                                                        StaticText, 0x1127ec500, {{108.0, 276.0}, {58.0, 18.0}}, label: 'Breakfast', value: Breakfast
+                                                      Other, 0x1127ec640, {{108.0, 295.0}, {274.0, 29.0}}, label: 'Grandma's stew', value: 3
+                                                        StaticText, 0x1127ec780, {{108.0, 295.0}, {160.0, 28.0}}, label: 'Grandma's stew', value: Grandma's stew
+                                                    StaticText, 0x1127ec8c0, {{36.0, 368.0}, {140.0, 21.0}}, label: 'Nutrition unknown', value: Nutrition unknown
+                                                    Other, 0x1127eca00, {{36.0, 392.0}, {330.0, 38.0}}
+                                                      StaticText, 0x1127ecb40, {{36.0, 393.0}, {309.0, 36.0}}, label: 'Logged as typed. Enter the calories for 1 serving to count it.', value: Logged as typed. E...
+                                                    Other, 0x1127ecc80, {{20.0, 461.0}, {362.0, 65.0}}
+                                                      StaticText, 0x1127ecdc0, {{88.0, 483.0}, {35.0, 21.0}}, label: 'Meal', value: Meal
+                                                      Other, 0x1127ecf00, {{253.0, 471.0}, {104.0, 45.0}}, label: 'Meal', value: Breakfast
+                                                        Other, 0x1127ed040, {{0.0, 0.0}, {0.0, 0.0}}
+                                                    Other, 0x1127ed180, {{24.0, 545.0}, {354.0, 20.0}}, label: 'This entry, for 1 serving', value: 4
+                                                      StaticText, 0x1127ed2c0, {{24.0, 546.0}, {142.0, 18.0}}, label: 'This entry, for 1 serving', value: This entry, for 1 ...
+                                                    Other, 0x1127ed400, {{20.0, 571.0}, {362.0, 57.0}}
+                                                      StaticText, 0x1127ed540, {{36.0, 589.0}, {37.0, 21.0}}, label: 'Food', value: Food
+                                                      TextField, 0x1127ed680, {{84.0, 577.0}, {282.0, 45.0}}, label: 'Food', value: Grandma's stew
+                                                    Other, 0x1127ed7c0, {{36.0, 656.0}, {59.0, 24.0}}, label: 'Calories'
+                                                      StaticText, 0x1127ed900, {{36.0, 657.0}, {59.0, 21.0}}, label: 'Calories', value: Calories
+                                                    TextField, 0x1127eda40, {{98.0, 645.0}, {233.0, 45.0}}, label: 'Calories'
+                                                    StaticText, 0x1127edb80, {{338.0, 658.0}, {28.0, 20.0}}, label: 'kcal', value: kcal
+                                                    Other, 0x1127edcc0, {{36.0, 712.0}, {52.0, 24.0}}, label: 'Protein'
+                                                      StaticText, 0x1127ede00, {{36.0, 713.0}, {52.0, 21.0}}, label: 'Protein', value: Protein
+                                                    TextField, 0x1127edf40, {{115.0, 701.0}, {225.0, 45.0}}, label: 'Protein', placeholderValue: 'Optional', value: Optional
+                                                    StaticText, 0x1127ee080, {{347.0, 714.0}, {10.0, 20.0}}, label: 'g', value: g
+                                                    Other, 0x1127ee1c0, {{36.0, 768.0}, {43.0, 24.0}}, label: 'Carbs'
+                                                      StaticText, 0x1127ee300, {{36.0, 769.0}, {44.0, 21.0}}, label: 'Carbs', value: Carbs
+                                                    TextField, 0x1127ee440, {{115.0, 757.0}, {225.0, 45.0}}, label: 'Carbs', placeholderValue: 'Optional', value: Optional
+                                                    StaticText, 0x1127ee580, {{347.0, 770.0}, {10.0, 20.0}}, label: 'g', value: g
+                                                    Other, 0x1127ee6c0, {{36.0, 824.0}, {23.0, 24.0}}, label: 'Fat'
+                                                      StaticText, 0x1127ee800, {{36.0, 825.0}, {23.0, 21.0}}, label: 'Fat', value: Fat
+                                                    TextField, 0x1127ee940, {{115.0, 813.0}, {225.0, 45.0}}, label: 'Fat', placeholderValue: 'Optional', value: Optional
+                                                    StaticText, 0x1127eea80, {{347.0, 826.0}, {10.0, 20.0}}, label: 'g', value: g
+                                                    Button, 0x1127eebc0, {{20.0, 879.0}, {362.0, 62.0}}, label: 'Save for next time Keep it in Saved to log it in one tap'
+                                                    Button, 0x1127eed00, {{20.0, 736.0}, {362.0, 48.0}}, label: 'Save changes'
+                                                    Button, 0x1127eee40, {{154.0, 784.0}, {94.0, 44.0}}, label: 'Delete entry'
+                  Other, 0x1127eef80, {{0.0, 0.0}, {0.0, 0.0}}
+    Window, 0x1127ef0c0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x1127ef200, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x1127ef340, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x1127e6080, pid: 9229, label: 'Web'
+Query chain:
+ →Find: Application 'com.apple.webapp'
+  Output: {
+    Application, 0x1127ef480, pid: 9229, label: 'Web'
+  }

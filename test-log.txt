@@ -1,0 +1,42 @@
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Probe.xcodeproj -scheme Probe -destination id=1B84AD47-EA6E-4169-B894-4F0EC7EECF04 -derivedDataPath dd -resultBundlePath out/probe.xcresult "-only-testing:ProbeUITests/NowStep4Tests" "TEST_RUNNER_PROBE_URL=https://preview.ritmoapp.pages.dev/"
+    TEST_RUNNER_PROBE_URL = https://preview.ritmoapp.pages.dev/
+2026-12-13 21:25:25.367 xcodebuild[6503:25610] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+Test Case '-[ProbeUITests.NowStep4Tests testNowStep4]' started.
+PROBE 1797197180.038 screen (402.0, 874.0) url http://localhost:8000/now4/
+PROBE 1797197216.876 load attempt 1: true
+PROBE 1797197221.794 kept 01-now4-safari
+PROBE 1797197229.776 NOT FOUND 'Share'
+PROBE 1797197230.508 tap 'Page Menu' at (90.0, 792.0, 48.0, 48.0)
+PROBE 1797197236.319 tap 'Share' at (90.0, 330.0, 250.0, 42.0)
+PROBE 1797197246.809 NOT FOUND 'Add to Home Screen'
+PROBE 1797197246.809 tap point (332.0,787.0) View More (position)
+PROBE 1797197255.122 tap 'Add to Home Screen' at (16.0, 612.0, 370.0, 50.33333333333337)
+PROBE 1797197274.532 kept 02-now4-add-screen
+PROBE 1797197275.925 tapped Add (now4)
+PROBE 1797197286.363 icon RITMO 4 exists true hittable true
+PROBE 1797197304.137 RITMO 4 first paint true after 16.6s
+PROBE 1797197306.351 kept 03-now4-open
+PROBE 1797197312.896 kept 04-home-empty
+PROBE 1797197325.230 kept 05-typed
+PROBE 1797197325.437 CHECK PASS unknown dish shows Nutrition unknown
+PROBE 1797197325.930 CHECK PASS button counts the unknown apart — Add 3 foods to Breakfast, 304 kcal + 1 unknown
+PROBE 1797197326.214 kept 06-keyboard-before-return
+PROBE 1797197329.762 typed meal logged after 16.7 s (script pace, includes typing)
+PROBE 1797197331.391 kept 07-after-log
+PROBE 1797197331.457 CHECK PASS sheet closed after one tap
+PROBE 1797197331.624 CHECK PASS Home says what went in
+PROBE 1797197336.884 CHECK PASS Home: no nutrition yet — Grandma's stew has no nutrition yet
+PROBE 1797197337.973 kept 08-home-note
+PROBE 1797197343.517 kept 09-fix
+PROBE 1797197343.671 CHECK PASS Edit entry says Nutrition unknown
+PROBE 1797197352.743 kept 10-after-fix
+PROBE 1797197354.984 CHECK PASS filled in: the note goes away
+PROBE 1797197361.211 CHECK FAIL Breakfast tile (Add more)
+PROBE 1797197362.355 kept 11-no-tile
+Test Case '-[ProbeUITests.NowStep4Tests testNowStep4]' passed (183.979 seconds).
+Test Suite 'NowStep4Tests' passed at 2026-12-13 21:29:23.017.
+Test Suite 'ProbeUITests.xctest' passed at 2026-12-13 21:29:23.027.
+Test Suite 'Selected tests' passed at 2026-12-13 21:29:23.029.
+2026-12-13 21:29:23.903 xcodebuild[6503:25610] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-13 21:29:23.915 xcodebuild[6503:25610] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-13 21:29:23.970 xcodebuild[6503:25610] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
