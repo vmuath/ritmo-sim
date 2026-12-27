@@ -1,0 +1,24 @@
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Probe.xcodeproj -scheme Probe -destination id=F19EB48C-1889-4D1B-9313-05CB0E04C1FF -derivedDataPath dd -resultBundlePath out/probe.xcresult "-only-testing:ProbeUITests/OfflineTests/testControl" "TEST_RUNNER_PROBE_URL=https://preview.ritmoapp.pages.dev/"
+    TEST_RUNNER_PROBE_URL = https://preview.ritmoapp.pages.dev/
+Test Case '-[ProbeUITests.OfflineTests testControl]' started.
+PROBE 1798408398.962 load attempt 1: true
+PROBE 1798408402.213 kept 01-control-safari
+PROBE 1798408405.162 dismiss 'Close'
+PROBE 1798408410.422 NOT FOUND 'Share'
+PROBE 1798408410.735 tap 'Page Menu' at (94.0, 796.0, 40.0, 40.0)
+PROBE 1798408416.855 NOT FOUND 'Share'
+PROBE 1798408417.280 tap 'More' at (332.547263681592, 804.5472636815921, 46.08955223880599, 46.089552238805936)
+PROBE 1798408423.247 NOT FOUND 'Share'
+PROBE 1798408425.562 NOT FOUND 'Tab overview'
+PROBE 1798408434.701 NOT FOUND 'Add to Home Screen'
+PROBE 1798408434.701 tap point (332.0,787.0) View More (position)
+PROBE 1798408441.354 NOT FOUND 'Add to Home Screen'
+PROBE 1798408443.618 NOT FOUND 'Add to Home Screen'
+PROBE 1798408448.997 NOT FOUND 'Add to Home Screen'
+PROBE 1798408461.573 the Add screen did not open (try 1)
+PROBE 1798408461.808 kept 02-control-add-try-1
+/Users/runner/work/ritmo-sim/ritmo-sim/UITests/Support.swift:65: error: -[ProbeUITests.OfflineTests testControl] : Failed to resolve query: Unable to perform work on main run loop, process main thread busy for 30.0s
+Test Case '-[ProbeUITests.OfflineTests testControl]' failed (156.688 seconds).
+Test Suite 'OfflineTests' failed at 2026-12-27 21:55:34.720.
+Test Suite 'ProbeUITests.xctest' failed at 2026-12-27 21:55:34.720.
+Test Suite 'Selected tests' failed at 2026-12-27 21:55:34.720.
