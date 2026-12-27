@@ -77,6 +77,16 @@ final class OfflineTests: SimTestCase {
         }
         net("on"); net("log"); saveLog()
     }
+    /// The real files with some headers left out (tools/headers_server.py): which of them stops the service worker?
+    func testHeaders() throws {
+        safari.launch()
+        for v in ["live-none", "live-all", "live-csp", "live-nocsp", "dev-notrusted", "dev-all"] {
+            XCUIDevice.shared.system.open(URL(string: "http://localhost:8002/\(v)/status.html")!)
+            let done = safari.webViews.staticTexts["SWS finished"].waitForExistence(timeout: 90)
+            log("\(v) finished: \(done)"); lines(v, safari, "SWS"); sleep(2)
+        }
+        net("sw"); saveLog()
+    }
     func testOffline() throws {
         run("https://ritmoapp.pages.dev/", "RITMO", "Today", "live")
         run("https://preview.ritmoapp.pages.dev/", "RITMO Dev", "Create your account", "dev")
