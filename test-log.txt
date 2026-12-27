@@ -1,0 +1,31 @@
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Probe.xcodeproj -scheme Probe -destination id=312D2C40-4303-4392-A96D-C08647C94CC0 -derivedDataPath dd -resultBundlePath out/probe.xcresult "-only-testing:ProbeUITests/OfflineTests" "TEST_RUNNER_PROBE_URL=https://preview.ritmoapp.pages.dev/"
+    TEST_RUNNER_PROBE_URL = https://preview.ritmoapp.pages.dev/
+2026-12-27 18:20:06.839 xcodebuild[5068:20516] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+Test Case '-[ProbeUITests.OfflineTests testOffline]' started.
+PROBE 1798395685.684 load attempt 1: true
+PROBE 1798395689.783 kept 01-live-safari
+PROBE 1798395697.621 NOT FOUND 'Share'
+PROBE 1798395698.138 tap 'Page Menu' at (90.0, 792.0, 48.0, 48.0)
+PROBE 1798395703.669 tap 'Share' at (90.0, 330.0, 250.0, 42.0)
+PROBE 1798395716.723 NOT FOUND 'Add to Home Screen'
+PROBE 1798395716.724 tap point (332.0,787.0) View More (position)
+PROBE 1798395725.137 tap 'Add to Home Screen' at (16.0, 612.0, 370.0, 50.33333333333337)
+PROBE 1798395743.904 kept 02-live-add-screen
+PROBE 1798395745.484 tapped Add (live)
+PROBE 1798395797.377 kept 03-live-first
+PROBE 1798395797.377 CHECK FAIL live: opens the first time
+PROBE 1798395802.006 CHECK PASS connection off
+PROBE 1798395835.852 kept 04-live-off-early
+PROBE 1798395835.853 CHECK FAIL live: opens with no connection 30 s after its first opening
+PROBE 1798395836.456 CHECK PASS connection on
+PROBE 1798395871.034 kept 05-live-again
+PROBE 1798395871.034 CHECK PASS live: opens again
+PROBE 1798396090.309 CHECK PASS connection off
+/Users/runner/work/ritmo-sim/ritmo-sim/UITests/OfflineTests.swift:23: error: -[ProbeUITests.OfflineTests testOffline] : Failed to terminate com.apple.webapp:9244: Failed to terminate com.apple.webapp:0
+Test Case '-[ProbeUITests.OfflineTests testOffline]' failed (532.170 seconds).
+Test Suite 'OfflineTests' failed at 2026-12-27 18:29:43.012.
+Test Suite 'ProbeUITests.xctest' failed at 2026-12-27 18:29:43.023.
+Test Suite 'Selected tests' failed at 2026-12-27 18:29:43.023.
+2026-12-27 18:29:50.135 xcodebuild[5068:20516] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-27 18:29:52.186 xcodebuild[5068:20516] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-27 18:29:54.211 xcodebuild[5068:20516] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
