@@ -1,0 +1,23 @@
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Probe.xcodeproj -scheme Probe -destination id=BF5A13C4-C599-4207-9AF1-62C84F1EB6F1 -derivedDataPath dd -resultBundlePath out/probe.xcresult "-only-testing:ProbeUITests/AccountsTests" "TEST_RUNNER_PROBE_URL=https://preview.ritmoapp.pages.dev/"
+    TEST_RUNNER_PROBE_URL = https://preview.ritmoapp.pages.dev/
+2026-12-27 17:26:10.221 xcodebuild[5133:20455] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+Test Case '-[ProbeUITests.AccountsTests testAccounts]' started.
+PROBE 1798392452.128 load attempt 1: true
+PROBE 1798392457.411 kept 01-safari-safari
+PROBE 1798392464.873 NOT FOUND 'Share'
+PROBE 1798392465.242 tap 'Page Menu' at (90.0, 792.0, 48.0, 48.0)
+PROBE 1798392470.014 tap 'Share' at (90.0, 330.0, 250.0, 42.0)
+PROBE 1798392480.926 expand share sheet
+PROBE 1798392485.778 tap 'Add to Home Screen' at (16.0, 612.0, 370.0, 50.33333333333337)
+PROBE 1798392501.963 kept 02-safari-add-screen
+PROBE 1798392503.185 tapped Add (safari)
+PROBE 1798392513.475 icon RITMO exists false hittable false
+PROBE 1798392514.775 kept 03-first-no-icon
+PROBE 1798392514.776 CHECK FAIL RITMO icon
+Test Case '-[ProbeUITests.AccountsTests testAccounts]' passed (92.906 seconds).
+Test Suite 'AccountsTests' passed at 2026-12-27 17:28:35.575.
+Test Suite 'ProbeUITests.xctest' passed at 2026-12-27 17:28:35.575.
+Test Suite 'Selected tests' passed at 2026-12-27 17:28:35.576.
+2026-12-27 17:28:35.967 xcodebuild[5133:20455] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-27 17:28:35.987 xcodebuild[5133:20455] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-27 17:28:36.035 xcodebuild[5133:20455] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
