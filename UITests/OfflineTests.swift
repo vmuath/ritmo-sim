@@ -16,11 +16,12 @@ final class OfflineTests: SimTestCase {
         let q = "GET /\(what) HTTP/1.0\r\n\r\n"; _ = q.withCString { send(s, $0, strlen($0), 0) }
         var out = "", buf = [UInt8](repeating: 0, count: 2048)
         while true { let n = recv(s, &buf, buf.count, 0); if n <= 0 { break }; out += String(decoding: buf[0..<n], as: UTF8.self) }
+        guard what == "on" || what == "off" else { log("asked the helper: \(what)"); return }
         check("connection \(what)", out.contains("reachable: True") == (what == "on"))
     }
     /// Closes the app and opens it from its icon; true when RITMO itself shows (not Safari's error page).
     func open(_ icon: String, _ tag: String, wait: UInt32 = 20) -> Bool {
-        web.terminate(); sleep(2); XCUIDevice.shared.press(.home); sleep(2)
+        XCUIDevice.shared.press(.home); sleep(2); net("kill"); sleep(3)
         let i = springboard.icons[icon]
         for _ in 0..<4 where i.exists && !i.isHittable { springboard.swipeLeft(); sleep(1) }
         guard i.exists && i.isHittable else { check("icon \(icon)", false); return false }
@@ -30,12 +31,15 @@ final class OfflineTests: SimTestCase {
         keep("\(tag)", tree: web)
         return app && !error
     }
+    /// What is kept on disk after 15, 60 and 150 s open, then: opening with no connection, twice, and once more after reconnecting.
     func run(_ url: String, _ icon: String, _ text: String, _ tag: String) {
         addToHomeScreen(URL(string: url)!, pageText: text, tag: tag)
-        check("\(tag): opens the first time", open(icon, "\(tag)-first", wait: 30))
-        net("off"); check("\(tag): opens with no connection 30 s after its first opening", open(icon, "\(tag)-off-early")); net("on")
-        check("\(tag): opens again", open(icon, "\(tag)-again")); sleep(180)
-        net("off"); check("\(tag): opens with no connection after 3 more minutes", open(icon, "\(tag)-off-late")); net("on")
+        check("\(tag): opens the first time", open(icon, "\(tag)-first", wait: 15)); net("sw")
+        sleep(45); net("sw"); keep("\(tag)-after-60s", tree: web); sleep(90); net("sw"); net("log")
+        net("off"); check("\(tag): opens with no connection", open(icon, "\(tag)-off")); net("sw"); net("log")
+        check("\(tag): opens with no connection again", open(icon, "\(tag)-off-2")); net("on")
+        check("\(tag): opens when connected", open(icon, "\(tag)-again")); net("sw"); sleep(20)
+        net("off"); check("\(tag): opens with no connection after that", open(icon, "\(tag)-off-3")); net("on")
     }
     func testOffline() throws {
         run("https://ritmoapp.pages.dev/", "RITMO", "Today", "live")
