@@ -106,7 +106,7 @@ class SimTestCase: XCTestCase {
         }
         sleep(2)
         keep("\(tag)-safari", tree: safari)
-        for t in ["Continue", "Not Now", "Close"] { if let e = element(t, in: safari, timeout: 1) { log("dismiss '\(t)'"); e.tap() } }
+        for t in ["Continue", "Not Now", "Close"] { if let e = element(t, in: safari, timeout: 1), e.label.caseInsensitiveCompare(t) == .orderedSame { log("dismiss '\(t)'"); e.tap() } }
         var shared = tap("Share", in: safari, timeout: 4)
         if !shared {
             for t in ["Page Menu", "More", "Tab overview"] where !shared {
