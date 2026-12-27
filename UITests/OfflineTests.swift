@@ -47,9 +47,10 @@ final class OfflineTests: SimTestCase {
     }
     /// The same question for a tiny page with a service worker of its own: Safari, then its Home Screen app, then with its server stopped.
     func testControl() throws {
+        // Safari alone first: what it keeps on disk, asked before the share sheet (which can hang the test on a slow Mac).
+        safari.launch(); XCUIDevice.shared.system.open(URL(string: "http://localhost:8000/swcontrol/")!); sleep(25); lines("safari", safari, "SWC"); net("sw")
         addToHomeScreen(URL(string: "http://localhost:8000/swcontrol/")!, pageText: "SW control page", tag: "control")
-        safari.activate(); sleep(3); lines("safari", safari, "SWC")
-        _ = open("SW control", "control-first", wait: 15); lines("home screen", web, "SWC")
+                _ = open("SW control", "control-first", wait: 15); lines("home screen", web, "SWC")
         _ = open("SW control", "control-second", wait: 10); lines("home screen, second time", web, "SWC"); net("sw")
         net("webstop"); _ = open("SW control", "control-off", wait: 12); lines("home screen, server stopped", web, "SWC")
         check("control page opens with its server stopped", web.staticTexts.matching(NSPredicate(format: "label BEGINSWITH 'SWC'")).count > 0); net("webstart")
