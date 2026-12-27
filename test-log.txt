@@ -1,0 +1,32 @@
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Probe.xcodeproj -scheme Probe -destination id=6D4CA270-9DA1-486C-B98E-F8861529C817 -derivedDataPath dd -resultBundlePath out/probe.xcresult "-only-testing:ProbeUITests/OfflineTests/testHeaders" "TEST_RUNNER_PROBE_URL=https://preview.ritmoapp.pages.dev/"
+    TEST_RUNNER_PROBE_URL = https://preview.ritmoapp.pages.dev/
+Test Case '-[ProbeUITests.OfflineTests testHeaders]' started.
+PROBE 1798411783.934 live-none finished: true
+PROBE 1798411784.046 live-none says: SWS registered
+PROBE 1798411784.095 live-none says: SWS worker installing
+PROBE 1798411784.133 live-none says: SWS worker installed
+PROBE 1798411784.191 live-none says: SWS worker activating
+PROBE 1798411784.244 live-none says: SWS worker activated
+PROBE 1798411784.287 live-none says: SWS kept files 122
+PROBE 1798411784.333 live-none says: SWS finished
+PROBE 1798411800.647 live-all finished: true
+PROBE 1798411800.737 live-all says: SWS registered
+PROBE 1798411800.784 live-all says: SWS worker installing
+PROBE 1798411800.841 live-all says: SWS worker installed
+PROBE 1798411800.887 live-all says: SWS worker activating
+PROBE 1798411800.921 live-all says: SWS worker activated
+PROBE 1798411800.966 live-all says: SWS kept files 122
+PROBE 1798411801.007 live-all says: SWS finished
+PROBE 1798411810.744 live-csp finished: true
+PROBE 1798411810.855 live-csp says: SWS registered
+PROBE 1798411810.908 live-csp says: SWS worker installing
+PROBE 1798411810.957 live-csp says: SWS worker installed
+PROBE 1798411810.993 live-csp says: SWS worker activating
+PROBE 1798411811.029 live-csp says: SWS worker activated
+PROBE 1798411811.080 live-csp says: SWS kept files 122
+PROBE 1798411811.130 live-csp says: SWS finished
+/Users/runner/work/ritmo-sim/ritmo-sim/UITests/OfflineTests.swift:85: error: -[ProbeUITests.OfflineTests testHeaders] : Failed to get matching snapshots: Timed out while evaluating UI query.
+Test Case '-[ProbeUITests.OfflineTests testHeaders]' failed (218.248 seconds).
+Test Suite 'OfflineTests' failed at 2026-12-27 22:52:13.000.
+Test Suite 'ProbeUITests.xctest' failed at 2026-12-27 22:52:13.003.
+Test Suite 'Selected tests' failed at 2026-12-27 22:52:13.003.
