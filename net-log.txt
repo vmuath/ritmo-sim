@@ -1,0 +1,145 @@
+kill essing the command (domain=NSPOSIXErrorDomain, code=3):
+Simulator device failed to terminate com.apple.webapp.
+found nothing to terminate
+Underlying error (domain=NSPOSIXErrorDomain, code=3):
+	The request to terminate "com.apple.webapp" failed. found nothing to terminate
+	found nothing to terminate
+
+18:43:05
+CACHE Containers/Data/Application/6E333455-9D0B-4AAB-955B-A571F44BF919/Library/Caches/com.apple.SafariViewService/WebKit/CacheStorage files 0 bytes 0
+CACHE Containers/Data/Application/6E333455-9D0B-4AAB-955B-A571F44BF919/Library/Caches/com.apple.mobilesafari/WebKit/CacheStorage files 1 bytes 8
+18:43:52
+CACHE Containers/Data/Application/6E333455-9D0B-4AAB-955B-A571F44BF919/Library/Caches/com.apple.SafariViewService/WebKit/CacheStorage files 0 bytes 0
+CACHE Containers/Data/Application/6E333455-9D0B-4AAB-955B-A571F44BF919/Library/Caches/com.apple.mobilesafari/WebKit/CacheStorage files 1 bytes 8
+18:45:56
+CACHE Containers/Data/Application/6E333455-9D0B-4AAB-955B-A571F44BF919/Library/Caches/com.apple.SafariViewService/WebKit/CacheStorage files 0 bytes 0
+CACHE Containers/Data/Application/6E333455-9D0B-4AAB-955B-A571F44BF919/Library/Caches/com.apple.mobilesafari/WebKit/CacheStorage files 1 bytes 8
+Timestamp               Ty Process[PID:TID]
+getpwuid_r did not find a match for uid 501
+
+pfctl ('-E', '-f', '-') 0 les
+present in the main ruleset added by the system at startup.
+See /etc/pf.conf for further details.
+
+No ALTQ support in kernel
+ALTQ related functions disabled
+pf enabled
+Token : 16718652631243390249
+kill 
+18:47:50
+CACHE Containers/Data/Application/6E333455-9D0B-4AAB-955B-A571F44BF919/Library/Caches/com.apple.SafariViewService/WebKit/CacheStorage files 0 bytes 0
+CACHE Containers/Data/Application/6E333455-9D0B-4AAB-955B-A571F44BF919/Library/Caches/com.apple.mobilesafari/WebKit/CacheStorage files 1 bytes 8
+Timestamp               Ty Process[PID:TID]
+2026-12-27 18:47:36.640 Df com.apple.WebKit.Networking[5775:6019] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+getpwuid_r did not find a match for uid 501
+
+kill 
+pfctl ('-f', '-') 0 f option, could result in flushing of rules
+present in the main ruleset added by the system at startup.
+See /etc/pf.conf for further details.
+
+No ALTQ support in kernel
+ALTQ related functions disabled
+kill 
+18:48:59
+CACHE Containers/Data/Application/6E333455-9D0B-4AAB-955B-A571F44BF919/Library/Caches/com.apple.SafariViewService/WebKit/CacheStorage files 0 bytes 0
+CACHE Containers/Data/Application/6E333455-9D0B-4AAB-955B-A571F44BF919/Library/Caches/com.apple.mobilesafari/WebKit/CacheStorage files 1 bytes 8
+pfctl ('-E', '-f', '-') 0 ules
+present in the main ruleset added by the system at startup.
+See /etc/pf.conf for further details.
+
+No ALTQ support in kernel
+ALTQ related functions disabled
+pf enabled
+Token : 3653721702816813471
+kill 
+pfctl ('-f', '-') 0 f option, could result in flushing of rules
+present in the main ruleset added by the system at startup.
+See /etc/pf.conf for further details.
+
+No ALTQ support in kernel
+ALTQ related functions disabled
+kill 
+18:51:46
+CACHE Containers/Data/Application/6E333455-9D0B-4AAB-955B-A571F44BF919/Library/Caches/com.apple.SafariViewService/WebKit/CacheStorage files 0 bytes 0
+CACHE Containers/Data/Application/6E333455-9D0B-4AAB-955B-A571F44BF919/Library/Caches/com.apple.mobilesafari/WebKit/CacheStorage files 1 bytes 8
+18:52:36
+CACHE Containers/Data/Application/6E333455-9D0B-4AAB-955B-A571F44BF919/Library/Caches/com.apple.SafariViewService/WebKit/CacheStorage files 0 bytes 0
+CACHE Containers/Data/Application/6E333455-9D0B-4AAB-955B-A571F44BF919/Library/Caches/com.apple.mobilesafari/WebKit/CacheStorage files 1 bytes 8
+18:54:09
+CACHE Containers/Data/Application/6E333455-9D0B-4AAB-955B-A571F44BF919/Library/Caches/com.apple.SafariViewService/WebKit/CacheStorage files 0 bytes 0
+CACHE Containers/Data/Application/6E333455-9D0B-4AAB-955B-A571F44BF919/Library/Caches/com.apple.mobilesafari/WebKit/CacheStorage files 1 bytes 8
+Timestamp               Ty Process[PID:TID]
+2026-12-27 18:50:16.415 Df com.apple.WebKit.Networking[14770:ca23] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:50:28.693 Df MobileSafari[14741:ca2a] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:50:28.723 Df com.apple.WebKit.Networking[14770:ca23] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:50:28.723 Df com.apple.WebKit.Networking[14770:ca23] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:50:28.770 Df MobileSafari[14741:ca2a] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:50:28.975 Df MobileSafari[14741:ca2a] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:50:28.980 Df com.apple.WebKit.Networking[14770:ca23] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:50:29.038 Df MobileSafari[14741:c8f5] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:50:29.039 Df MobileSafari[14741:c8f5] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:51:03.575 Df com.apple.WebKit.Networking[5775:6019] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:51:42.156 Df com.apple.WebKit.Networking[5775:6019] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:51:49.381 Df SafariViewService[5627:6049] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:51:49.406 Df com.apple.WebKit.Networking[5775:6019] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:51:49.406 Df com.apple.WebKit.Networking[5775:6019] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:51:49.407 Df SafariViewService[5627:6049] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:51:49.497 Df SafariViewService[5627:6049] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:51:49.512 Df com.apple.WebKit.Networking[5775:6019] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:51:49.513 Df SafariViewService[5627:5e18] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:51:49.514 Df SafariViewService[5627:5e18] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+getpwuid_r did not find a match for uid 501
+
+pfctl ('-E', '-f', '-') 0 les
+present in the main ruleset added by the system at startup.
+See /etc/pf.conf for further details.
+
+No ALTQ support in kernel
+ALTQ related functions disabled
+pf enabled
+Token : 12254579162571558238
+kill 
+18:54:47
+CACHE Containers/Data/Application/6E333455-9D0B-4AAB-955B-A571F44BF919/Library/Caches/com.apple.SafariViewService/WebKit/CacheStorage files 0 bytes 0
+CACHE Containers/Data/Application/6E333455-9D0B-4AAB-955B-A571F44BF919/Library/Caches/com.apple.mobilesafari/WebKit/CacheStorage files 1 bytes 8
+Timestamp               Ty Process[PID:TID]
+2026-12-27 18:51:03.575 Df com.apple.WebKit.Networking[5775:6019] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:51:42.156 Df com.apple.WebKit.Networking[5775:6019] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:51:49.381 Df SafariViewService[5627:6049] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:51:49.406 Df com.apple.WebKit.Networking[5775:6019] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:51:49.406 Df com.apple.WebKit.Networking[5775:6019] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:51:49.407 Df SafariViewService[5627:6049] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:51:49.497 Df SafariViewService[5627:6049] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:51:49.512 Df com.apple.WebKit.Networking[5775:6019] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:51:49.513 Df SafariViewService[5627:5e18] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:51:49.514 Df SafariViewService[5627:5e18] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+2026-12-27 18:54:31.818 Df com.apple.WebKit.Networking[5775:6019] [com.apple.WebKit:ServiceWorker] <compose failure [shared UUID]>
+getpwuid_r did not find a match for uid 501
+
+kill 
+pfctl ('-f', '-') 0 f option, could result in flushing of rules
+present in the main ruleset added by the system at startup.
+See /etc/pf.conf for further details.
+
+No ALTQ support in kernel
+ALTQ related functions disabled
+kill 
+18:55:54
+CACHE Containers/Data/Application/6E333455-9D0B-4AAB-955B-A571F44BF919/Library/Caches/com.apple.SafariViewService/WebKit/CacheStorage files 0 bytes 0
+CACHE Containers/Data/Application/6E333455-9D0B-4AAB-955B-A571F44BF919/Library/Caches/com.apple.mobilesafari/WebKit/CacheStorage files 1 bytes 8
+pfctl ('-E', '-f', '-') 0 ules
+present in the main ruleset added by the system at startup.
+See /etc/pf.conf for further details.
+
+No ALTQ support in kernel
+ALTQ related functions disabled
+pf enabled
+Token : 6806111247738317507
+kill 
+pfctl ('-f', '-') 0 f option, could result in flushing of rules
+present in the main ruleset added by the system at startup.
+See /etc/pf.conf for further details.
+
+No ALTQ support in kernel
+ALTQ related functions disabled

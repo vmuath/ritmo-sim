@@ -1,0 +1,45 @@
+Attributes: Application, 0x102a4b200, pid: 25997, label: 'Web'
+Element subtree:
+ →Application, 0x102a4b200, pid: 25997, label: 'Web'
+    Window (Main), 0x102a4bc00, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x102a4b0c0, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x102a4bac0, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x102a49180, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x102a4b840, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x102a4b980, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x102a492c0, {{0.0, 0.0}, {804.0, 1748.0}}
+                  Other, 0x102a4b340, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x102a4b700, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x102a4b5c0, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x110011cc0, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x10ffbcf00, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x10ffbf480, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x10ffbc780, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'BrowserView?IsPageLoaded=false&WebViewProcessID=26206'
+                                Other, 0x10ffbc640, {{0.0, 0.0}, {402.0, 20.0}}
+                                Other, 0x10ffbcb40, {{0.0, 0.0}, {402.0, 62.0}}
+                                Other, 0x10ffbcdc0, {{0.0, 0.0}, {402.0, 874.0}}
+                                  Other, 0x10ffbc280, {{0.0, 0.0}, {402.0, 874.0}}
+                                    WebView, 0x10ffbfac0, {{0.0, 0.0}, {402.0, 874.0}}
+                                      WebView, 0x10ffbf980, {{0.0, 0.0}, {402.0, 874.0}}
+                                        Other, 0x106222940, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x106222800, {{0.0, 0.0}, {402.0, 102.0}}
+                                        Other, 0x10617c3c0, {{0.0, 0.0}, {402.0, 874.0}}
+                                        Other, 0x10617c8c0, {{369.0, 62.0}, {30.0, 750.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                                          Other, 0x10617c500, {{396.0, 802.0}, {3.0, 7.0}}
+                                        Other, 0x10617c140, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                          Other, 0x110090500, {{330.0, 868.0}, {7.0, 3.0}}
+                                        Other, 0x110090140, {{369.0, 62.0}, {30.0, 750.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                                          Other, 0x110091e00, {{396.0, 802.0}, {3.0, 7.0}}
+                                        Other, 0x110090a00, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                          Other, 0x110093200, {{330.0, 868.0}, {7.0, 3.0}}
+                  Other, 0x110091180, {{0.0, 0.0}, {0.0, 0.0}}
+    Window, 0x110090dc0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x1100917c0, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x110090000, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x102a4b200, pid: 25997, label: 'Web'
+Query chain:
+ →Find: Application 'com.apple.webapp'
+  Output: {
+    Application, 0x110090780, pid: 25997, label: 'Web'
+  }

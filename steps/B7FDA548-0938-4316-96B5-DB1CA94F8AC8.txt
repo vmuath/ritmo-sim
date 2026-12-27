@@ -1,0 +1,83 @@
+Attributes: Application, 0x110091540, pid: 12199, label: 'Web'
+Element subtree:
+ →Application, 0x110091540, pid: 12199, label: 'Web'
+    Window (Main), 0x1100935c0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x110092440, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x110092300, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x110092d00, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x110091400, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x110092e40, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x110092a80, {{0.0, 0.0}, {804.0, 1748.0}}
+                  Other, 0x110091a40, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x110092800, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x110093ac0, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x110091f40, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x110092940, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x1100921c0, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x1100926c0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'BrowserView?IsPageLoaded=true&WebViewProcessID=12494'
+                                Other, 0x110092f80, {{0.0, 0.0}, {402.0, 20.0}}
+                                Other, 0x110092080, {{0.0, 0.0}, {402.0, 62.0}}
+                                Other, 0x1100930c0, {{0.0, 0.0}, {402.0, 874.0}}
+                                  Other, 0x105844b40, {{0.0, 0.0}, {402.0, 874.0}}
+                                    WebView, 0x105847980, {{0.0, 0.0}, {402.0, 874.0}}
+                                      WebView, 0x105845cc0, {{0.0, 0.0}, {402.0, 874.0}}
+                                        Other, 0x105846d00, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x105846f80, {{0.0, 0.0}, {402.0, 102.0}}
+                                        WebView, 0x105846e40, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x1058452c0, {{0.0, 0.0}, {402.0, 874.0}}
+                                            Other, 0x105846940, {{0.0, 0.0}, {402.0, 874.0}}
+                                              Other, 0x110064000, {{0.0, 62.0}, {402.0, 874.0}}
+                                                Other, 0x110065040, {{0.0, 62.0}, {402.0, 941.0}}, label: 'RITMO', Focused
+                                                  Other, 0x1100652c0, {{0.0, 62.0}, {402.0, 942.0}}, label: 'main', Focused
+                                                    Other, 0x110064f00, {{20.0, 84.0}, {364.0, 44.0}}, label: 'section header', Focused
+                                                      Other, 0x1100648c0, {{20.0, 86.0}, {89.0, 40.0}}, label: 'Today', value: 1, Focused
+                                                        StaticText, 0x110064500, {{20.0, 85.0}, {89.0, 42.0}}, label: 'Today', value: Today, Focused
+                                                      Button, 0x110064280, {{340.0, 84.0}, {44.0, 44.0}}, label: 'Calendar', Focused
+                                                    Other, 0x110064640, {{20.0, 138.0}, {362.0, 69.0}}, label: 'This week', Focused
+                                                      Switch, 0x110064c80, {{20.0, 138.0}, {52.0, 69.0}}, label: 'Monday, December 21', value: 0, Focused
+                                                      Switch, 0x110065cc0, {{71.0, 138.0}, {53.0, 69.0}}, label: 'Tuesday, December 22', value: 0, Focused
+                                                      Switch, 0x110066080, {{123.0, 138.0}, {53.0, 69.0}}, label: 'Wednesday, December 23', value: 0, Focused
+                                                      Switch, 0x110065f40, {{175.0, 138.0}, {52.0, 69.0}}, label: 'Thursday, December 24', value: 0, Focused
+                                                      Switch, 0x110065b80, {{226.0, 138.0}, {53.0, 69.0}}, label: 'Friday, December 25', value: 0, Focused
+                                                      Switch, 0x110065e00, {{278.0, 138.0}, {53.0, 69.0}}, label: 'Saturday, December 26', value: 0, Focused
+                                                      Switch, 0x1100657c0, {{330.0, 138.0}, {52.0, 69.0}}, label: 'Sunday, December 27', value: 1, Focused
+                                                    Other, 0x110065900, {{20.0, 222.0}, {362.0, 323.0}}, label: 'Today's nutrition, region', Focused
+                                                      StaticText, 0x110065180, {{38.0, 251.0}, {85.0, 20.0}}, label: 'Calories left', value: Calories left, Focused
+                                                      StaticText, 0x110064b40, {{38.0, 273.0}, {117.0, 54.0}}, label: '2,200', value: 2,200, Focused
+                                                      StaticText, 0x110065680, {{38.0, 328.0}, {154.0, 18.0}}, label: 'Nothing logged yet today', value: Nothing logged yet..., Focused
+                                                      StaticText, 0x110065540, {{63.0, 383.0}, {45.0, 18.0}}, label: 'Protein', value: Protein, Focused
+                                                      StaticText, 0x11010b340, {{50.0, 406.0}, {76.0, 28.0}}, label: '140g left', value: 140g left, Focused
+                                                      StaticText, 0x11010ad00, {{175.0, 383.0}, {37.0, 18.0}}, label: 'Carbs', value: Carbs, Focused
+                                                      StaticText, 0x11010af80, {{162.0, 406.0}, {76.0, 28.0}}, label: '250g left', value: 250g left, Focused
+                                                      StaticText, 0x11010b700, {{287.0, 383.0}, {20.0, 18.0}}, label: 'Fat', value: Fat, Focused
+                                                      StaticText, 0x11010b200, {{274.0, 406.0}, {62.0, 28.0}}, label: '70g left', value: 70g left, Focused
+                                                      Button, 0x11010abc0, {{38.0, 478.0}, {326.0, 49.0}}, label: 'Log dinner', Focused
+                                                    Other, 0x102a4b200, {{20.0, 554.0}, {362.0, 80.0}}, label: 'Meals', Focused
+                                                      Button, 0x102a4b5c0, {{20.0, 554.0}, {91.0, 80.0}}, label: 'Add to Breakfast', Focused
+                                                      Button, 0x102a4b980, {{110.0, 554.0}, {92.0, 80.0}}, label: 'Add to Lunch', Focused
+                                                      Button, 0x102a4bc00, {{201.0, 554.0}, {91.0, 80.0}}, label: 'Add to Dinner', Focused
+                                                      Button, 0x102a4b700, {{291.0, 554.0}, {92.0, 80.0}}, label: 'Add to Snack', Focused
+                                                    StaticText, 0x102a4b0c0, {{24.0, 651.0}, {240.0, 18.0}}, label: 'Using 2,200 kcal until you set your goal', value: Using 2,200 kcal u..., Focused
+                                                    Button, 0x102a4b840, {{326.0, 637.0}, {53.0, 45.0}}, label: 'Set goal', Focused
+                                                    Other, 0x102a492c0, {{20.0, 695.0}, {362.0, 114.0}}, label: 'Habits, region', Focused
+                                                      Other, 0x102a4bac0, {{22.0, 695.0}, {63.0, 32.0}}, label: 'Habits', value: 2, Focused
+                                                        StaticText, 0x102a4b340, {{22.0, 697.0}, {63.0, 28.0}}, label: 'Habits', value: Habits, Focused
+                                                      Button, 0x102a49180, {{20.0, 736.0}, {362.0, 73.0}}, label: 'Add a habit Tick it off, or count an amount', Focused
+                                                    Button, 0x10ffbc280, {{20.0, 824.0}, {362.0, 53.0}}, label: 'Add a note for today', Focused
+                                                  Other, 0x10ffbf980, {{16.0, 780.0}, {370.0, 60.0}}, label: 'Main navigation, navigation', Focused
+                                                    Button, 0x10ffbcf00, {{22.0, 786.0}, {120.0, 48.0}}, label: 'Home', Focused
+                                                    Button, 0x10ffbcdc0, {{141.0, 786.0}, {120.0, 48.0}}, label: 'Foods', Focused
+                                                    Button, 0x10ffbf480, {{260.0, 786.0}, {120.0, 48.0}}, label: 'Me', Focused
+                                        Other, 0x10ffbc780, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x10ffbcb40, {{0.0, 0.0}, {402.0, 102.0}}
+                  Other, 0x10ffbfac0, {{0.0, 0.0}, {0.0, 0.0}}
+    Window, 0x10ffbc3c0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x10ffbc640, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x1100b8500, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x110091540, pid: 12199, label: 'Web'
+Query chain:
+ →Find: Application 'com.apple.webapp'
+  Output: {
+    Application, 0x1100b83c0, pid: 12199, label: 'Web'
+  }

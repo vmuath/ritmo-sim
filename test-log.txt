@@ -1,0 +1,83 @@
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Probe.xcodeproj -scheme Probe -destination id=0874949A-87C7-4FF1-B587-EDD1C188F140 -derivedDataPath dd -resultBundlePath out/probe.xcresult "-only-testing:ProbeUITests/OfflineTests" "TEST_RUNNER_PROBE_URL=https://preview.ritmoapp.pages.dev/"
+    TEST_RUNNER_PROBE_URL = https://preview.ritmoapp.pages.dev/
+2026-12-27 18:40:25.011 xcodebuild[5044:20228] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+Test Case '-[ProbeUITests.OfflineTests testOffline]' started.
+PROBE 1798396905.686 load attempt 1: true
+PROBE 1798396910.557 kept 01-live-safari
+PROBE 1798396918.113 NOT FOUND 'Share'
+PROBE 1798396918.508 tap 'Page Menu' at (90.0, 792.0, 48.0, 48.0)
+PROBE 1798396923.189 tap 'Share' at (90.0, 330.0, 250.0, 42.0)
+PROBE 1798396931.520 expand share sheet
+PROBE 1798396936.201 tap 'Add to Home Screen' at (16.0, 612.0, 370.0, 50.33333333333337)
+PROBE 1798396948.423 kept 02-live-add-screen
+PROBE 1798396949.666 tapped Add (live)
+PROBE 1798396960.770 asked the helper: kill
+PROBE 1798396985.843 kept 03-live-first
+PROBE 1798396985.844 CHECK FAIL live: opens the first time
+PROBE 1798396987.758 asked the helper: sw
+PROBE 1798397039.748 asked the helper: sw
+PROBE 1798397041.521 kept 04-live-after-60s
+PROBE 1798397230.707 asked the helper: sw
+PROBE 1798397237.716 asked the helper: log
+PROBE 1798397237.835 CHECK PASS connection off
+PROBE 1798397243.740 asked the helper: kill
+PROBE 1798397270.835 kept 05-live-off
+PROBE 1798397270.835 CHECK FAIL live: opens with no connection
+PROBE 1798397272.800 asked the helper: sw
+PROBE 1798397276.993 asked the helper: log
+PROBE 1798397282.093 asked the helper: kill
+PROBE 1798397308.381 kept 06-live-off-2
+PROBE 1798397308.381 CHECK FAIL live: opens with no connection again
+PROBE 1798397308.671 CHECK PASS connection on
+PROBE 1798397313.631 asked the helper: kill
+PROBE 1798397339.653 kept 07-live-again
+PROBE 1798397339.653 CHECK PASS live: opens when connected
+PROBE 1798397343.488 asked the helper: sw
+PROBE 1798397363.764 CHECK PASS connection off
+PROBE 1798397368.560 asked the helper: kill
+PROBE 1798397394.852 kept 08-live-off-3
+PROBE 1798397394.852 CHECK FAIL live: opens with no connection after that
+PROBE 1798397395.602 CHECK PASS connection on
+PROBE 1798397429.669 load attempt 1: true
+PROBE 1798397432.884 kept 09-dev-safari
+PROBE 1798397440.038 NOT FOUND 'Share'
+PROBE 1798397440.421 tap 'Page Menu' at (90.0, 792.0, 48.0, 48.0)
+PROBE 1798397445.953 tap 'Share' at (90.0, 330.0, 250.0, 42.0)
+PROBE 1798397454.113 expand share sheet
+PROBE 1798397459.338 tap 'Add to Home Screen' at (16.0, 612.0, 370.0, 50.33333333333337)
+PROBE 1798397466.836 kept 10-dev-add-screen
+PROBE 1798397467.909 tapped Add (dev)
+PROBE 1798397480.768 asked the helper: kill
+PROBE 1798397506.104 kept 11-dev-first
+PROBE 1798397506.104 CHECK FAIL dev: opens the first time
+PROBE 1798397511.598 asked the helper: sw
+PROBE 1798397558.863 asked the helper: sw
+PROBE 1798397559.911 kept 12-dev-after-60s
+PROBE 1798397651.579 asked the helper: sw
+PROBE 1798397657.075 asked the helper: log
+PROBE 1798397657.152 CHECK PASS connection off
+PROBE 1798397660.795 asked the helper: kill
+PROBE 1798397687.680 kept 13-dev-off
+PROBE 1798397687.680 CHECK FAIL dev: opens with no connection
+PROBE 1798397689.072 asked the helper: sw
+PROBE 1798397693.324 asked the helper: log
+PROBE 1798397696.720 asked the helper: kill
+PROBE 1798397723.321 kept 14-dev-off-2
+PROBE 1798397723.321 CHECK FAIL dev: opens with no connection again
+PROBE 1798397723.487 CHECK PASS connection on
+PROBE 1798397728.565 asked the helper: kill
+PROBE 1798397754.241 kept 15-dev-again
+PROBE 1798397754.241 CHECK PASS dev: opens when connected
+PROBE 1798397756.169 asked the helper: sw
+PROBE 1798397776.441 CHECK PASS connection off
+PROBE 1798397781.785 asked the helper: kill
+PROBE 1798397807.545 kept 16-dev-off-3
+PROBE 1798397807.546 CHECK FAIL dev: opens with no connection after that
+PROBE 1798397807.736 CHECK PASS connection on
+Test Case '-[ProbeUITests.OfflineTests testOffline]' passed (961.610 seconds).
+Test Suite 'OfflineTests' passed at 2026-12-27 18:57:08.433.
+Test Suite 'ProbeUITests.xctest' passed at 2026-12-27 18:57:08.442.
+Test Suite 'Selected tests' passed at 2026-12-27 18:57:08.442.
+2026-12-27 18:57:08.810 xcodebuild[5044:20228] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-27 18:57:08.816 xcodebuild[5044:20228] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-27 18:57:08.836 xcodebuild[5044:20228] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
