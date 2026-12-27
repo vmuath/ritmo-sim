@@ -1,0 +1,92 @@
+Attributes: Application, 0x111d6be80, pid: 44499, label: 'Web'
+Element subtree:
+ →Application, 0x111d6be80, pid: 44499, label: 'Web'
+    Window (Main), 0x111d69f40, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x111d683c0, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x111d68780, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x111d69180, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x111d6a1c0, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x111d6af80, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x111d688c0, {{0.0, 0.0}, {804.0, 1748.0}}
+                  Other, 0x111d68280, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x111d6b980, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x111d6a440, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x111d6b840, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x11a4fe080, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x11a765a40, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x11a765cc0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'BrowserView?IsPageLoaded=true&WebViewProcessID=45048'
+                                Other, 0x11a767980, {{0.0, 0.0}, {402.0, 20.0}}
+                                Other, 0x11a766300, {{0.0, 0.0}, {402.0, 62.0}}
+                                Other, 0x11a766440, {{0.0, 0.0}, {402.0, 874.0}}
+                                  Other, 0x11a7648c0, {{0.0, 0.0}, {402.0, 874.0}}
+                                    WebView, 0x11a764c80, {{0.0, 0.0}, {402.0, 874.0}}
+                                      WebView, 0x11a765b80, {{0.0, 0.0}, {402.0, 874.0}}
+                                        Other, 0x11a764f00, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x11a765680, {{0.0, 0.0}, {402.0, 102.0}}
+                                        WebView, 0x11a765180, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x11a7661c0, {{0.0, 0.0}, {402.0, 874.0}}
+                                            Other, 0x11a767ac0, {{0.0, 0.0}, {402.0, 874.0}}
+                                              Other, 0x11a764780, {{0.0, 0.0}, {402.0, 874.0}}
+                                                Other, 0x11a766a80, {{0.0, 0.0}, {402.0, 1401.0}}, label: 'RITMO Dev', Focused
+                                                  Other, 0x11a7657c0, {{0.0, 0.0}, {402.0, 1402.0}}, label: 'main', Focused
+                                                    Other, 0x11a765040, {{20.0, 84.0}, {364.0, 44.0}}, label: 'section header', Focused
+                                                      Other, 0x11a767480, {{20.0, 86.0}, {89.0, 40.0}}, label: 'Today', value: 1, Focused
+                                                        StaticText, 0x11a7670c0, {{20.0, 85.0}, {89.0, 42.0}}, label: 'Today', value: Today, Focused
+                                                      Button, 0x11a767840, {{340.0, 84.0}, {44.0, 44.0}}, label: 'Calendar', Focused
+                                                    Other, 0x11a767e80, {{20.0, 138.0}, {362.0, 69.0}}, label: 'This week', Focused
+                                                      Switch, 0x11a767700, {{20.0, 138.0}, {52.0, 69.0}}, label: 'Monday, December 21', value: 0, Focused
+                                                      Switch, 0x11a765400, {{71.0, 138.0}, {53.0, 69.0}}, label: 'Tuesday, December 22', value: 0, Focused
+                                                      Switch, 0x11a765900, {{123.0, 138.0}, {53.0, 69.0}}, label: 'Wednesday, December 23', value: 0, Focused
+                                                      Switch, 0x11a766d00, {{175.0, 138.0}, {52.0, 69.0}}, label: 'Thursday, December 24', value: 0, Focused
+                                                      Switch, 0x11a7675c0, {{226.0, 138.0}, {53.0, 69.0}}, label: 'Friday, December 25', value: 0, Focused
+                                                      Switch, 0x11a766f80, {{278.0, 138.0}, {53.0, 69.0}}, label: 'Saturday, December 26', value: 0, Focused
+                                                      Switch, 0x11a766bc0, {{330.0, 138.0}, {52.0, 69.0}}, label: 'Sunday, December 27, 504 of 2,200 kcal', value: 1, Focused
+                                                    Other, 0x11a767200, {{20.0, 222.0}, {362.0, 259.0}}, label: 'Today's nutrition, region', Focused
+                                                      StaticText, 0x11a766940, {{38.0, 251.0}, {85.0, 20.0}}, label: 'Calories left', value: Calories left, Focused
+                                                      StaticText, 0x11a767d40, {{38.0, 273.0}, {117.0, 54.0}}, label: '1,697', value: 1,697, Focused
+                                                      StaticText, 0x11a766580, {{38.0, 328.0}, {118.0, 18.0}}, label: '504 of 2,200 eaten', value: 504 of 2,200 eaten, Focused
+                                                      StaticText, 0x11a767340, {{63.0, 383.0}, {45.0, 18.0}}, label: 'Protein', value: Protein, Focused
+                                                      StaticText, 0x11a766800, {{50.0, 406.0}, {76.0, 28.0}}, label: '118g left', value: 118g left, Focused
+                                                      StaticText, 0x11a7666c0, {{175.0, 383.0}, {37.0, 18.0}}, label: 'Carbs', value: Carbs, Focused
+                                                      StaticText, 0x11a766e40, {{162.0, 406.0}, {76.0, 28.0}}, label: '185g left', value: 185g left, Focused
+                                                      StaticText, 0x11a7652c0, {{287.0, 383.0}, {20.0, 18.0}}, label: 'Fat', value: Fat, Focused
+                                                      StaticText, 0x11a764dc0, {{274.0, 406.0}, {62.0, 28.0}}, label: '51g left', value: 51g left, Focused
+                                                    Other, 0x11a765540, {{20.0, 490.0}, {362.0, 80.0}}, label: 'Meals', Focused
+                                                      Button, 0x11a765f40, {{20.0, 490.0}, {91.0, 80.0}}, label: 'Breakfast, 155 kcal. Add more', Focused
+                                                      Button, 0x11a765e00, {{110.0, 490.0}, {92.0, 80.0}}, label: 'Lunch, 149 kcal. Add more', Focused
+                                                      Button, 0x11a766080, {{201.0, 490.0}, {91.0, 80.0}}, label: 'Dinner, 200 kcal. Add more', Focused
+                                                      Button, 0x11a76c500, {{291.0, 490.0}, {92.0, 80.0}}, label: 'Add to Snack', Focused
+                                                    StaticText, 0x11a76d540, {{24.0, 587.0}, {111.0, 18.0}}, label: 'Not backed up yet', value: Not backed up yet, Focused
+                                                    Button, 0x11a76c780, {{327.0, 573.0}, {52.0, 45.0}}, label: 'Back up', Focused
+                                                    Other, 0x11a76c8c0, {{20.0, 631.0}, {362.0, 114.0}}, label: 'Habits, region', Focused
+                                                      Other, 0x11a76e440, {{22.0, 631.0}, {63.0, 32.0}}, label: 'Habits', value: 2, Focused
+                                                        StaticText, 0x11a76db80, {{22.0, 633.0}, {63.0, 28.0}}, label: 'Habits', value: Habits, Focused
+                                                      Button, 0x11a76cc80, {{20.0, 672.0}, {362.0, 73.0}}, label: 'Add a habit Tick it off, or count an amount', Focused
+                                                    Other, 0x11a76cdc0, {{20.0, 772.0}, {362.0, 428.0}}, label: 'Today's food, region', Focused
+                                                      Other, 0x11a76c000, {{22.0, 772.0}, {124.0, 32.0}}, label: 'Today's food', value: 2, Focused
+                                                        StaticText, 0x11a76cf00, {{22.0, 774.0}, {124.0, 28.0}}, label: 'Today's food', value: Today's food, Focused
+                                                      Button, 0x11a76d180, {{20.0, 813.0}, {362.0, 45.0}}, label: 'Breakfast, 1 food, 155 kcal. Fold', Focused
+                                                      Button, 0x11a76de00, {{20.0, 857.0}, {362.0, 64.0}}, label: 'Edit Egg, boiled', Focused
+                                                      Button, 0x11a76d040, {{20.0, 920.0}, {362.0, 45.0}}, label: 'Lunch, 1 food, 149 kcal. Fold', Focused
+                                                      Button, 0x11a76df40, {{20.0, 964.0}, {362.0, 65.0}}, label: 'Edit Whole milk', Focused
+                                                      Button, 0x11a76da40, {{20.0, 1028.0}, {362.0, 45.0}}, label: 'Dinner, 2 foods, 200 kcal. Fold', Focused
+                                                      Button, 0x11a76d680, {{20.0, 1072.0}, {362.0, 64.0}}, label: 'Edit Banana', Focused
+                                                      Button, 0x11a76d400, {{20.0, 1135.0}, {362.0, 65.0}}, label: 'Edit Apple', Focused
+                                                    Button, 0x11a76dcc0, {{20.0, 1215.0}, {362.0, 53.0}}, label: 'Add a note for today', Focused
+                                                  Other, 0x11a76ca00, {{16.0, 774.0}, {370.0, 66.0}}, label: 'Main navigation, navigation', Focused
+                                                    Button, 0x11a76c280, {{22.0, 780.0}, {120.0, 54.0}}, label: 'Home', Focused
+                                                    Button, 0x11a76e6c0, {{141.0, 780.0}, {120.0, 54.0}}, label: 'Foods', Focused
+                                                    Button, 0x11a76c140, {{260.0, 780.0}, {120.0, 54.0}}, label: 'Me', Focused
+                                        Other, 0x11a76e080, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x11a76c3c0, {{0.0, 0.0}, {402.0, 102.0}}
+                  Other, 0x11a76c640, {{0.0, 0.0}, {0.0, 0.0}}
+    Window, 0x11a76e580, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x11a76e300, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x11a76d2c0, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x111d6be80, pid: 44499, label: 'Web'
+Query chain:
+ →Find: Application 'com.apple.webapp'
+  Output: {
+    Application, 0x11a76fe80, pid: 44499, label: 'Web'
+  }

@@ -1,0 +1,70 @@
+Attributes: Application, 0x11a650780, pid: 26915, label: 'Web'
+Element subtree:
+ →Application, 0x11a650780, pid: 26915, label: 'Web'
+    Window (Main), 0x11a6508c0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x11a650a00, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x11a650b40, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x11a650c80, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x11a650dc0, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x11a650f00, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x11a651040, {{0.0, 0.0}, {804.0, 1748.0}}
+                  Other, 0x11a651180, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x11a6512c0, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x11a651400, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x11a651540, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x11a651680, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x11a6517c0, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x11a651900, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'BrowserView?IsPageLoaded=true&WebViewProcessID=27213'
+                                Other, 0x11a651a40, {{0.0, 0.0}, {402.0, 20.0}}
+                                Other, 0x11a651b80, {{0.0, 0.0}, {402.0, 62.0}}
+                                Other, 0x11a651cc0, {{0.0, 0.0}, {402.0, 874.0}}
+                                  Other, 0x11a651e00, {{0.0, 0.0}, {402.0, 874.0}}
+                                    WebView, 0x11a651f40, {{0.0, 0.0}, {402.0, 874.0}}
+                                      WebView, 0x11a652080, {{0.0, 0.0}, {402.0, 874.0}}
+                                        Other, 0x11a6521c0, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x11a652300, {{0.0, 0.0}, {402.0, 102.0}}
+                                        WebView, 0x11a652440, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x11a652580, {{0.0, 0.0}, {402.0, 874.0}}
+                                            Other, 0x11a6526c0, {{0.0, 0.0}, {402.0, 874.0}}
+                                              Other, 0x11a652800, {{0.0, 0.0}, {402.0, 874.0}}
+                                                Other, 0x11a652940, {{0.0, 0.0}, {402.0, 886.0}}, label: 'RITMO Dev'
+                                                  Other, 0x11a652a80, {{0.0, 0.0}, {402.0, 886.0}}, label: 'main'
+                                                    Other, 0x11a652bc0, {{12.0, 72.0}, {370.0, 93.0}}, label: 'section header'
+                                                      Button, 0x11a652d00, {{12.0, 72.0}, {45.0, 44.0}}, label: 'Back to Me'
+                                                      Other, 0x11a652e40, {{20.0, 122.0}, {123.0, 43.0}}, label: 'Settings', value: 1, Focused
+                                                        StaticText, 0x11a652f80, {{20.0, 122.0}, {123.0, 43.0}}, label: 'Settings', value: Settings, Focused
+                                                    Other, 0x11a6530c0, {{20.0, 185.0}, {362.0, 81.0}}, label: 'Account, region'
+                                                      Button, 0x11a653200, {{20.0, 185.0}, {362.0, 81.0}}, label: 'R
+ritmo-check@example.com Synced just now'
+                                                    Other, 0x11a653340, {{20.0, 289.0}, {362.0, 139.0}}, label: 'APP, region'
+                                                      Other, 0x11a653480, {{36.0, 289.0}, {330.0, 19.0}}, label: 'APP', value: 2
+                                                        StaticText, 0x11a6535c0, {{36.0, 289.0}, {26.0, 18.0}}, label: 'APP', value: APP
+                                                      Button, 0x11a653700, {{20.0, 315.0}, {362.0, 57.0}}, label: 'Appearance System'
+                                                      Button, 0x11a653840, {{20.0, 371.0}, {362.0, 57.0}}, label: 'Your day Midnight'
+                                                    Other, 0x11a653980, {{20.0, 451.0}, {362.0, 139.0}}, label: 'YOUR DATA, region'
+                                                      Other, 0x11a653ac0, {{36.0, 451.0}, {330.0, 19.0}}, label: 'YOUR DATA', value: 2
+                                                        StaticText, 0x11a653c00, {{36.0, 451.0}, {75.0, 18.0}}, label: 'YOUR DATA', value: YOUR DATA
+                                                      Button, 0x11a653d40, {{20.0, 477.0}, {362.0, 57.0}}, label: 'Backup Not yet'
+                                                      Button, 0x11a653e80, {{20.0, 533.0}, {362.0, 57.0}}, label: 'Privacy'
+                                                    Other, 0x11a6552c0, {{20.0, 613.0}, {362.0, 139.0}}, label: 'HELP, region'
+                                                      Other, 0x11a655180, {{36.0, 613.0}, {330.0, 19.0}}, label: 'HELP', value: 2
+                                                        StaticText, 0x11a660000, {{36.0, 614.0}, {34.0, 18.0}}, label: 'HELP', value: HELP
+                                                      Button, 0x11a660140, {{20.0, 639.0}, {362.0, 57.0}}, label: 'Help and fixes'
+                                                      Button, 0x11a660280, {{20.0, 695.0}, {362.0, 57.0}}, label: 'About 1.68.0'
+                                                  Other, 0x11a6603c0, {{16.0, 774.0}, {370.0, 66.0}}, label: 'Main navigation, navigation'
+                                                    Button, 0x11a660500, {{22.0, 780.0}, {120.0, 54.0}}, label: 'Home'
+                                                    Button, 0x11a660640, {{141.0, 780.0}, {120.0, 54.0}}, label: 'Foods'
+                                                    Button, 0x11a660780, {{260.0, 780.0}, {120.0, 54.0}}, label: 'Me'
+                                        Other, 0x11a6608c0, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x11a660a00, {{0.0, 0.0}, {402.0, 102.0}}
+                  Other, 0x11a660b40, {{0.0, 0.0}, {0.0, 0.0}}
+    Window, 0x11a660c80, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x11a660dc0, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x11a660f00, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x11a650780, pid: 26915, label: 'Web'
+Query chain:
+ →Find: Application 'com.apple.webapp'
+  Output: {
+    Application, 0x11a661040, pid: 26915, label: 'Web'
+  }

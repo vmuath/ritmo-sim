@@ -1,0 +1,59 @@
+Attributes: Application, 0x111d688c0, pid: 9381, label: 'Web'
+Element subtree:
+ →Application, 0x111d688c0, pid: 9381, label: 'Web'
+    Window (Main), 0x111d6b980, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x111d68280, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x111d6a1c0, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x111d6af80, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x111d6be80, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x111d683c0, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x111d69180, {{0.0, 0.0}, {804.0, 1748.0}}
+                  Other, 0x111d6b840, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x111d69f40, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x111d6a440, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x111d68780, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x11a502080, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x11a501f40, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x11a501e00, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'BrowserView?IsPageLoaded=true&WebViewProcessID=9471'
+                                Other, 0x11a5030c0, {{0.0, 62.0}, {402.0, 54.0}}, identifier: 'TopBrowserBar'
+                                  Button, 0x11a502bc0, {{26.0, 65.0}, {350.0, 44.0}}, identifier: 'URL', label: 'Address', value: ‎preview.ritmoapp....
+                                    Other, 0x11a501180, {{88.0, 74.7}, {226.0, 20.3}}, identifier: 'URL', label: 'Address', value: ‎preview.ritmoapp....
+                                    Button, 0x11a501040, {{342.0, 65.0}, {44.0, 44.0}}, identifier: 'MoreMenuButton', label: 'Page Menu'
+                                Other, 0x11a501540, {{0.0, 0.0}, {402.0, 20.0}}
+                                Other, 0x11a500000, {{0.0, 0.0}, {402.0, 62.0}}
+                                Other, 0x11a5017c0, {{0.0, 0.0}, {402.0, 874.0}}
+                                  Other, 0x11a500500, {{0.0, 0.0}, {402.0, 874.0}}
+                                    WebView, 0x11a5003c0, {{0.0, 0.0}, {402.0, 874.0}}
+                                      WebView, 0x11a503200, {{0.0, 0.0}, {402.0, 874.0}}
+                                        Other, 0x11a500b40, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x11a501cc0, {{0.0, 0.0}, {402.0, 156.0}}
+                                        WebView, 0x11a500640, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x11a502940, {{0.0, 0.0}, {402.0, 874.0}}
+                                            Other, 0x11a500140, {{0.0, 0.0}, {402.0, 874.0}}
+                                              Other, 0x11a502580, {{0.0, 116.0}, {402.0, 874.0}}
+                                                Other, 0x11a5008c0, {{0.0, 116.0}, {402.0, 758.0}}, label: 'Can’t Open Page', Focused
+                                                  Other, 0x11a502440, {{0.0, 239.0}, {402.0, 44.0}}, Focused
+                                                    StaticText, 0x11a500a00, {{52.0, 239.0}, {298.0, 44.0}}, label: 'Safari can’t open the page because the network connection was lost.', value: Safari can’t open ..., Focused
+                                        Other, 0x11a501b80, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x11a501a40, {{0.0, 0.0}, {402.0, 156.0}}
+                                        Other, 0x11a503340, {{369.0, 116.0}, {30.0, 696.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                                          Other, 0x11a5035c0, {{396.0, 119.0}, {3.0, 690.0}}
+                                        Other, 0x11a502a80, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                          Other, 0x11a500280, {{65.0, 868.0}, {272.0, 3.0}}
+                                        Other, 0x11a5026c0, {{369.0, 116.0}, {30.0, 696.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                                          Other, 0x11a500780, {{396.0, 119.0}, {3.0, 690.0}}
+                                        Other, 0x11a500f00, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                          Other, 0x11a503480, {{65.0, 868.0}, {272.0, 3.0}}
+                  Other, 0x11a502d00, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x11a500dc0, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x11a501400, {{0.0, 0.0}, {402.0, 874.0}}
+    Window, 0x11a5021c0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x11a501680, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x11a500c80, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x111d688c0, pid: 9381, label: 'Web'
+Query chain:
+ →Find: Application 'com.apple.webapp'
+  Output: {
+    Application, 0x11a503700, pid: 9381, label: 'Web'
+  }

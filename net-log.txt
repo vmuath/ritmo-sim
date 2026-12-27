@@ -1,0 +1,14 @@
+pfctl ('-E', '-f', '-') 0 ules
+present in the main ruleset added by the system at startup.
+See /etc/pf.conf for further details.
+
+No ALTQ support in kernel
+ALTQ related functions disabled
+pf enabled
+Token : 4623780129096442880
+pfctl ('-f', '-') 0 f option, could result in flushing of rules
+present in the main ruleset added by the system at startup.
+See /etc/pf.conf for further details.
+
+No ALTQ support in kernel
+ALTQ related functions disabled

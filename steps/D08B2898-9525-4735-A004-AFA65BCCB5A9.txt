@@ -1,0 +1,68 @@
+Attributes: Application, 0x111d74140, pid: 7855, label: 'Web'
+Element subtree:
+ →Application, 0x111d74140, pid: 7855, label: 'Web'
+    Window (Main), 0x111d75b80, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x107873980, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x107870500, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x108bf0000, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x108bf0a00, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x112423d40, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x112423ac0, {{0.0, 0.0}, {804.0, 1748.0}}
+                  Other, 0x112423c00, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x112423980, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x112423840, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x112423e80, {{0.0, 0.0}, {402.0, 874.0}}
+                      Alert, 0x112420000, {{41.0, 259.0}, {320.0, 384.0}}, label: 'Save Password?'
+                        Other, 0x112420140, {{41.0, 259.0}, {320.0, 384.0}}
+                          Other, 0x112420f00, {{41.0, 259.0}, {320.0, 384.0}}
+                            Other, 0x112421040, {{41.0, 259.0}, {320.0, 384.0}}
+                            Other, 0x113cfb980, {{41.0, 259.0}, {320.0, 384.0}}
+                              ScrollView, 0x113cfbc00, {{41.0, 259.0}, {320.0, 192.0}}
+                                Other, 0x113cfbd40, {{41.0, 259.0}, {320.0, 192.0}}
+                                  Other, 0x113cfbe80, {{41.0, 259.0}, {320.0, 80.0}}
+                                    Other, 0x113cfb840, {{41.0, 259.0}, {320.0, 80.0}}
+                                      Image, 0x113cfbac0, {{57.0, 279.0}, {80.0, 60.0}}
+                                  StaticText, 0x113cfb700, {{71.0, 361.0}, {260.0, 20.3}}, label: 'Save Password?'
+                                  StaticText, 0x113cfb5c0, {{71.0, 388.7}, {260.0, 58.0}}, label: 'Securely store your password so it’s filled automatically the next time you need it.'
+                                Other, 0x113cff480, {{41.0, 449.0}, {320.0, 2.0}}
+                                Other, 0x113cfd540, {{328.0, 259.0}, {30.0, 192.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                                  Other, 0x113cfd2c0, {{355.0, 220.0}, {3.0, 36.0}}
+                                Other, 0x113cff340, {{41.0, 418.0}, {320.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                  Other, 0x113cfe580, {{2.0, 445.0}, {36.0, 3.0}}
+                                Other, 0x113cfd7c0, {{328.0, 259.0}, {30.0, 192.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                                  Other, 0x113cfebc0, {{355.0, 220.0}, {3.0, 36.0}}
+                                Other, 0x113cfea80, {{41.0, 418.0}, {320.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                  Other, 0x113cfef80, {{2.0, 445.0}, {36.0, 3.0}}
+                              ScrollView, 0x113cfe1c0, {{41.0, 451.0}, {320.0, 192.0}}
+                                Other, 0x113cfed00, {{41.0, 451.0}, {320.0, 192.0}}
+                                  Other, 0x113cfe940, {{57.0, 467.0}, {288.0, 160.0}}
+                                    Button, 0x113cfd900, {{57.0, 467.0}, {288.0, 48.0}}, label: 'Save'
+                                    Button, 0x113cfd400, {{57.0, 523.0}, {288.0, 48.0}}, label: 'Never for This Website'
+                                    Button, 0x113cfd680, {{57.0, 579.0}, {288.0, 48.0}}, label: 'Not Now'
+                                Other, 0x113cfc500, {{328.0, 451.0}, {30.0, 192.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                                  Other, 0x113cfc640, {{355.0, 541.0}, {3.0, 7.0}}
+                                Other, 0x11248bc00, {{41.0, 610.0}, {320.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                  Other, 0x11248ae40, {{131.0, 637.0}, {7.0, 3.0}}
+                                Other, 0x11248ad00, {{328.0, 451.0}, {30.0, 192.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                                  Other, 0x11248b340, {{355.0, 541.0}, {3.0, 7.0}}
+                                Other, 0x11248be80, {{41.0, 610.0}, {320.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                  Other, 0x11248b840, {{131.0, 637.0}, {7.0, 3.0}}
+                        Other, 0x11248bac0, {{41.0, 259.0}, {320.0, 384.0}}
+                          Other, 0x11248b980, {{41.0, 259.0}, {320.0, 384.0}}
+                            Other, 0x11248b700, {{41.0, 259.0}, {320.0, 384.0}}
+                              Other, 0x11248b200, {{41.0, 259.0}, {320.0, 384.0}}
+                                Other, 0x11248bd40, {{41.0, 259.0}, {320.0, 384.0}}
+                                  Other, 0x11248b5c0, {{41.0, 259.0}, {402.0, 874.0}}
+                              Other, 0x11248af80, {{41.0, 259.0}, {320.0, 384.0}}
+                                Other, 0x111cac140, {{41.0, 259.0}, {402.0, 874.0}}
+                  Other, 0x104a912c0, {{0.0, 0.0}, {0.0, 0.0}}
+    Window, 0x104a91180, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x104a93980, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x104a93c00, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x111d74140, pid: 7855, label: 'Web'
+Query chain:
+ →Find: Application 'com.apple.webapp'
+  Output: {
+    Application, 0x104a93340, pid: 7855, label: 'Web'
+  }

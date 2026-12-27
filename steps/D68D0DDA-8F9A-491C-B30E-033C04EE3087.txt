@@ -1,0 +1,63 @@
+Attributes: Application, 0x108bf0dc0, pid: 7855, label: 'Web'
+Element subtree:
+ →Application, 0x108bf0dc0, pid: 7855, label: 'Web'
+    Window (Main), 0x108bf1680, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x108bf1540, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x108bf12c0, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x108bf0a00, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x108bf0280, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x108bf1f40, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x108bf1400, {{0.0, 0.0}, {804.0, 1748.0}}
+                  Other, 0x108bf2300, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x108bf21c0, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x108bf0140, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x108bf0000, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x108bf1040, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x108bf1b80, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x108bf0640, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'BrowserView?IsPageLoaded=true&WebViewProcessID=7958'
+                                Other, 0x108bf0b40, {{0.0, 0.0}, {402.0, 20.0}}
+                                Other, 0x108bf0500, {{0.0, 0.0}, {402.0, 62.0}}
+                                Other, 0x108bf2080, {{0.0, 0.0}, {402.0, 874.0}}
+                                  Other, 0x108bf03c0, {{0.0, 0.0}, {402.0, 874.0}}
+                                    WebView, 0x108bf1900, {{0.0, 0.0}, {402.0, 874.0}}
+                                      WebView, 0x108bf17c0, {{0.0, 0.0}, {402.0, 874.0}}
+                                        Other, 0x108bf1cc0, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x108bf1e00, {{0.0, 0.0}, {402.0, 102.0}}
+                                        WebView, 0x108bf0f00, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x108bf1a40, {{0.0, 0.0}, {402.0, 874.0}}
+                                            Other, 0x108bf1180, {{0.0, 0.0}, {402.0, 874.0}}
+                                              Other, 0x108bf0c80, {{0.0, 0.0}, {402.0, 874.0}}
+                                                Other, 0x108bf0780, {{0.0, 0.0}, {402.0, 812.0}}, label: 'RITMO Dev', Focused
+                                                  Other, 0x108bf08c0, {{0.0, 0.0}, {402.0, 10.0}}, Focused
+                                                    Other, 0x111d75b80, {{90.0, 182.0}, {222.0, 38.0}}, label: 'Sign in to RITMO', value: 1, Focused
+                                                      StaticText, 0x111d74140, {{90.0, 182.0}, {222.0, 38.0}}, label: 'Sign in to RITMO', value: Sign in to RITMO, Focused
+                                                    Other, 0x111cac140, {{101.0, 224.0}, {200.0, 24.0}}, Focused
+                                                      StaticText, 0x11248ae40, {{101.0, 226.0}, {200.0, 21.0}}, label: 'Your diary, on every device.', value: Your diary, on eve..., Focused
+                                                    Button, 0x11248be80, {{28.0, 281.0}, {346.0, 53.0}}, label: 'Sign in with Face ID', Focused
+                                                    StaticText, 0x11248b840, {{149.0, 360.0}, {104.0, 18.0}}, label: 'or use your email', value: or use your email, Focused
+                                                    Other, 0x11248b980, {{28.0, 395.0}, {346.0, 237.0}}, label: 'form', Focused
+                                                      Other, 0x11248af80, {{28.0, 395.0}, {346.0, 53.0}}, Focused
+                                                        TextField, 0x11248b340, {{70.0, 395.0}, {298.0, 53.0}}, label: 'Email', placeholderValue: 'Email', value: Email, Focused
+                                                      Other, 0x11248ad00, {{28.0, 457.0}, {346.0, 53.0}}, Focused
+                                                        SecureTextField, 0x11248b5c0, {{70.0, 457.0}, {244.0, 53.0}}, label: 'Password', placeholderValue: 'Password', value: Password, Focused
+                                                        Button, 0x11248bc00, {{324.0, 461.0}, {44.0, 45.0}}, label: 'Show password', Focused
+                                                      Button, 0x11248b0c0, {{256.0, 515.0}, {118.0, 45.0}}, label: 'Forgot password?', Focused
+                                                      Button, 0x11248b480, {{28.0, 579.0}, {346.0, 53.0}}, label: 'Sign in', Focused
+                                                    StaticText, 0x11248b700, {{194.0, 658.0}, {14.0, 18.0}}, label: 'or', value: or, Focused
+                                                    Button, 0x11248b200, {{28.0, 694.0}, {346.0, 53.0}}, label: 'Continue with Google', Focused
+                                                    Other, 0x11248bac0, {{44.0, 794.0}, {314.0, 45.0}}, Focused
+                                                      StaticText, 0x11248bd40, {{88.0, 806.0}, {112.0, 20.0}}, label: 'New to RITMO?', value: New to RITMO? , Focused
+                                                      Button, 0x104a93340, {{199.0, 794.0}, {114.0, 45.0}}, label: 'Create account', Focused
+                                        Other, 0x104a93980, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x104a93c00, {{0.0, 0.0}, {402.0, 102.0}}
+                  Other, 0x104a91180, {{0.0, 0.0}, {0.0, 0.0}}
+    Window, 0x104a93ac0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x104a92f80, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x104a912c0, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x108bf0dc0, pid: 7855, label: 'Web'
+Query chain:
+ →Find: Application 'com.apple.webapp'
+  Output: {
+    Application, 0x104a935c0, pid: 7855, label: 'Web'
+  }

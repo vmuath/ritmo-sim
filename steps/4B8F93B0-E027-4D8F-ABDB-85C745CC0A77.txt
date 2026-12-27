@@ -1,0 +1,23 @@
+FAIL a new device needs a second step
+PASS approved on the other device
+PASS the diary comes down
+PASS food from the other device is here
+PASS logged apple
+PASS Settings says Synced (online) — R
+account Synced just now
+PASS connection off — server reachable from the Mac: false
+PASS logged banana
+FAIL Settings says waiting (no-connection) — R
+account Syncing…
+FAIL opens with no connection
+FAIL the offline food is still here
+PASS connection on — server reachable from the Mac: true
+FAIL Settings says Synced (connection-back) — nothing about syncing
+PASS still signed in after closing
+PASS Settings says Synced (reopened) — R
+account Synced just now
+PASS opens a day later
+PASS still signed in a day later
+PASS logged orange
+PASS Settings says Synced (next-day) — R
+account Synced just now

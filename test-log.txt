@@ -1,0 +1,73 @@
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Probe.xcodeproj -scheme Probe -destination id=2670AFA1-EAC6-43FF-809F-483A6A14288E -derivedDataPath dd -resultBundlePath out/probe.xcresult "-only-testing:ProbeUITests/AccountsTests" "TEST_RUNNER_PROBE_URL=https://preview.ritmoapp.pages.dev/"
+    TEST_RUNNER_PROBE_URL = https://preview.ritmoapp.pages.dev/
+2026-12-27 17:44:00.835 xcodebuild[5018:20095] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+Test Case '-[ProbeUITests.AccountsTests testAccounts]' started.
+PROBE 1798393532.829 load attempt 1: false
+PROBE 1798393559.600 load attempt 2: true
+PROBE 1798393568.480 kept 01-safari-safari
+PROBE 1798393576.746 NOT FOUND 'Share'
+PROBE 1798393578.309 tap 'Page Menu' at (90.0, 792.0, 48.0, 48.0)
+PROBE 1798393588.964 tap 'Share' at (90.0, 330.0, 250.0, 42.0)
+PROBE 1798393599.434 expand share sheet
+PROBE 1798393605.714 tap 'Add to Home Screen' at (16.0, 612.0, 370.0, 50.33333333333337)
+PROBE 1798393623.946 kept 02-safari-add-screen
+PROBE 1798393625.540 tapped Add (safari)
+PROBE 1798393637.090 icon RITMO Dev exists true hittable true
+PROBE 1798393662.203 RITMO Dev first paint true after 23.0s
+PROBE 1798393664.427 kept 03-first-open
+PROBE 1798393671.736 kept 04-sign-in-page
+PROBE 1798393682.166 kept 05-filled
+PROBE 1798393690.341 kept 06-submitted
+PROBE 1798393692.738 dismiss Not Now
+PROBE 1798393702.771 CHECK FAIL a new device needs a second step
+PROBE 1798393702.955 CHECK PASS approved on the other device
+PROBE 1798393703.485 kept 07-approved
+PROBE 1798393706.435 CHECK PASS the diary comes down
+PROBE 1798393706.921 kept 08-set-up
+PROBE 1798393710.727 CHECK PASS food from the other device is here
+PROBE 1798393711.740 kept 09-home
+PROBE 1798393720.054 kept 10-typed-apple
+PROBE 1798393723.820 CHECK PASS logged apple
+PROBE 1798393724.765 kept 11-logged-apple
+PROBE 1798393731.517 kept 12-settings-online
+PROBE 1798393731.562 CHECK PASS Settings says Synced (online) — R
+PROBE 1798393734.853 CHECK PASS connection off — server reachable from the Mac: false
+PROBE 1798393744.223 kept 13-typed-banana
+PROBE 1798393748.748 CHECK PASS logged banana
+PROBE 1798393750.531 kept 14-logged-banana
+PROBE 1798393787.308 kept 15-settings-no-connection
+PROBE 1798393787.469 CHECK FAIL Settings says waiting (no-connection) — R
+PROBE 1798393801.171 icon RITMO Dev exists true hittable true
+PROBE 1798394224.084 RITMO Dev first paint false after 421.0s
+PROBE 1798394226.304 kept 16-offline-open-open
+PROBE 1798394229.311 CHECK FAIL opens with no connection
+PROBE 1798394237.347 CHECK FAIL the offline food is still here
+PROBE 1798394237.958 kept 17-offline-home
+PROBE 1798394238.470 CHECK PASS connection on — server reachable from the Mac: true
+PROBE 1798394345.452 kept 18-settings-connection-back
+PROBE 1798394347.634 CHECK FAIL Settings says Synced (connection-back) — nothing about syncing
+PROBE 1798394366.226 icon RITMO Dev exists true hittable true
+PROBE 1798394386.892 RITMO Dev first paint true after 18.6s
+PROBE 1798394389.082 kept 19-reopen-open
+PROBE 1798394394.102 CHECK PASS still signed in after closing
+PROBE 1798394401.272 kept 20-settings-reopened
+PROBE 1798394401.317 CHECK PASS Settings says Synced (reopened) — R
+PROBE 1798394405.028 closed; waiting while the sign-in is made a day older
+PROBE 1798394711.085 icon RITMO Dev exists true hittable true
+PROBE 1798394730.920 RITMO Dev first paint true after 18.1s
+PROBE 1798394733.163 kept 21-next-day-open
+PROBE 1798394733.164 CHECK PASS opens a day later
+PROBE 1798394739.468 CHECK PASS still signed in a day later
+PROBE 1798394740.591 kept 22-next-day-home
+PROBE 1798394749.520 kept 23-typed-orange
+PROBE 1798394753.219 CHECK PASS logged orange
+PROBE 1798394754.058 kept 24-logged-orange
+PROBE 1798394760.579 kept 25-settings-next-day
+PROBE 1798394760.623 CHECK PASS Settings says Synced (next-day) — R
+Test Case '-[ProbeUITests.AccountsTests testAccounts]' passed (1300.279 seconds).
+Test Suite 'AccountsTests' passed at 2026-12-27 18:06:23.937.
+Test Suite 'ProbeUITests.xctest' passed at 2026-12-27 18:06:23.938.
+Test Suite 'Selected tests' passed at 2026-12-27 18:06:23.939.
+2026-12-27 18:06:24.794 xcodebuild[5018:20095] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-27 18:06:24.815 xcodebuild[5018:20095] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-27 18:06:24.864 xcodebuild[5018:20095] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
