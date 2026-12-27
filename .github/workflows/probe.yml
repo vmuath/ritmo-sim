@@ -69,6 +69,7 @@ jobs:
           python3 tools/variants.py pages
           (cd pages && python3 -m http.server 8000 >/dev/null 2>&1 &)
           sleep 1; curl -s -o /dev/null -w "test page %{http_code}\n" http://localhost:8000/
+          sudo python3 tools/net.py > out/net-log.txt 2>&1 &
           xcrun simctl io "$UDID" recordVideo --codec=h264 --force out/probe.mp4 &
           REC=$!
           python3 -c "import time;print('%.3f'%time.time())" > out/video-start.txt
