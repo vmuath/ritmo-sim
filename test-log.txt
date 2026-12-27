@@ -1,0 +1,23 @@
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Probe.xcodeproj -scheme Probe -destination id=20091806-4CA4-4E38-A305-1FF1D9E0BDD4 -derivedDataPath dd -resultBundlePath out/probe.xcresult "-only-testing:ProbeUITests/OfflineTests/testControl" "TEST_RUNNER_PROBE_URL=https://preview.ritmoapp.pages.dev/"
+    TEST_RUNNER_PROBE_URL = https://preview.ritmoapp.pages.dev/
+Test Case '-[ProbeUITests.OfflineTests testControl]' started.
+PROBE 1798409500.091 safari says: SWC standalone false, secure true, online true
+PROBE 1798409500.197 safari says: SWC serviceWorker in navigator: true, caches: true
+PROBE 1798409500.273 safari says: SWC controlled at start: false
+PROBE 1798409500.365 safari says: SWC registered, scope /swcontrol/
+PROBE 1798409500.442 safari says: SWC worker installing
+PROBE 1798409500.684 safari says: SWC worker installed
+PROBE 1798409500.791 safari says: SWC worker activating
+PROBE 1798409500.921 safari says: SWC ready
+PROBE 1798409501.110 safari says: SWC worker activated
+PROBE 1798409501.173 safari says: SWC caches control-1
+PROBE 1798409527.056 asked the helper: sw
+PROBE 1798409543.077 load attempt 1: true
+PROBE 1798409546.058 kept 01-control-safari
+PROBE 1798409554.033 NOT FOUND 'Share'
+PROBE 1798409554.487 tap 'Page Menu' at (94.0, 796.0, 40.0, 40.0)
+/Users/runner/work/ritmo-sim/ritmo-sim/UITests/Support.swift:76: error: -[ProbeUITests.OfflineTests testControl] : Failed to tap "PageFormatMenuButton" Button: Timed out while synthesizing event.
+Test Case '-[ProbeUITests.OfflineTests testControl]' failed (203.535 seconds).
+Test Suite 'OfflineTests' failed at 2026-12-27 22:14:24.894.
+Test Suite 'ProbeUITests.xctest' failed at 2026-12-27 22:14:24.895.
+Test Suite 'Selected tests' failed at 2026-12-27 22:14:24.896.

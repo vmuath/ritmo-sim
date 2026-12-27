@@ -1,0 +1,62 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "20091806-4CA4-4E38-A305-1FF1D9E0BDD4",
+        "deviceName" : "probe",
+        "exportedFileName" : "C7A937DA-BCBC-4230-AE93-E1C0F9CEF049",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "UI Snapshot 2026-12-27 at 10.12.34 PM",
+        "timestamp" : 1798409554.624
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "20091806-4CA4-4E38-A305-1FF1D9E0BDD4",
+        "deviceName" : "probe",
+        "exportedFileName" : "2DBBEE0D-8273-4DE1-899D-99FFCC2FF99F.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "App UI hierarchy for com.apple_1_94DA331B-9B44-4389-BC24-0AED63736CAF.mobilesafari",
+        "timestamp" : 1798409662.865
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "20091806-4CA4-4E38-A305-1FF1D9E0BDD4",
+        "deviceName" : "probe",
+        "exportedFileName" : "13B72626-2050-4BA6-81D9-E1A9E2218449",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "UI Snapshot 2026-12-27 at 10.14.22 PM",
+        "timestamp" : 1798409662.866
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "20091806-4CA4-4E38-A305-1FF1D9E0BDD4",
+        "deviceName" : "probe",
+        "exportedFileName" : "71BA4E1A-9D41-40BA-BA98-9824FB11FD76.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "01-control-safari_0_37C41463-80D2-42D6-86C8-008329D24430.txt",
+        "timestamp" : 1798409546.057
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "20091806-4CA4-4E38-A305-1FF1D9E0BDD4",
+        "deviceName" : "probe",
+        "exportedFileName" : "7F3DDC61-1532-4595-9AEF-96C2D5A0A713.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "01-control-safari_0_83068910-CDF6-4CE3-AE61-74210F408472.png",
+        "timestamp" : 1798409545.515
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "20091806-4CA4-4E38-A305-1FF1D9E0BDD4",
+        "deviceName" : "probe",
+        "exportedFileName" : "4DC52395-DE9B-4BA8-9F81-C9A968E22DAD.mp4",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Screen Recording 2026-12-27 at 10.11.01 PM.mp4",
+        "timestamp" : 1798409461.742
+      }
+    ],
+    "testIdentifier" : "OfflineTests/testControl()",
+    "testIdentifierURL" : "test://com.apple.xcode/Probe/ProbeUITests/OfflineTests/testControl"
+  }
+]
