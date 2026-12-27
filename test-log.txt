@@ -1,0 +1,22 @@
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Probe.xcodeproj -scheme Probe -destination id=96285F51-E9DD-41F2-9A97-763EA1EE4EAC -derivedDataPath dd -resultBundlePath out/probe.xcresult "-only-testing:ProbeUITests/OfflineTests/testSafari" "TEST_RUNNER_PROBE_URL=https://preview.ritmoapp.pages.dev/"
+    TEST_RUNNER_PROBE_URL = https://preview.ritmoapp.pages.dev/
+Test Case '-[ProbeUITests.OfflineTests testSafari]' started.
+PROBE 1798410928.879 CHECK PASS control: opens in Safari
+PROBE 1798410945.136 asked the helper: sw
+PROBE 1798410982.779 CHECK PASS live: opens in Safari
+PROBE 1798410999.489 asked the helper: sw
+PROBE 1798411046.526 asked the helper: sw
+PROBE 1798411051.158 CHECK PASS dev: opens in Safari
+PROBE 1798411068.539 asked the helper: sw
+PROBE 1798411115.774 asked the helper: sw
+PROBE 1798411115.893 CHECK PASS connection off
+PROBE 1798411141.663 CHECK PASS live: opens in Safari with no connection
+PROBE 1798411143.174 kept 01-live-safari-off
+PROBE 1798411164.279 CHECK FAIL dev: opens in Safari with no connection
+PROBE 1798411164.889 kept 02-dev-safari-off
+PROBE 1798411165.382 CHECK PASS connection on
+PROBE 1798411173.132 asked the helper: log
+Test Case '-[ProbeUITests.OfflineTests testSafari]' passed (264.646 seconds).
+Test Suite 'OfflineTests' passed at 2026-12-27 22:39:34.049.
+Test Suite 'ProbeUITests.xctest' passed at 2026-12-27 22:39:34.082.
+Test Suite 'Selected tests' passed at 2026-12-27 22:39:34.082.

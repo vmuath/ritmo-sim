@@ -1,0 +1,15 @@
+1798410928.879 CHECK PASS control: opens in Safari
+1798410945.136 asked the helper: sw
+1798410982.779 CHECK PASS live: opens in Safari
+1798410999.489 asked the helper: sw
+1798411046.526 asked the helper: sw
+1798411051.158 CHECK PASS dev: opens in Safari
+1798411068.539 asked the helper: sw
+1798411115.774 asked the helper: sw
+1798411115.893 CHECK PASS connection off
+1798411141.663 CHECK PASS live: opens in Safari with no connection
+1798411143.174 kept 01-live-safari-off
+1798411164.279 CHECK FAIL dev: opens in Safari with no connection
+1798411164.889 kept 02-dev-safari-off
+1798411165.382 CHECK PASS connection on
+1798411173.132 asked the helper: log

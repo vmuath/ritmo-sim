@@ -1,0 +1,53 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "96285F51-E9DD-41F2-9A97-763EA1EE4EAC",
+        "deviceName" : "probe",
+        "exportedFileName" : "5819AD1C-CEC7-4013-9E55-E19F966FDCF0.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "zz-log_0_688B26B2-5423-4BE8-A0FA-464CE9293567.txt",
+        "timestamp" : 1798411173.135
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "96285F51-E9DD-41F2-9A97-763EA1EE4EAC",
+        "deviceName" : "probe",
+        "exportedFileName" : "66F555A5-F9C2-4239-9830-4BD5E021002B.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "02-dev-safari-off_0_3F671ADE-6915-4785-8FA6-E9F0D51AE386.txt",
+        "timestamp" : 1798411164.889
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "96285F51-E9DD-41F2-9A97-763EA1EE4EAC",
+        "deviceName" : "probe",
+        "exportedFileName" : "5EB8B96C-2718-4267-A88C-252A8AB6D3FB.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "02-dev-safari-off_0_5E49BFD5-A016-415A-A605-B30D7BD0B34E.png",
+        "timestamp" : 1798411164.586
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "96285F51-E9DD-41F2-9A97-763EA1EE4EAC",
+        "deviceName" : "probe",
+        "exportedFileName" : "6A8CBFC9-7BC8-448C-A434-573492DC06C9.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "01-live-safari-off_0_6DB21FDE-27FA-4DD5-8125-A66D72255590.txt",
+        "timestamp" : 1798411143.173
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "96285F51-E9DD-41F2-9A97-763EA1EE4EAC",
+        "deviceName" : "probe",
+        "exportedFileName" : "EEE91F08-D442-4147-B643-3A705E01F0FC.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "01-live-safari-off_0_7F555D19-57EA-421E-BAF7-32AE8DCEBC92.png",
+        "timestamp" : 1798411142.156
+      }
+    ],
+    "testIdentifier" : "OfflineTests/testSafari()",
+    "testIdentifierURL" : "test://com.apple.xcode/Probe/ProbeUITests/OfflineTests/testSafari"
+  }
+]
