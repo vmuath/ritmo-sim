@@ -12,6 +12,9 @@ on:
       only:
         description: Tests to run (xcodebuild -only-testing)
         default: ProbeUITests/StatusBarTests
+      runner:
+        description: Mac to use (xcode-27 has the iPhone's own iOS; macos-26 is the standard one, when none of those is free)
+        default: xcode-27
   push:
     branches: [main]
 
@@ -19,12 +22,12 @@ permissions:
   contents: write
 
 concurrency:
-  group: probe
+  group: probe-${{ inputs.runner || 'xcode-27' }}
   cancel-in-progress: true
 
 jobs:
   probe:
-    runs-on: xcode-27
+    runs-on: ${{ inputs.runner || 'xcode-27' }}
     timeout-minutes: 75
     env:
       PROBE_URL: ${{ inputs.url || 'https://preview.ritmoapp.pages.dev/' }}
