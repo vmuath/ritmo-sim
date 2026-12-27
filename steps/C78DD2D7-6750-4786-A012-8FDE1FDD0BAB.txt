@@ -1,0 +1,49 @@
+1798412264.534 live-none finished: true
+1798412264.638 live-none says: SWS registered
+1798412264.683 live-none says: SWS worker installing
+1798412264.747 live-none says: SWS worker installed
+1798412264.779 live-none says: SWS worker activating
+1798412264.814 live-none says: SWS worker activated
+1798412264.845 live-none says: SWS kept files 122
+1798412264.900 live-none says: SWS finished
+1798412283.825 live-all finished: true
+1798412283.951 live-all says: SWS registered
+1798412284.002 live-all says: SWS worker installing
+1798412284.058 live-all says: SWS worker installed
+1798412284.135 live-all says: SWS worker activating
+1798412284.188 live-all says: SWS worker activated
+1798412284.246 live-all says: SWS kept files 122
+1798412284.286 live-all says: SWS finished
+1798412303.279 live-csp finished: true
+1798412303.381 live-csp says: SWS registered
+1798412303.428 live-csp says: SWS worker installing
+1798412303.459 live-csp says: SWS worker installed
+1798412303.501 live-csp says: SWS worker activating
+1798412303.544 live-csp says: SWS worker activated
+1798412303.583 live-csp says: SWS kept files 122
+1798412303.627 live-csp says: SWS finished
+1798412325.943 live-nocsp finished: true
+1798412326.080 live-nocsp says: SWS registered
+1798412326.141 live-nocsp says: SWS worker installing
+1798412326.201 live-nocsp says: SWS worker installed
+1798412326.262 live-nocsp says: SWS worker activating
+1798412326.317 live-nocsp says: SWS worker activated
+1798412326.377 live-nocsp says: SWS kept files 122
+1798412326.430 live-nocsp says: SWS finished
+1798412369.438 dev-notrusted finished: true
+1798412369.596 dev-notrusted says: SWS registered
+1798412369.684 dev-notrusted says: SWS worker installing
+1798412369.752 dev-notrusted says: SWS worker installed
+1798412369.823 dev-notrusted says: SWS worker activating
+1798412369.893 dev-notrusted says: SWS worker activated
+1798412370.024 dev-notrusted says: SWS kept files 134
+1798412370.091 dev-notrusted says: SWS finished
+1798412406.426 dev-all finished: true
+1798412406.562 dev-all says: SWS registered
+1798412406.613 dev-all says: SWS worker installing
+1798412406.672 dev-all says: SWS worker installed
+1798412406.736 dev-all says: SWS worker activating
+1798412406.786 dev-all says: SWS worker activated
+1798412406.836 dev-all says: SWS kept files 134
+1798412406.886 dev-all says: SWS finished
+1798412413.013 asked the helper: sw

@@ -1,0 +1,17 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "BFEA96CE-1DAD-4744-B247-B626F7786B58",
+        "deviceName" : "probe",
+        "exportedFileName" : "C78DD2D7-6750-4786-A012-8FDE1FDD0BAB.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "zz-log_0_93B424F3-386D-4CC9-A0A9-A1E7CE19929F.txt",
+        "timestamp" : 1798412413.025
+      }
+    ],
+    "testIdentifier" : "OfflineTests/testHeaders()",
+    "testIdentifierURL" : "test://com.apple.xcode/Probe/ProbeUITests/OfflineTests/testHeaders"
+  }
+]
