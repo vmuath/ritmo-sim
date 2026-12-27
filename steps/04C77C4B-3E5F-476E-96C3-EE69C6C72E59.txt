@@ -1,0 +1,9 @@
+1798413589.784 app on localhost finished: true
+1798413590.035 app on localhost says: SWS registration empty, kept files 0
+1798413590.081 app on localhost says: SWS finished
+1798413683.205 https page finished: false
+1798413683.343 https page says: SWS registration none, kept files 0
+1798413832.846 asked the helper: sw
+1798413907.436 https app finished: true
+1798413907.540 https app says: SWS registration empty, kept files 0
+1798413907.570 https app says: SWS finished
