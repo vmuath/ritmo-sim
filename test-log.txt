@@ -1,0 +1,22 @@
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Probe.xcodeproj -scheme Probe -destination id=8F7A198D-7E90-4041-8E1A-8F9398AE2133 -derivedDataPath dd -resultBundlePath out/probe.xcresult "-only-testing:ProbeUITests/AccountsTests" "TEST_RUNNER_PROBE_URL=https://preview.ritmoapp.pages.dev/"
+    TEST_RUNNER_PROBE_URL = https://preview.ritmoapp.pages.dev/
+2026-12-27 17:08:13.290 xcodebuild[5700:22726] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+Test Case '-[ProbeUITests.AccountsTests testAccounts]' started.
+PROBE 1798391368.244 load attempt 1: true
+PROBE 1798391371.432 kept 01-safari-safari
+PROBE 1798391378.340 NOT FOUND 'Share'
+PROBE 1798391379.599 tap 'Page Menu' at (90.0, 792.0, 48.0, 48.0)
+PROBE 1798391384.341 tap 'Share' at (90.0, 330.0, 250.0, 42.0)
+PROBE 1798391390.302 tap 'Add to Home Screen' at (120.33333333333333, 698.3333333333334, 19.333333333333357, 18.0)
+PROBE 1798391436.853 kept 02-safari-add-screen
+PROBE 1798391436.944 Add never enabled (safari)
+PROBE 1798391446.667 icon RITMO exists false hittable false
+PROBE 1798391447.931 kept 03-first-no-icon
+PROBE 1798391447.931 CHECK FAIL RITMO icon
+Test Case '-[ProbeUITests.AccountsTests testAccounts]' passed (116.481 seconds).
+Test Suite 'AccountsTests' passed at 2026-12-27 17:10:48.429.
+Test Suite 'ProbeUITests.xctest' passed at 2026-12-27 17:10:48.430.
+Test Suite 'Selected tests' passed at 2026-12-27 17:10:48.431.
+2026-12-27 17:10:48.824 xcodebuild[5700:22726] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-27 17:10:48.832 xcodebuild[5700:22726] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-27 17:10:49.008 xcodebuild[5700:22726] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
