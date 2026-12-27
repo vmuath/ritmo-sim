@@ -1,0 +1,17 @@
+1798388458.490 load attempt 1: true
+1798388461.378 kept 01-safari-safari
+1798388461.692 dismiss 'Continue'
+1798388470.415 NOT FOUND 'Share'
+1798388473.187 NOT FOUND 'Page Menu'
+1798388475.352 NOT FOUND 'More'
+1798388477.604 NOT FOUND 'Tab overview'
+1798388485.176 NOT FOUND 'Add to Home Screen'
+1798388485.176 tap point (332.0,787.0) View More (position)
+1798388491.592 NOT FOUND 'Add to Home Screen'
+1798388493.897 NOT FOUND 'Add to Home Screen'
+1798388498.678 NOT FOUND 'Add to Home Screen'
+1798388540.206 kept 02-safari-add-screen
+1798388540.278 Add never enabled (safari)
+1798388549.630 icon RITMO exists false hittable false
+1798388550.716 kept 03-first-no-icon
+1798388550.716 CHECK FAIL RITMO icon

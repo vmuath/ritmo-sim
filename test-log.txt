@@ -1,0 +1,28 @@
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Probe.xcodeproj -scheme Probe -destination id=CF97835A-E959-404B-B8C8-3119BC667B9A -derivedDataPath dd -resultBundlePath out/probe.xcresult "-only-testing:ProbeUITests/AccountsTests" "TEST_RUNNER_PROBE_URL=https://preview.ritmoapp.pages.dev/"
+    TEST_RUNNER_PROBE_URL = https://preview.ritmoapp.pages.dev/
+2026-12-27 16:19:49.657 xcodebuild[4647:19463] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+Test Case '-[ProbeUITests.AccountsTests testAccounts]' started.
+PROBE 1798388458.490 load attempt 1: true
+PROBE 1798388461.378 kept 01-safari-safari
+PROBE 1798388461.692 dismiss 'Continue'
+PROBE 1798388470.415 NOT FOUND 'Share'
+PROBE 1798388473.187 NOT FOUND 'Page Menu'
+PROBE 1798388475.352 NOT FOUND 'More'
+PROBE 1798388477.604 NOT FOUND 'Tab overview'
+PROBE 1798388485.176 NOT FOUND 'Add to Home Screen'
+PROBE 1798388485.176 tap point (332.0,787.0) View More (position)
+PROBE 1798388491.592 NOT FOUND 'Add to Home Screen'
+PROBE 1798388493.897 NOT FOUND 'Add to Home Screen'
+PROBE 1798388498.678 NOT FOUND 'Add to Home Screen'
+PROBE 1798388540.206 kept 02-safari-add-screen
+PROBE 1798388540.278 Add never enabled (safari)
+PROBE 1798388549.630 icon RITMO exists false hittable false
+PROBE 1798388550.716 kept 03-first-no-icon
+PROBE 1798388550.716 CHECK FAIL RITMO icon
+Test Case '-[ProbeUITests.AccountsTests testAccounts]' passed (134.493 seconds).
+Test Suite 'AccountsTests' passed at 2026-12-27 16:22:31.910.
+Test Suite 'ProbeUITests.xctest' passed at 2026-12-27 16:22:31.914.
+Test Suite 'Selected tests' passed at 2026-12-27 16:22:31.914.
+2026-12-27 16:22:32.577 xcodebuild[4647:19463] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-27 16:22:32.583 xcodebuild[4647:19463] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-27 16:22:32.689 xcodebuild[4647:19463] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).

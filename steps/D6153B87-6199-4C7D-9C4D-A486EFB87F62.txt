@@ -1,0 +1,89 @@
+Attributes: Application, 0x109c88c80, pid: 5541, label: 'Safari'
+Element subtree:
+ →Application, 0x109c88c80, pid: 5541, label: 'Safari'
+    Window (Main), 0x109c89b80, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x109c88b40, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x109c89180, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x109c89040, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SafariWindow?View=Narrow&BarsKeptMinimized=false&UUID=8DF116B9-1808-4CC0-9B52-E4E743B41F9B&UsingLoweredBar=true&IsSecure=true&IsTabBarAvailable=false'
+            Other, 0x109c89400, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x109c892c0, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x109c89540, {{0.0, 0.0}, {402.0, 49.0}}
+                  Other, 0x109c89900, {{0.0, 0.0}, {402.0, 49.0}}
+                  Other, 0x109c89a40, {{0.0, 0.0}, {402.0, 49.0}}
+                Other, 0x109c89e00, {{0.0, 0.0}, {402.0, 62.0}}
+                ScrollView, 0x109c89f40, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x109c8a800, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x109c8a300, {{0.0, 0.0}, {402.0, 102.0}}
+                  Other, 0x109c8a440, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x109c8a1c0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'TabDocument?IsLoadedUsingDesktopUserAgent=false&InReaderMode=false&UUID=C0CAB027-705B-44C6-AD36-5B0404F8CF4E&IsPrivate=false&IsPageLoaded=true&WebViewProcessID=6472'
+                    WebView, 0x109c8a580, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'WebView'
+                      WebView, 0x109c8bd40, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x109c8be80, {{0.0, 0.0}, {402.0, 62.0}}
+                        Other, 0x109c8bac0, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x109c8bc00, {{0.0, 736.0}, {402.0, 138.0}}
+                        WebView, 0x109c8b980, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x109c8ad00, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x109c8b5c0, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x109c8b700, {{0.0, 62.0}, {402.0, 874.0}}
+                                Other, 0x109c8b840, {{0.0, 62.0}, {402.0, 714.0}}, label: 'RITMO Dev', Focused
+                                  Other, 0x109c8b340, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                    Other, 0x109c8b480, {{64.0, 182.0}, {274.0, 38.0}}, label: 'Create your account', value: 1, Focused
+                                      StaticText, 0x109c8b0c0, {{64.0, 182.0}, {274.0, 38.0}}, label: 'Create your account', value: Create your account, Focused
+                                    Other, 0x109c8af80, {{101.0, 224.0}, {200.0, 24.0}}, Focused
+                                      StaticText, 0x109c8b200, {{101.0, 226.0}, {200.0, 21.0}}, label: 'Your diary, on every device.', value: Your diary, on eve..., Focused
+                                    Other, 0x109c8ae40, {{28.0, 281.0}, {346.0, 316.0}}, label: 'form', Focused
+                                      Other, 0x109c8abc0, {{28.0, 281.0}, {346.0, 53.0}}, Focused
+                                        TextField, 0x109c8a6c0, {{70.0, 281.0}, {298.0, 53.0}}, label: 'Email', placeholderValue: 'Email', value: Email, Focused
+                                      Other, 0x109c8aa80, {{28.0, 343.0}, {346.0, 53.0}}, Focused
+                                        TextField, 0x109c89cc0, {{70.0, 343.0}, {298.0, 53.0}}, label: 'Join code', placeholderValue: 'Join code', value: Join code, Focused
+                                      Other, 0x109c8a940, {{28.0, 405.0}, {346.0, 53.0}}, Focused
+                                        SecureTextField, 0x109c8a080, {{70.0, 405.0}, {244.0, 53.0}}, label: 'Password', placeholderValue: 'Password', value: Password, Focused
+                                        Button, 0x109c888c0, {{324.0, 409.0}, {44.0, 45.0}}, label: 'Show password', Focused
+                                      Other, 0x109c88500, {{30.0, 467.0}, {342.0, 58.0}}, Focused
+                                        StaticText, 0x106e13200, {{30.0, 468.0}, {317.0, 56.0}}, label: 'The join code comes from the owner of RITMO. With Google you don’t need one. Password: at least 8 characters.', value: The join code come..., Focused
+                                      Button, 0x106e130c0, {{28.0, 544.0}, {346.0, 53.0}}, label: 'Create account', Focused
+                                    StaticText, 0x106e13340, {{194.0, 622.0}, {14.0, 18.0}}, label: 'or', value: or, Focused
+                                    Button, 0x106e13480, {{28.0, 658.0}, {346.0, 53.0}}, label: 'Continue with Google', Focused
+                                    Other, 0x106e13700, {{44.0, 758.0}, {314.0, 45.0}}, Focused
+                                      StaticText, 0x106e13840, {{85.0, 770.0}, {180.0, 20.0}}, label: 'Already have an account?', value: Already have an ac..., Focused
+                                      Button, 0x106e13ac0, {{264.0, 758.0}, {53.0, 45.0}}, label: 'Sign in', Focused
+                        Other, 0x106e13c00, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x106e13980, {{0.0, 776.0}, {402.0, 98.0}}
+                  Other, 0x106e112c0, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                    Other, 0x106e11180, {{334.3, 868.0}, {7.0, 3.0}}
+                  Other, 0x10ae2c000, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                    Other, 0x10ae2c140, {{334.3, 868.0}, {7.0, 3.0}}
+            Other, 0x10ae2c280, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'CapsuleViewController'
+              Other, 0x10ae2c3c0, {{0.0, 776.0}, {402.0, 98.0}}
+                Other, 0x10ae2c500, {{0.0, 776.0}, {402.0, 98.0}}
+                  Other, 0x10ae2c640, {{0.0, 776.0}, {402.0, 98.0}}
+                    Other, 0x10ae2c780, {{0.0, 776.0}, {402.0, 98.0}}
+                      Other, 0x10ae2c8c0, {{0.0, 776.0}, {402.0, 98.0}}
+                        Other, 0x10ae2ca00, {{0.0, 776.0}, {402.0, 98.0}}
+                          Other, 0x10ae2cb40, {{0.0, 776.0}, {402.0, 98.0}}
+                      Other, 0x10ae2cc80, {{0.0, 776.0}, {402.0, 98.0}}
+                        Other, 0x10ae2cdc0, {{0.0, 776.0}, {402.0, 98.0}}
+                Other, 0x10ae2cf00, {{34.0, 792.0}, {48.0, 48.0}}
+                  Other, 0x10ae2d040, {{34.0, 792.0}, {48.0, 48.0}}
+                    Button, 0x10ae2d180, {{34.0, 792.0}, {48.0, 48.0}}, identifier: 'BackButton', label: 'Back', Disabled
+                Other, 0x10ae2d2c0, {{90.0, 792.0}, {222.0, 48.0}}
+                  Other, 0x10ae2d400, {{90.0, 792.0}, {222.0, 48.0}}
+                    Other, 0x10ae2d540, {{90.0, 792.0}, {222.0, 48.0}}
+                      Other, 0x10ae2d680, {{90.0, 792.0}, {222.0, 48.0}}, identifier: 'CapsuleNavigationBar?isSelected=true&isDistractionControlOverlayUp=false', Selected
+                        Button, 0x10ae2d7c0, {{90.0, 792.0}, {48.0, 48.0}}, identifier: 'MoreMenuButton', label: 'Page Menu'
+                          StaticText, 0x10ae2d900, {{90.0, 792.0}, {0.0, 0.0}}
+                        TextField, 0x10ae2da40, {{140.0, 806.0}, {128.3, 20.3}}, identifier: 'TabBarItemTitle', label: 'Address', value: ‎preview.ritmoapp....
+                        Button, 0x10ae2db80, {{281.3, 805.3}, {17.7, 21.7}}, identifier: 'ReloadButton', label: 'refresh'
+                Other, 0x10ae2dcc0, {{320.0, 792.0}, {48.0, 48.0}}
+                  Other, 0x10ae2de00, {{320.0, 792.0}, {48.0, 48.0}}
+                    Button, 0x10ae2df40, {{320.0, 792.0}, {48.0, 48.0}}, identifier: 'TabOverviewButton', label: 'Tabs'
+    Window, 0x10ae2e080, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x10ae2e1c0, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x10ae2e300, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x109c88c80, pid: 5541, label: 'Safari'
+Query chain:
+ →Find: Application 'com.apple.mobilesafari'
+  Output: {
+    Application, 0x10ae2e440, pid: 5541, label: 'Safari'
+  }
