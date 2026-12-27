@@ -56,11 +56,11 @@ final class AccountsTests: SimTestCase {
         return says
     }
 
-    func relaunch(_ tag: String) -> Bool { web.terminate(); sleep(3); let ok = openIcon("RITMO", tag: tag); sleep(3); return ok }
+    func relaunch(_ tag: String) -> Bool { web.terminate(); sleep(3); let ok = openIcon("RITMO Dev", tag: tag); sleep(3); return ok }
 
     func testAccounts() throws {
         addToHomeScreen(url, pageText: "Create your account", tag: "safari")
-        guard openIcon("RITMO", tag: "first") else { check("RITMO icon", false); finish(); return }
+        guard openIcon("RITMO Dev", tag: "first") else { check("RITMO icon", false); finish(); return }
         sleep(3)
 
         // 1. Sign in; the other device approves.
@@ -94,7 +94,7 @@ final class AccountsTests: SimTestCase {
         check("still signed in after closing", relaunch("reopen") && button("label == 'Create account'", 2) == nil)
         settings("reopened", want: "Synced", 30)
         web.terminate(); log("closed; waiting while the sign-in is made a day older"); sleep(300)
-        check("opens a day later", openIcon("RITMO", tag: "next-day")); sleep(3)
+        check("opens a day later", openIcon("RITMO Dev", tag: "next-day")); sleep(3)
         check("still signed in a day later", button("label == 'Create account' OR label == 'Sign in'", 3) == nil); keep("next-day-home", tree: web)
         log(food: "orange", meal: "Dinner")
         settings("next-day", want: "Synced", 40)
