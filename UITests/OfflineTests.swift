@@ -41,6 +41,25 @@ final class OfflineTests: SimTestCase {
         check("\(tag): opens when connected", open(icon, "\(tag)-again")); net("sw"); sleep(20)
         net("off"); check("\(tag): opens with no connection after that", open(icon, "\(tag)-off-3")); net("on")
     }
+    func lines(_ tag: String, _ app: XCUIApplication, _ start: String) {
+        let q = app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH %@", start))
+        for i in 0..<min(q.count, 14) { log("\(tag) says: \(q.element(boundBy: i).label)") }
+    }
+    /// The same question for a tiny page with a service worker of its own: Safari, then its Home Screen app, then with its server stopped.
+    func testControl() throws {
+        addToHomeScreen(URL(string: "http://localhost:8000/swcontrol/")!, pageText: "SW control page", tag: "control")
+        safari.activate(); sleep(3); lines("safari", safari, "SWC")
+        _ = open("SW control", "control-first", wait: 15); lines("home screen", web, "SWC")
+        _ = open("SW control", "control-second", wait: 10); lines("home screen, second time", web, "SWC"); net("sw")
+        net("webstop"); _ = open("SW control", "control-off", wait: 12); lines("home screen, server stopped", web, "SWC")
+        check("control page opens with its server stopped", web.staticTexts.matching(NSPredicate(format: "label BEGINSWITH 'SWC'")).count > 0); net("webstart")
+        // What the real app says about itself: Settings, Help and fixes.
+        addToHomeScreen(URL(string: "https://ritmoapp.pages.dev/")!, pageText: "Today", tag: "live")
+        check("live: opens", open("RITMO", "live-first", wait: 60))
+        for b in ["Me", "Settings", "Help and fixes"] { let e = web.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", b)).firstMatch; log("\(b) there: \(e.waitForExistence(timeout: 5))"); if e.exists { e.tap() }; sleep(3) }
+        lines("live help", web, ""); keep("live-help", tree: web); net("sw"); net("log")
+        saveLog()
+    }
     func testOffline() throws {
         run("https://ritmoapp.pages.dev/", "RITMO", "Today", "live")
         run("https://preview.ritmoapp.pages.dev/", "RITMO Dev", "Create your account", "dev")

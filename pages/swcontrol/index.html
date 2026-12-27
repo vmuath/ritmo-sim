@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="SW control"><title>SW control</title>
+<style>body{font:17px -apple-system,sans-serif;padding:70px 16px}p{margin:10px 0}</style></head><body><h1>SW control page</h1><div id="out"></div>
+<script>
+// Does this browser keep a service worker at all? Each answer is a line of text the test can read.
+const say = (t) => { const p = document.createElement("p"); p.textContent = "SWC " + t; document.getElementById("out").append(p); };
+(async () => {
+  say("standalone " + (navigator.standalone === true) + ", secure " + isSecureContext + ", online " + navigator.onLine);
+  say("serviceWorker in navigator: " + ("serviceWorker" in navigator) + ", caches: " + ("caches" in window));
+  if (!("serviceWorker" in navigator)) return;
+  say("controlled at start: " + !!navigator.serviceWorker.controller);
+  try {
+    const r = await navigator.serviceWorker.register("sw.js"); say("registered, scope " + new URL(r.scope).pathname);
+    const w = r.installing || r.waiting || r.active; say("worker " + w.state); w.addEventListener("statechange", () => say("worker " + w.state));
+    await navigator.serviceWorker.ready; say("ready"); say("caches " + (await caches.keys()).join(","));
+  } catch (e) { say("error " + e.name + ": " + e.message); }
+})();
+</script></body></html>
