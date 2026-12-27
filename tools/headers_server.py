@@ -28,6 +28,8 @@ class H(http.server.BaseHTTPRequestHandler):
         if parts[0] not in VARIANTS or len(parts) < 2: self.send_error(404); return
         base, keep, drop = VARIANTS[parts[0]]; name = parts[1]
         own = {"status.html": (b'<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><h1>' + parts[0].encode() + b'</h1><div id="out"></div><script src="status.js"></script>', "text/html"), "status.js": (STATUS_JS, "text/javascript")}
+        if name in ("swcheck.html", "swcheck.js"):
+            own[name] = (b'<!doctype html><meta charset="utf-8"><h1>look</h1><div id="out"></div><script src="swcheck.js"></script>', "text/html") if name.endswith("html") else (open("tools/swcheck.js", "rb").read(), "text/javascript")
         src = base if name in own else base + name
         if src not in kept:
             class Stay(urllib.request.HTTPRedirectHandler):

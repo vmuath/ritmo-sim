@@ -87,6 +87,19 @@ final class OfflineTests: SimTestCase {
         }
         net("sw"); saveLog()
     }
+    /// Which half fails on iOS 27: the app's own way of registering (localhost), or the https address (a plain page that registers)?
+    func testWhere() throws {
+        safari.launch()
+        func page(_ tag: String, _ url: String, _ wait: UInt32 = 0) {
+            XCUIDevice.shared.system.open(URL(string: url)!)
+            if wait > 0 { sleep(wait); return }
+            log("\(tag) finished: \(safari.webViews.staticTexts["SWS finished"].waitForExistence(timeout: 90))"); lines(tag, safari, "SWS"); sleep(2)
+        }
+        page("app on localhost", "http://localhost:8002/live-all/", 50); page("app on localhost", "http://localhost:8002/live-all/swcheck.html?look")
+        page("https page", "https://preview.ritmoapp.pages.dev/swcheck.html"); net("sw")
+        page("https app", "https://preview.ritmoapp.pages.dev/", 50); page("https app", "https://preview.ritmoapp.pages.dev/swcheck.html?look")
+        saveLog()
+    }
     func testOffline() throws {
         run("https://ritmoapp.pages.dev/", "RITMO", "Today", "live")
         run("https://preview.ritmoapp.pages.dev/", "RITMO Dev", "Create your account", "dev")
