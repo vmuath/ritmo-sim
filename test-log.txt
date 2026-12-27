@@ -1,0 +1,26 @@
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Probe.xcodeproj -scheme Probe -destination id=67AC95CA-B9BC-4901-BF5E-B69DC84F1D0A -derivedDataPath dd -resultBundlePath out/probe.xcresult "-only-testing:ProbeUITests/OfflineTests/testSafari" "TEST_RUNNER_PROBE_URL=https://preview.ritmoapp.pages.dev/"
+    TEST_RUNNER_PROBE_URL = https://preview.ritmoapp.pages.dev/
+2026-12-27 22:30:18.287 xcodebuild[5465:21475] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+Test Case '-[ProbeUITests.OfflineTests testSafari]' started.
+PROBE 1798410708.205 CHECK PASS control: opens in Safari
+PROBE 1798410735.165 asked the helper: sw
+PROBE 1798410760.651 CHECK PASS live: opens in Safari
+PROBE 1798410802.413 asked the helper: sw
+PROBE 1798410995.770 asked the helper: sw
+PROBE 1798411021.322 CHECK PASS dev: opens in Safari
+PROBE 1798411040.467 asked the helper: sw
+PROBE 1798411094.087 asked the helper: sw
+PROBE 1798411094.520 CHECK PASS connection off
+PROBE 1798411115.148 CHECK FAIL live: opens in Safari with no connection
+PROBE 1798411115.890 kept 01-live-safari-off
+PROBE 1798411136.441 CHECK FAIL dev: opens in Safari with no connection
+PROBE 1798411136.922 kept 02-dev-safari-off
+PROBE 1798411138.063 CHECK PASS connection on
+PROBE 1798411146.176 asked the helper: log
+Test Case '-[ProbeUITests.OfflineTests testSafari]' passed (483.365 seconds).
+Test Suite 'OfflineTests' passed at 2026-12-27 22:39:07.125.
+Test Suite 'ProbeUITests.xctest' passed at 2026-12-27 22:39:07.126.
+Test Suite 'Selected tests' passed at 2026-12-27 22:39:07.127.
+2026-12-27 22:39:08.271 xcodebuild[5465:21475] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-27 22:39:08.279 xcodebuild[5465:21475] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-27 22:39:08.305 xcodebuild[5465:21475] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).

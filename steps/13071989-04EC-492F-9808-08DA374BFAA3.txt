@@ -1,0 +1,77 @@
+Attributes: Application, 0x10a036940, pid: 7123, label: 'Safari'
+Element subtree:
+ →Application, 0x10a036940, pid: 7123, label: 'Safari'
+    Window (Main), 0x10a035b80, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x10a036bc0, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x10a035900, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x10a036e40, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SafariWindow?View=Narrow&BarsKeptMinimized=false&UUID=30DF7801-83DC-47F7-8AFB-9B6BCC0F71F0&UsingLoweredBar=true&IsSecure=false&IsTabBarAvailable=false'
+            Other, 0x10a0352c0, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x10a037200, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x10a036300, {{0.0, 0.0}, {402.0, 49.0}}
+                  Other, 0x10a0361c0, {{0.0, 0.0}, {402.0, 49.0}}
+                  Other, 0x10a036800, {{0.0, 0.0}, {402.0, 49.0}}
+                Other, 0x10a036a80, {{0.0, 0.0}, {402.0, 62.0}}
+                ScrollView, 0x10a037d40, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x10a034500, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x10a036d00, {{0.0, 0.0}, {402.0, 102.0}}
+                  Other, 0x10a037e80, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x10a037ac0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'TabDocument?IsLoadedUsingDesktopUserAgent=false&InReaderMode=false&UUID=845CEF3F-E367-485D-8BAC-5679D1AAF746&IsPrivate=false&IsPageLoaded=false&WebViewProcessID=13392'
+                    WebView, 0x10a037700, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'WebView'
+                      WebView, 0x10a034b40, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x10a036580, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x10a036440, {{0.0, 0.0}, {402.0, 89.0}}
+                          Other, 0x10a035cc0, {{0.0, 736.0}, {402.0, 138.0}}
+                        WebView, 0x10a0370c0, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x10a037840, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x10a037480, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x10a036080, {{0.0, 62.0}, {402.0, 874.0}}
+                                Other, 0x10a035040, {{0.0, 62.0}, {980.0, 1741.0}}, Focused
+                        Other, 0x10a036f80, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x10a034dc0, {{0.0, 0.0}, {402.0, 89.0}}
+                          Other, 0x10a035540, {{0.0, 736.0}, {402.0, 138.0}}
+                        Other, 0x10a0375c0, {{369.0, 62.0}, {30.0, 750.0}}, label: 'Vertical scroll bar, 3 pages', value: 0%
+                          Other, 0x10a035e00, {{396.0, 779.0}, {3.0, 30.0}}
+                        Other, 0x10a035400, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 3 pages', value: 0%
+                          Other, 0x10a035a40, {{330.0, 868.0}, {7.0, 3.0}}
+                        Other, 0x10a037980, {{369.0, 62.0}, {30.0, 750.0}}, label: 'Vertical scroll bar, 3 pages', value: 0%
+                          Other, 0x10a035180, {{396.0, 779.0}, {3.0, 30.0}}
+                        Other, 0x10a034640, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 3 pages', value: 0%
+                          Other, 0x10a037c00, {{330.0, 868.0}, {7.0, 3.0}}
+                  Other, 0x10a035f40, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                    Other, 0x10a0366c0, {{334.3, 868.0}, {7.0, 3.0}}
+                  Other, 0x10a037340, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                    Other, 0x10721b980, {{334.3, 868.0}, {7.0, 3.0}}
+            Other, 0x107219180, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'CapsuleViewController'
+              Other, 0x1072192c0, {{0.0, 776.0}, {402.0, 98.0}}
+                Other, 0x10721bac0, {{0.0, 776.0}, {402.0, 98.0}}
+                  Other, 0x10721bc00, {{0.0, 776.0}, {402.0, 98.0}}
+                    Other, 0x10721b840, {{0.0, 776.0}, {402.0, 98.0}}
+                      Other, 0x10721b700, {{0.0, 776.0}, {402.0, 98.0}}
+                        Other, 0x10721b480, {{0.0, 776.0}, {402.0, 98.0}}
+                          Other, 0x10721b340, {{0.0, 776.0}, {402.0, 98.0}}
+                      Other, 0x10721b0c0, {{0.0, 776.0}, {402.0, 98.0}}
+                        Other, 0x10721b200, {{0.0, 776.0}, {402.0, 98.0}}
+                Other, 0x10b23c000, {{34.0, 792.0}, {48.0, 48.0}}
+                  Other, 0x10b23c140, {{34.0, 792.0}, {48.0, 48.0}}
+                    Button, 0x10b23c280, {{34.0, 792.0}, {48.0, 48.0}}, identifier: 'BackButton', label: 'Back', Disabled
+                Other, 0x10b23c3c0, {{90.0, 792.0}, {222.0, 48.0}}
+                  Other, 0x10b23c500, {{90.0, 792.0}, {222.0, 48.0}}
+                    Other, 0x10b23c640, {{90.0, 792.0}, {222.0, 48.0}}
+                      Other, 0x10b23c780, {{90.0, 792.0}, {222.0, 48.0}}, identifier: 'CapsuleNavigationBar?isSelected=true&isDistractionControlOverlayUp=false', Selected
+                        Button, 0x10b23c8c0, {{90.0, 792.0}, {48.0, 48.0}}, identifier: 'MoreMenuButton', label: 'Page Menu'
+                          StaticText, 0x10b23ca00, {{90.0, 792.0}, {0.0, 0.0}}
+                        TextField, 0x10b23cb40, {{140.0, 806.0}, {128.3, 20.3}}, identifier: 'TabBarItemTitle', label: 'Address', value: ‎ritmoapp.pages.dev
+                        Button, 0x10b23cc80, {{281.3, 806.0}, {17.7, 20.3}}, identifier: 'StopButton', label: 'Close'
+                Other, 0x10b23cdc0, {{320.0, 792.0}, {48.0, 48.0}}
+                  Other, 0x10b23cf00, {{320.0, 792.0}, {48.0, 48.0}}
+                    Button, 0x10b23d040, {{320.0, 792.0}, {48.0, 48.0}}, identifier: 'TabOverviewButton', label: 'Tabs'
+    Window, 0x10b23d180, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x10b23d2c0, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x10b23d400, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x10a036940, pid: 7123, label: 'Safari'
+Query chain:
+ →Find: Application 'com.apple.mobilesafari'
+  Output: {
+    Application, 0x10b23d540, pid: 7123, label: 'Safari'
+  }
