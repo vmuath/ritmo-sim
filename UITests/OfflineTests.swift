@@ -61,6 +61,22 @@ final class OfflineTests: SimTestCase {
         lines("live help", web, ""); keep("live-help", tree: web); net("sw"); net("log")
         saveLog()
     }
+    /// Safari only (no share sheet): does it keep a service worker for the real app, as it does for the control page? Then opened with no connection.
+    func testSafari() throws {
+        safari.launch()
+        for (tag, url, text) in [("control", "http://localhost:8000/swcontrol/", "SWC"), ("live", "https://ritmoapp.pages.dev/", "Today"), ("dev", "https://preview.ritmoapp.pages.dev/", "Create your account")] {
+            XCUIDevice.shared.system.open(URL(string: url)!)
+            let seen = safari.webViews.staticTexts.matching(NSPredicate(format: "label BEGINSWITH %@", text)).firstMatch.waitForExistence(timeout: 90)
+            check("\(tag): opens in Safari", seen); sleep(15); net("sw"); if tag != "control" { sleep(45); net("sw") }
+        }
+        net("off")
+        for (tag, url, text) in [("live", "https://ritmoapp.pages.dev/?again=1", "Today"), ("dev", "https://preview.ritmoapp.pages.dev/?again=1", "Create your account")] {
+            XCUIDevice.shared.system.open(URL(string: url)!); sleep(20)
+            check("\(tag): opens in Safari with no connection", safari.webViews.staticTexts.matching(NSPredicate(format: "label BEGINSWITH %@", text)).count > 0)
+            keep("\(tag)-safari-off", tree: safari)
+        }
+        net("on"); net("log"); saveLog()
+    }
     func testOffline() throws {
         run("https://ritmoapp.pages.dev/", "RITMO", "Today", "live")
         run("https://preview.ritmoapp.pages.dev/", "RITMO Dev", "Create your account", "dev")

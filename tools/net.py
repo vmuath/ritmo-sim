@@ -5,7 +5,7 @@ import http.server, os, subprocess, sys
 UDID = sys.argv[1] if len(sys.argv) > 1 else ""
 DATA = f"/Users/runner/Library/Developer/CoreSimulator/Devices/{UDID}/data"
 def sh(cmd):
-    r = subprocess.run(["sudo", "-u", "runner", "bash", "-c", cmd], capture_output=True, text=True); return r.stdout + r.stderr[-300:]
+    r = subprocess.run(["sudo", "-H", "-i", "-u", "runner", "bash", "-c", cmd], capture_output=True, text=True); return r.stdout + r.stderr[-300:]
 def kept():
     out = [subprocess.run(["date", "-u", "+%H:%M:%S"], capture_output=True, text=True).stdout.strip()]
     for root, dirs, files in os.walk(DATA):
