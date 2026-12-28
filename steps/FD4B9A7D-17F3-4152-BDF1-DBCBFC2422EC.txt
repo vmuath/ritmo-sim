@@ -1,0 +1,36 @@
+1798416847.850 plain page finished: true
+1798416847.947 plain page says: SWS registration none, kept files 0
+1798416847.979 plain page says: SWS registered
+1798416848.016 plain page says: SWS worker installing
+1798416848.053 plain page says: SWS registration installing:installing, kept files 107
+1798416848.089 plain page says: SWS finished
+1798416994.149 app with the fix finished: false
+1798417070.440 https app with the fix finished: true
+1798417071.086 https app with the fix says: SWS registration empty, kept files 0
+1798417071.138 https app with the fix says: SWS finished
+1798417123.353 CHECK PASS connection off
+1798417140.168 CHECK FAIL RITMO Dev opens with no connection
+1798417142.991 CHECK PASS connection on
+1798417163.284 page that asks for an update at once finished: true
+1798417163.363 page that asks for an update at once says: SWS registration none, kept files 256
+1798417163.415 page that asks for an update at once says: SWS registered
+1798417163.469 page that asks for an update at once says: SWS worker installing
+1798417163.535 page that asks for an update at once says: SWS asked for an update
+1798417163.600 page that asks for an update at once says: SWS worker installed
+1798417163.662 page that asks for an update at once says: SWS worker activating
+1798417163.721 page that asks for an update at once says: SWS update answered
+1798417163.754 page that asks for an update at once says: SWS worker activated
+1798417163.798 page that asks for an update at once says: SWS registration active:activated, kept files 378
+1798417163.857 page that asks for an update at once says: SWS finished
+1798417178.679 page that asks after 1.5 s finished: true
+1798417178.771 page that asks after 1.5 s says: SWS registration none, kept files 378
+1798417178.841 page that asks after 1.5 s says: SWS registered
+1798417178.892 page that asks after 1.5 s says: SWS worker installing
+1798417178.930 page that asks after 1.5 s says: SWS asked for an update
+1798417178.975 page that asks after 1.5 s says: SWS worker installed
+1798417179.024 page that asks after 1.5 s says: SWS worker activating
+1798417179.067 page that asks after 1.5 s says: SWS update answered
+1798417179.103 page that asks after 1.5 s says: SWS worker activated
+1798417179.140 page that asks after 1.5 s says: SWS registration active:activated, kept files 500
+1798417179.182 page that asks after 1.5 s says: SWS finished
+1798417324.559 live app finished: false
