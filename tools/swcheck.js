@@ -10,6 +10,7 @@ const look = async () => { const r = await navigator.serviceWorker.getRegistrati
     await look();
     if (!location.search.includes("look")) {
       const r = await navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }); say("registered");
+      if (location.search.includes("update")) setTimeout(() => { say("asked for an update"); r.update().then(() => say("update answered"), (e) => say("update error " + e.name + ": " + e.message)); }, +new URLSearchParams(location.search).get("update"));
       const w = r.installing || r.waiting || r.active; say("worker " + w.state); w.addEventListener("statechange", () => say("worker " + w.state));
       for (let i = 0; i < 45 && !/^(activated|redundant)$/.test(w.state); i++) await new Promise((d) => setTimeout(d, 1000));
       await look();

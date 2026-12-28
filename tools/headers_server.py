@@ -5,6 +5,7 @@ LIVE, DEV = "https://ritmoapp.pages.dev/", "https://preview.ritmoapp.pages.dev/"
 SECURITY = {"content-security-policy", "cross-origin-opener-policy", "cross-origin-resource-policy", "permissions-policy", "referrer-policy", "x-content-type-options", "x-frame-options"}
 VARIANTS = {
     "live-all": (LIVE, SECURITY, ""), "live-none": (LIVE, set(), ""), "live-csp": (LIVE, {"content-security-policy"}, ""), "live-nocsp": (LIVE, SECURITY - {"content-security-policy"}, ""),
+    "plain": (LIVE, set(), ""), "asks-early": (LIVE, set(), ""), "asks-at-once": (LIVE, set(), ""),
     "dev-all": (DEV, SECURITY, ""), "dev-none": (DEV, set(), ""), "dev-notrusted": (DEV, SECURITY, "trusted"),
 }
 STATUS_JS = b"""const say = (t) => { const p = document.createElement("p"); p.textContent = "SWS " + t; document.getElementById("out").append(p); };

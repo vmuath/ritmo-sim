@@ -95,9 +95,14 @@ final class OfflineTests: SimTestCase {
             if wait > 0 { sleep(wait); return }
             log("\(tag) finished: \(safari.webViews.staticTexts["SWS finished"].waitForExistence(timeout: 90))"); lines(tag, safari, "SWS"); sleep(2)
         }
-        page("app on localhost", "http://localhost:8002/live-all/", 50); page("app on localhost", "http://localhost:8002/live-all/swcheck.html?look")
-        page("https page", "https://preview.ritmoapp.pages.dev/swcheck.html"); net("sw")
-        page("https app", "https://preview.ritmoapp.pages.dev/", 50); page("https app", "https://preview.ritmoapp.pages.dev/swcheck.html?look")
+        page("plain page", "http://localhost:8002/plain/swcheck.html")
+        page("app with the fix", "http://localhost:8002/dev-all/", 50); page("app with the fix", "http://localhost:8002/dev-all/swcheck.html?look")
+        page("https app with the fix", "https://preview.ritmoapp.pages.dev/", 50); page("https app with the fix", "https://preview.ritmoapp.pages.dev/swcheck.html?look")
+        net("off"); page("https app with the fix, no connection", "https://preview.ritmoapp.pages.dev/?again=1", 15)
+        check("RITMO Dev opens with no connection", safari.webViews.staticTexts.matching(NSPredicate(format: "label BEGINSWITH 'Create your account'")).count > 0); net("on")
+        page("page that asks for an update at once", "http://localhost:8002/asks-at-once/swcheck.html?update=1")
+        page("page that asks after 1.5 s", "http://localhost:8002/asks-early/swcheck.html?update=1500")
+        page("live app", "http://localhost:8002/live-all/", 50); page("live app", "http://localhost:8002/live-all/swcheck.html?look")
         saveLog()
     }
     func testOffline() throws {
